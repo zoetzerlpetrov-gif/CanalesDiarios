@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tarjetas · plantilla compartida</title>
+<style>
+  /* 1080×1920. Plantilla para Al Chile Ni Pica, Delicias de México, Cada Día Un Libro y Adivina Adivinador.
+     meta.estilo cambia tipografía y adorno: "chile" | "cocina" | "libro" | "juego". La paleta cambia cada día. */
+  :root { --fondo:#1d0f0a; --fondo2:#3a1a10; --tinta:#fff6ee; --gris:#e2c3b0; --acento:#ff6b3d;
+          --display: "Outfit", "DejaVu Sans", sans-serif; --texto: "Inter", "DejaVu Sans", sans-serif; }
+  .e-libro { --display: "Cormorant Garamond", "DejaVu Serif", serif; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--fondo); }
+  body { font-family: var(--texto); color: var(--tinta); }
+  .lienzo { position: absolute; inset: 0; padding: 110px 80px 120px; display: flex; flex-direction: column; overflow: hidden;
+    background: radial-gradient(90% 55% at 50% 0%, color-mix(in srgb, var(--acento) 22%, transparent), transparent 70%),
+                linear-gradient(165deg, var(--fondo) 0%, var(--fondo2) 100%); }
+  .adorno { position: absolute; inset: 0; pointer-events: none; opacity: .10; }
+  .e-chile .adorno { background-image: radial-gradient(circle at 20px 20px, var(--acento) 3px, transparent 4px); background-size: 64px 64px; }
+  .e-cocina .adorno { background-image: repeating-linear-gradient(45deg, var(--tinta) 0 2px, transparent 2px 46px), repeating-linear-gradient(-45deg, var(--tinta) 0 2px, transparent 2px 46px); opacity: .05; }
+  .e-libro .adorno { background-image: repeating-linear-gradient(0deg, var(--tinta) 0 1px, transparent 1px 58px); opacity: .07; }
+  .e-juego .adorno { background-image: radial-gradient(var(--acento) 2px, transparent 2.5px); background-size: 38px 38px; opacity: .14; }
+  .cabeza { position: relative; display: flex; align-items: center; gap: 22px; }
+  .cabeza img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 4px var(--acento); }
+  .cabeza .nombre { font-family: var(--display); font-weight: 700; font-size: 48px; line-height: 1; }
+  .cabeza .handle { font-size: 27px; color: var(--gris); margin-top: 6px; }
+  .centro { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 40px; min-height: 0; }
+  .v1 .centro { justify-content: flex-start; padding-top: 120px; }
+  .t-portada .centro, .t-cierre .centro, .t-revelacion .centro, .t-pista .centro { align-items: center; text-align: center; justify-content: center !important; padding-top: 0 !important; }
+  .pill { align-self: flex-start; display: inline-block; padding: 14px 30px; border-radius: 999px; background: var(--acento); color: var(--fondo);
+    font-weight: 800; font-size: 32px; letter-spacing: .08em; text-transform: uppercase; }
+  .t-portada .pill, .t-cierre .pill, .t-revelacion .pill, .t-pista .pill { align-self: center; }
+  .logo-grande { width: 380px; height: 380px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 10px var(--acento), 0 40px 90px rgba(0,0,0,.35); }
+  .v2 .logo-grande { border-radius: 64px; }
+  .titulo { font-family: var(--display); font-weight: 800; line-height: 1.04; text-wrap: balance; }
+  .e-libro .titulo { font-weight: 700; }
+  .sub { font-size: 40px; color: var(--gris); font-weight: 600; text-wrap: balance; }
+  .nivel { display: flex; gap: 18px; justify-content: center; }
+  .nivel span { font-size: 70px; filter: grayscale(1) opacity(.3); }
+  .nivel span.si { filter: none; }
+  h2 { font-family: var(--display); font-size: 74px; font-weight: 800; line-height: 1; }
+  .e-libro h2 { font-weight: 700; }
+  ul.lista { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 22px; }
+  ul.lista li { display: flex; gap: 22px; align-items: baseline; font-size: 46px; line-height: 1.2; font-weight: 500; }
+  ul.lista li::before { content: ""; flex: none; width: 20px; height: 20px; border-radius: 50%; background: var(--acento); transform: translateY(-6px); }
+  ol.pasos { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 36px; }
+  ol.pasos li { display: grid; grid-template-columns: 96px 1fr; gap: 26px; align-items: start; font-size: 46px; line-height: 1.28; }
+  ol.pasos b { display: grid; place-items: center; width: 96px; height: 96px; border-radius: 50%; background: var(--acento); color: var(--fondo);
+    font-family: var(--display); font-size: 52px; font-weight: 800; }
+  .tarjeta { background: color-mix(in srgb, var(--tinta) 8%, transparent); border: 3px solid color-mix(in srgb, var(--acento) 55%, transparent);
+    border-radius: 40px; padding: 60px 56px; display: flex; flex-direction: column; gap: 28px; }
+  .grande { font-family: var(--display); font-weight: 700; font-size: 72px; line-height: 1.14; text-wrap: pretty; }
+  .pie-t { font-size: 40px; color: var(--gris); font-weight: 600; }
+  .pista { font-family: var(--display); font-weight: 700; line-height: 1.12; text-wrap: balance; }
+  .reloj { width: 220px; height: 220px; position: relative; }
+  .reloj svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .reloj .n { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 100px; }
+  .puntos { display: flex; gap: 14px; justify-content: center; }
+  .puntos i { width: 26px; height: 26px; border-radius: 50%; background: color-mix(in srgb, var(--tinta) 25%, transparent); }
+  .puntos i.si { background: var(--acento); }
+  dl.ficha { display: grid; grid-template-columns: auto 1fr; gap: 22px 32px; font-size: 42px; line-height: 1.25; text-align: left; }
+  dl.ficha dt { color: var(--gris); font-weight: 600; }
+  dl.ficha dd { font-weight: 700; }
+  .cta { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+  .cta span { padding: 20px 32px; border-radius: 22px; border: 4px solid var(--acento); font-size: 40px; font-weight: 800; }
+  .pie { position: relative; display: flex; justify-content: center; gap: 16px; }
+  .pie i { width: 18px; height: 18px; border-radius: 50%; background: color-mix(in srgb, var(--tinta) 25%, transparent); }
+  .pie i.si { background: var(--acento); width: 54px; border-radius: 9px; }
+</style>
+</head>
+<body>
+<div class="lienzo" id="lienzo"></div>
+<script>
+  const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let dur = 5, animados = [], fuentesListas = false, reloj = null;
+  function cargarFuentes(base) {
+    if (fuentesListas) return; fuentesListas = true;
+    const st = document.createElement("style");
+    st.textContent = `@font-face{font-family:"Outfit";src:url("${base}/Outfit.ttf");font-weight:100 900}
+      @font-face{font-family:"Inter";src:url("${base}/Inter.ttf");font-weight:100 900}
+      @font-face{font-family:"Cormorant Garamond";src:url("${base}/CormorantGaramond.ttf");font-weight:300 700}`;
+    document.head.appendChild(st);
+  }
+  const tam = (t, escala) => { const n = String(t || "").length; return escala.find(([max]) => n <= max)?.[1] ?? escala[escala.length - 1][1]; };
+  const ICONO = { chile: "🌶️", cocina: "🥑", libro: "📖", juego: "🎬" };
+  window.escena = (e, m, i, n) => {
+    cargarFuentes(m.fuentes);
+    for (const [k, v] of Object.entries(m.paleta || {})) if (/^#[0-9a-f]{6}$/i.test(String(v))) document.documentElement.style.setProperty(`--${k}`, v);
+    dur = e.dur || 5; reloj = null;
+    const v = Number(m.variante || 0) % 3, estilo = m.estilo || "chile";
+    const items = (e.items || []).filter((x) => x != null && String(x).trim() !== "");
+    let cuerpo = "";
+    if (e.tipo === "portada") {
+      const nivel = e.nivel ? `<div class="nivel" data-a="4">${[1, 2, 3, 4, 5].map((k) => `<span class="${k <= e.nivel ? "si" : ""}">🌶️</span>`).join("")}</div>` : "";
+      cuerpo = `<img class="logo-grande" data-a="1" src="${m.logo}"><span class="pill" data-a="2">${esc(e.etiqueta)}</span>
+        <div class="titulo" data-a="3" style="font-size:${tam(e.titulo, [[24, 120], [40, 100], [60, 84], [90, 70], [999, 58]])}px">${esc(e.titulo)}</div>
+        ${e.sub ? `<div class="sub" data-a="4">${esc(e.sub)}</div>` : ""}${nivel}`;
+    } else if (e.tipo === "lista") {
+      const fs = items.length > 6 ? 40 : 46;
+      cuerpo = `<h2 data-a="1">${esc(e.titulo)}</h2><ul class="lista">${items.map((x, k) => `<li data-a="${k + 2}" style="font-size:${fs}px">${esc(x)}</li>`).join("")}</ul>`;
+    } else if (e.tipo === "pasos") {
+      const largo = items.join("").length, fs = largo > 330 ? 38 : largo > 240 ? 42 : 46;
+      cuerpo = `<h2 data-a="1">${esc(e.titulo)}</h2><ol class="pasos">${items.map((x, k) => `<li data-a="${k + 2}" style="font-size:${fs}px"><b>${(e.inicio || 1) + k}</b><span>${esc(x)}</span></li>`).join("")}</ol>`;
+    } else if (e.tipo === "texto") {
+      cuerpo = `${e.etiqueta ? `<span class="pill" data-a="1">${esc(e.etiqueta)}</span>` : ""}<div class="tarjeta" data-a="2">
+        <div class="grande" style="font-size:${tam(e.texto, [[60, 76], [120, 64], [200, 54], [999, 46]])}px">${esc(e.texto)}</div>
+        ${e.pie ? `<div class="pie-t">${esc(e.pie)}</div>` : ""}</div>`;
+    } else if (e.tipo === "pista") {
+      reloj = { desde: e.cuenta || 0 };
+      cuerpo = `<span class="pill" data-a="1">${esc(e.etiqueta)}</span>
+        <div class="puntos" data-a="1">${Array.from({ length: e.total || 3 }, (_, k) => `<i class="${k < e.numero ? "si" : ""}"></i>`).join("")}</div>
+        <div class="pista" data-a="2" style="font-size:${tam(e.texto, [[30, 104], [60, 88], [110, 72], [999, 60]])}px">${esc(e.texto)}</div>
+        ${e.cuenta ? `<div class="reloj" data-a="3"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-opacity=".2" stroke-width="8"/>
+          <circle id="arco" cx="50" cy="50" r="44" fill="none" stroke="var(--acento)" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0"/></svg>
+          <div class="n" id="cuenta">${e.cuenta}</div></div>` : ""}`;
+    } else if (e.tipo === "revelacion") {
+      cuerpo = `<span class="pill" data-a="1">${esc(e.etiqueta)}</span>
+        <div class="titulo" data-a="2" style="font-size:${tam(e.titulo, [[16, 128], [30, 104], [50, 86], [999, 70]])}px">${esc(e.titulo)}</div>
+        ${e.sub ? `<div class="sub" data-a="3">${esc(e.sub)}</div>` : ""}
+        ${(e.datos || []).length ? `<dl class="ficha" data-a="4">${e.datos.filter((d) => d && d[1]).map(([k, x]) => `<dt>${esc(k)}</dt><dd>${esc(x)}</dd>`).join("")}</dl>` : ""}`;
+    } else if (e.tipo === "ficha") {
+      cuerpo = `<h2 data-a="1">${esc(e.titulo)}</h2><dl class="ficha" data-a="2">${(e.datos || []).filter((d) => d && d[1]).map(([k, x]) => `<dt>${esc(k)}</dt><dd>${esc(x)}</dd>`).join("")}</dl>`;
+    } else {
+      cuerpo = `<img class="logo-grande" data-a="1" src="${m.logo}" style="width:300px;height:300px"><div class="titulo" data-a="2" style="font-size:96px">${esc(e.titulo)}</div>
+        <div class="cta" data-a="3">${(e.cta || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div><div class="sub" data-a="4">${esc(m.handle)}</div>`;
+    }
+    const sinCabeza = ["portada", "cierre"].includes(e.tipo);
+    const cabeza = sinCabeza ? `<div class="cabeza" style="visibility:hidden"><img src="${m.logo}"></div>`
+      : `<div class="cabeza"><img src="${m.logo}"><div><div class="nombre">${esc(m.canal)}</div><div class="handle">${esc(m.handle)}</div></div></div>`;
+    const pie = `<div class="pie">${Array.from({ length: n }, (_, k) => `<i class="${k === i ? "si" : ""}"></i>`).join("")}</div>`;
+    const lz = document.getElementById("lienzo");
+    lz.className = `lienzo v${v} e-${estilo} t-${e.tipo}`;
+    lz.innerHTML = `<div class="adorno"></div>${cabeza}<div class="centro">${cuerpo}</div>${pie}`;
+    animados = [...document.querySelectorAll("[data-a]")];
+    window.aTiempo(0);
+  };
+  const suave = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3));
+  window.aTiempo = (t) => {
+    const paso = Math.min(0.55, Math.max(0.18, (dur * 0.55) / Math.max(1, animados.length)));
+    for (const el of animados) {
+      const ini = 0.15 + (Number(el.dataset.a) - 1) * paso;
+      const k = suave((t - ini) / 0.45);
+      el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * 46}px)`;
+    }
+    if (reloj && reloj.desde) {
+      const resta = Math.max(0, reloj.desde - t), arco = document.getElementById("arco"), n = document.getElementById("cuenta");
+      if (arco) arco.setAttribute("stroke-dashoffset", String(100 - (resta / reloj.desde) * 100));
+      if (n) n.textContent = String(Math.ceil(resta));
+    }
+  };
+</script>
+</body>
+</html>

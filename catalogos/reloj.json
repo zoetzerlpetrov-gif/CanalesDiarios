@@ -1,72 +1,440 @@
 {
-  "_nota": "Catálogo de @elrelojdelalma. Todo se presenta como tradición o creencia popular, nunca como hecho ni como promesa de salud o dinero. Ángeles: lista tradicional de los 72 nombres de la cábala (Shem HaMephorash), cada uno asociado a una franja de 20 minutos empezando a las 00:00; la escritura de los nombres varía entre autores. revisado=false hasta que la persona lo apruebe.",
-  "revisado": false,
-  "horas": [
-    "00:00", "01:01", "01:10", "01:11", "02:02", "02:20", "02:22", "03:03", "03:30", "03:33", "04:04", "04:40", "04:44",
-    "05:05", "05:50", "05:55", "10:01", "10:10", "11:11", "12:12", "12:21", "12:34", "13:13", "13:31", "14:14", "14:41",
-    "15:15", "15:51", "16:16", "17:17", "18:18", "19:19", "20:02", "20:20", "21:12", "21:21", "22:22", "23:23", "23:32"
-  ],
-  "angeles": [
-    "Vehuiah", "Jeliel", "Sitael", "Elemiah", "Mahasiah", "Lelahel", "Achaiah", "Cahetel", "Haziel", "Aladiah",
-    "Lauviah", "Hahaiah", "Iezalel", "Mebahel", "Hariel", "Hekamiah", "Lauviah", "Caliel", "Leuviah", "Pahaliah",
-    "Nelchael", "Ieiaiel", "Melahel", "Haheuiah", "Nith-Haiah", "Haaiah", "Ierathel", "Seheiah", "Reiyel", "Omael",
-    "Lecabel", "Vasariah", "Iehuiah", "Lehahiah", "Chavakhiah", "Menadel", "Aniel", "Haamiah", "Rehael", "Ieiazel",
-    "Hahahel", "Mikael", "Veuliah", "Ielahiah", "Sealiah", "Ariel", "Asaliah", "Mihael", "Vehuel", "Daniel",
-    "Hahasiah", "Imamiah", "Nanael", "Nithael", "Mebahiah", "Poyel", "Nemamiah", "Ieialel", "Harahel", "Mitzrael",
-    "Umabel", "Iahhel", "Anauel", "Mehiel", "Damabiah", "Manakel", "Eiael", "Habuhiah", "Rochel", "Jabamiah",
-    "Haiaiel", "Mumiah"
-  ],
-  "numeros": {
-    "0": {"tema": "el potencial", "detalle": "el punto de partida, donde todo es posible"},
-    "1": {"tema": "los comienzos", "detalle": "la iniciativa y el valor de dar el primer paso"},
-    "2": {"tema": "el equilibrio", "detalle": "la pareja, la cooperación y la paciencia"},
-    "3": {"tema": "la expresión", "detalle": "la creatividad, la comunicación y la alegría"},
-    "4": {"tema": "la estabilidad", "detalle": "el orden, el trabajo constante y las bases firmes"},
-    "5": {"tema": "el cambio", "detalle": "el movimiento, la libertad y las decisiones nuevas"},
-    "6": {"tema": "la armonía", "detalle": "el hogar, la familia y el cuidado de los demás"},
-    "7": {"tema": "la introspección", "detalle": "el estudio, el silencio y la búsqueda interior"},
-    "8": {"tema": "el esfuerzo", "detalle": "los logros, la disciplina y el equilibrio entre dar y recibir"},
-    "9": {"tema": "los cierres", "detalle": "terminar ciclos, soltar y la compasión"},
-    "11": {"tema": "la intuición", "detalle": "uno de los llamados números maestros: escuchar la voz interior"},
-    "22": {"tema": "la construcción", "detalle": "otro número maestro: convertir las ideas en algo real"},
-    "33": {"tema": "la enseñanza", "detalle": "el tercer número maestro: servir y compartir lo aprendido"}
+ "_nota": "Catálogo de @elrelojdelalma. Todo se presenta como tradición o creencia popular, nunca como hecho ni como promesa de salud o dinero. Ángeles: lista tradicional de los 72 nombres de la cábala (Shem HaMephorash), cada uno asociado a una franja de 20 minutos empezando a las 00:00; la escritura de los nombres varía entre autores. revisado=false hasta que la persona lo apruebe.",
+ "revisado": false,
+ "horas": [
+  "00:00",
+  "01:01",
+  "01:10",
+  "01:11",
+  "02:02",
+  "02:20",
+  "02:22",
+  "03:03",
+  "03:30",
+  "03:33",
+  "04:04",
+  "04:40",
+  "04:44",
+  "05:05",
+  "05:50",
+  "05:55",
+  "10:01",
+  "10:10",
+  "11:11",
+  "12:12",
+  "12:21",
+  "12:34",
+  "13:13",
+  "13:31",
+  "14:14",
+  "14:41",
+  "15:15",
+  "15:51",
+  "16:16",
+  "17:17",
+  "18:18",
+  "19:19",
+  "20:02",
+  "20:20",
+  "21:12",
+  "21:21",
+  "22:22",
+  "23:23",
+  "23:32"
+ ],
+ "angeles": [
+  "Vehuiah",
+  "Jeliel",
+  "Sitael",
+  "Elemiah",
+  "Mahasiah",
+  "Lelahel",
+  "Achaiah",
+  "Cahetel",
+  "Haziel",
+  "Aladiah",
+  "Lauviah",
+  "Hahaiah",
+  "Iezalel",
+  "Mebahel",
+  "Hariel",
+  "Hekamiah",
+  "Lauviah",
+  "Caliel",
+  "Leuviah",
+  "Pahaliah",
+  "Nelchael",
+  "Ieiaiel",
+  "Melahel",
+  "Haheuiah",
+  "Nith-Haiah",
+  "Haaiah",
+  "Ierathel",
+  "Seheiah",
+  "Reiyel",
+  "Omael",
+  "Lecabel",
+  "Vasariah",
+  "Iehuiah",
+  "Lehahiah",
+  "Chavakhiah",
+  "Menadel",
+  "Aniel",
+  "Haamiah",
+  "Rehael",
+  "Ieiazel",
+  "Hahahel",
+  "Mikael",
+  "Veuliah",
+  "Ielahiah",
+  "Sealiah",
+  "Ariel",
+  "Asaliah",
+  "Mihael",
+  "Vehuel",
+  "Daniel",
+  "Hahasiah",
+  "Imamiah",
+  "Nanael",
+  "Nithael",
+  "Mebahiah",
+  "Poyel",
+  "Nemamiah",
+  "Ieialel",
+  "Harahel",
+  "Mitzrael",
+  "Umabel",
+  "Iahhel",
+  "Anauel",
+  "Mehiel",
+  "Damabiah",
+  "Manakel",
+  "Eiael",
+  "Habuhiah",
+  "Rochel",
+  "Jabamiah",
+  "Haiaiel",
+  "Mumiah"
+ ],
+ "numeros": {
+  "0": {
+   "tema": "el potencial",
+   "detalle": "el punto de partida, donde todo es posible"
   },
-  "consejos": {
-    "0": "Haz hoy una lista de lo que quieres empezar este mes.",
-    "1": "Da hoy el primer paso de algo que has pensado mucho.",
-    "2": "Escucha hoy a alguien con calma antes de responder.",
-    "3": "Expresa hoy lo que sientes: escribe, canta o cuéntaselo a alguien.",
-    "4": "Ordena hoy un espacio pequeño: tu mesa, tu bolsa o tu celular.",
-    "5": "Cambia hoy una rutina pequeña y observa qué pasa.",
-    "6": "Dedica hoy un rato a tu familia o a alguien que quieres.",
-    "7": "Regálate hoy diez minutos de silencio.",
-    "8": "Termina hoy una tarea que exige constancia.",
-    "9": "Suelta hoy algo que ya cumplió su ciclo.",
-    "11": "Antes de decidir algo hoy, haz una pausa y escucha tu intuición.",
-    "22": "Convierte hoy una idea en un plan con fecha.",
-    "33": "Enséñale hoy a alguien algo que sabes hacer."
+  "1": {
+   "tema": "los comienzos",
+   "detalle": "la iniciativa y el valor de dar el primer paso"
   },
-  "afirmaciones": [
-    "Hoy elijo empezar con calma.",
-    "Doy un paso a la vez y eso es suficiente.",
-    "Merezco descansar y también avanzar.",
-    "Suelto lo que no depende de mí.",
-    "Agradezco lo que hoy sí tengo.",
-    "Mi constancia vale más que mi prisa.",
-    "Escucho mi intuición sin miedo.",
-    "Hoy hablo con amabilidad, también conmigo.",
-    "Estoy abierto a aprender algo nuevo.",
-    "Cada día es una nueva oportunidad.",
-    "Cuido mi energía y mis palabras.",
-    "Confío en el proceso, aunque no vea el final.",
-    "Lo que siembro hoy, lo cosecho mañana.",
-    "Mi paz no depende de que todo salga perfecto.",
-    "Hoy me permito pedir ayuda.",
-    "Elijo ver lo bueno sin negar lo difícil.",
-    "Soy capaz de empezar de nuevo.",
-    "Mi tiempo es valioso y lo uso con intención.",
-    "Celebro mis avances pequeños.",
-    "Hoy me trato con la paciencia que le tengo a quien quiero."
-  ],
-  "aviso": "Contenido de numerología popular y de la tradición de los 72 ángeles. Es una creencia, no una predicción ni un consejo médico, legal o financiero."
+  "2": {
+   "tema": "el equilibrio",
+   "detalle": "la pareja, la cooperación y la paciencia"
+  },
+  "3": {
+   "tema": "la expresión",
+   "detalle": "la creatividad, la comunicación y la alegría"
+  },
+  "4": {
+   "tema": "la estabilidad",
+   "detalle": "el orden, el trabajo constante y las bases firmes"
+  },
+  "5": {
+   "tema": "el cambio",
+   "detalle": "el movimiento, la libertad y las decisiones nuevas"
+  },
+  "6": {
+   "tema": "la armonía",
+   "detalle": "el hogar, la familia y el cuidado de los demás"
+  },
+  "7": {
+   "tema": "la introspección",
+   "detalle": "el estudio, el silencio y la búsqueda interior"
+  },
+  "8": {
+   "tema": "el esfuerzo",
+   "detalle": "los logros, la disciplina y el equilibrio entre dar y recibir"
+  },
+  "9": {
+   "tema": "los cierres",
+   "detalle": "terminar ciclos, soltar y la compasión"
+  },
+  "11": {
+   "tema": "la intuición",
+   "detalle": "uno de los llamados números maestros: escuchar la voz interior"
+  },
+  "22": {
+   "tema": "la construcción",
+   "detalle": "otro número maestro: convertir las ideas en algo real"
+  },
+  "33": {
+   "tema": "la enseñanza",
+   "detalle": "el tercer número maestro: servir y compartir lo aprendido"
+  }
+ },
+ "consejos": {
+  "0": "Haz hoy una lista de lo que quieres empezar este mes.",
+  "1": "Da hoy el primer paso de algo que has pensado mucho.",
+  "2": "Escucha hoy a alguien con calma antes de responder.",
+  "3": "Expresa hoy lo que sientes: escribe, canta o cuéntaselo a alguien.",
+  "4": "Ordena hoy un espacio pequeño: tu mesa, tu bolsa o tu celular.",
+  "5": "Cambia hoy una rutina pequeña y observa qué pasa.",
+  "6": "Dedica hoy un rato a tu familia o a alguien que quieres.",
+  "7": "Regálate hoy diez minutos de silencio.",
+  "8": "Termina hoy una tarea que exige constancia.",
+  "9": "Suelta hoy algo que ya cumplió su ciclo.",
+  "11": "Antes de decidir algo hoy, haz una pausa y escucha tu intuición.",
+  "22": "Convierte hoy una idea en un plan con fecha.",
+  "33": "Enséñale hoy a alguien algo que sabes hacer."
+ },
+ "afirmaciones": [
+  "Hoy elijo empezar con calma.",
+  "Doy un paso a la vez y eso es suficiente.",
+  "Merezco descansar y también avanzar.",
+  "Suelto lo que no depende de mí.",
+  "Agradezco lo que hoy sí tengo.",
+  "Mi constancia vale más que mi prisa.",
+  "Escucho mi intuición sin miedo.",
+  "Hoy hablo con amabilidad, también conmigo.",
+  "Estoy abierto a aprender algo nuevo.",
+  "Cada día es una nueva oportunidad.",
+  "Cuido mi energía y mis palabras.",
+  "Confío en el proceso, aunque no vea el final.",
+  "Lo que siembro hoy, lo cosecho mañana.",
+  "Mi paz no depende de que todo salga perfecto.",
+  "Hoy me permito pedir ayuda.",
+  "Elijo ver lo bueno sin negar lo difícil.",
+  "Soy capaz de empezar de nuevo.",
+  "Mi tiempo es valioso y lo uso con intención.",
+  "Celebro mis avances pequeños.",
+  "Hoy me trato con la paciencia que le tengo a quien quiero.",
+  "Confío en mi proceso aunque no vea todo el camino.",
+  "Hoy suelto lo que no puedo controlar.",
+  "Mi calma también es una forma de fuerza.",
+  "Agradezco lo que tengo mientras trabajo por lo que quiero.",
+  "Puedo empezar de nuevo las veces que haga falta.",
+  "Me hablo con respeto y con paciencia.",
+  "Elijo rodearme de personas que suman.",
+  "Mis errores me enseñan; no me definen.",
+  "Hoy hago una cosa bien hecha y eso basta.",
+  "Me permito pedir ayuda.",
+  "Escucho a mi cuerpo y le doy lo que necesita.",
+  "Cada día aprendo algo nuevo.",
+  "Mi valor no depende de la opinión de otros.",
+  "Tengo lo necesario para dar el siguiente paso.",
+  "Cuido mis palabras porque tienen fuerza.",
+  "Me doy permiso de descansar sin culpa.",
+  "Abro espacio para lo nuevo.",
+  "Soy constante aunque avance despacio.",
+  "Mi casa es un lugar de paz.",
+  "Perdono para quedar libre.",
+  "Hoy elijo la amabilidad.",
+  "Respiro hondo y sigo.",
+  "Celebro mis logros pequeños.",
+  "Me comprometo conmigo.",
+  "Hoy confío más y me preocupo menos.",
+  "La gratitud cambia mi manera de ver el día.",
+  "Me acepto mientras sigo creciendo.",
+  "Hago espacio para la alegría.",
+  "Soy paciente con mis tiempos.",
+  "Lo que siembro hoy lo cosecho después.",
+  "Doy lo mejor que tengo hoy.",
+  "Mis límites me cuidan.",
+  "Elijo pensamientos que me ayudan.",
+  "Mi historia todavía se está escribiendo.",
+  "Encuentro calma en lo sencillo.",
+  "Estoy donde necesito estar para aprender.",
+  "Hoy escucho más y juzgo menos.",
+  "Dejo ir lo que ya cumplió su ciclo.",
+  "Agradezco a quienes me acompañan.",
+  "Mi esfuerzo de hoy cuenta.",
+  "Me trato con la misma bondad que doy a otros."
+ ],
+ "aviso": "Contenido de numerología popular y de la tradición de los 72 ángeles. Es una creencia, no una predicción ni un consejo médico, legal o financiero.",
+ "enfoques": [
+  {
+   "id": "dia",
+   "nombre": "tu día",
+   "titulo": "significado",
+   "acciones": []
+  },
+  {
+   "id": "amor",
+   "nombre": "el amor",
+   "titulo": "en el amor",
+   "acciones": [
+    "dile a alguien que quieres algo concreto que admiras de esa persona.",
+    "escucha a tu pareja o a quien quieres sin preparar tu respuesta mientras habla.",
+    "revisa si estás dando lo que te gustaría recibir.",
+    "haz un gesto pequeño sin esperar nada a cambio.",
+    "pon un límite con cariño si algo te incomoda.",
+    "recuerda que el amor también se cuida con descanso y con tiempo propio.",
+    "comparte con esa persona un plan sencillo para esta semana.",
+    "agradece algo que normalmente das por hecho en tu relación."
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "el trabajo",
+   "titulo": "en el trabajo",
+   "acciones": [
+    "termina primero la tarea que llevas días aplazando.",
+    "pide ayuda en lo que se te atora; nadie trabaja solo.",
+    "anota tres cosas que hiciste bien esta semana.",
+    "agradece a un compañero algo específico.",
+    "divide el pendiente grande en pasos de quince minutos.",
+    "cierra el día dejando lista la primera tarea de mañana.",
+    "apaga notificaciones una hora y avanza en lo importante.",
+    "pregunta a alguien con más experiencia cómo resolvería tu reto."
+   ]
+  },
+  {
+   "id": "dinero",
+   "nombre": "el dinero",
+   "titulo": "y el dinero",
+   "acciones": [
+    "anota hoy en qué se te va el dinero, sin juzgarte.",
+    "espera veinticuatro horas antes de una compra que no planeaste.",
+    "separa aunque sea una cantidad pequeña para ahorrar.",
+    "revisa una suscripción o gasto que ya no usas.",
+    "aprende algo nuevo que te ayude a ganar o a cuidar tu dinero.",
+    "agradece lo que sí tienes antes de pensar en lo que falta.",
+    "compara precios antes de tu siguiente compra grande.",
+    "escribe una meta de ahorro con cifra y fecha."
+   ]
+  },
+  {
+   "id": "salud",
+   "nombre": "tu salud",
+   "titulo": "y tu salud",
+   "acciones": [
+    "toma agua al despertar y camina diez minutos.",
+    "duerme hoy media hora antes de lo acostumbrado.",
+    "come algo con color: una fruta o una verdura más.",
+    "haz tres respiraciones lentas cuando sientas prisa.",
+    "aleja el teléfono un rato antes de dormir.",
+    "agenda ese chequeo médico que tienes pendiente.",
+    "estira el cuello y la espalda cada vez que te levantes.",
+    "sal al sol unos minutos por la mañana."
+   ]
+  },
+  {
+   "id": "familia",
+   "nombre": "la familia",
+   "titulo": "y la familia",
+   "acciones": [
+    "llama o escribe a un familiar con quien no hablas seguido.",
+    "comparte una comida sin pantallas en la mesa.",
+    "pide perdón o perdona algo pequeño que pesa.",
+    "pregunta a alguien mayor de tu familia por una historia de su vida.",
+    "reparte mejor una tarea de la casa.",
+    "di gracias en voz alta por algo que hacen por ti.",
+    "guarda una foto o recuerdo familiar que te haga sonreír.",
+    "pregunta a alguien de tu casa cómo le fue de verdad."
+   ]
+  },
+  {
+   "id": "amistad",
+   "nombre": "la amistad",
+   "titulo": "y la amistad",
+   "acciones": [
+    "escríbele a un amigo que hace tiempo no ves.",
+    "celebra un logro de alguien más como si fuera tuyo.",
+    "cumple hoy algo que prometiste a un amigo.",
+    "invita a alguien a caminar o a tomar un café.",
+    "escucha a un amigo sin dar consejos, solo acompañando.",
+    "aléjate con calma de quien solo te busca para quejarse.",
+    "recuerda la fecha importante de un amigo y anótala.",
+    "perdona un malentendido viejo si todavía te importa esa amistad."
+   ]
+  },
+  {
+   "id": "decisiones",
+   "nombre": "tus decisiones",
+   "titulo": "para decidir",
+   "acciones": [
+    "escribe en papel las dos opciones y lo que ganas con cada una.",
+    "duerme la decisión una noche antes de responder.",
+    "pregúntate qué elegirías si no tuvieras miedo.",
+    "pide la opinión de alguien que no gane nada con tu decisión.",
+    "decide algo pequeño hoy y no lo vuelvas a pensar.",
+    "acepta que no decidir también es una decisión.",
+    "imagina cómo te sentirás con esta decisión en un año.",
+    "pon un plazo para decidir y respétalo."
+   ]
+  },
+  {
+   "id": "autoestima",
+   "nombre": "tu autoestima",
+   "titulo": "y tu autoestima",
+   "acciones": [
+    "háblate como le hablarías a tu mejor amigo.",
+    "anota una cualidad tuya que otras personas reconocen.",
+    "recibe un halago sin quitarle importancia.",
+    "deja de compararte por un día con lo que ves en redes.",
+    "termina algo pequeño y date crédito por hacerlo.",
+    "cuida tu postura y tu voz: también hablan de ti.",
+    "vístete hoy con algo que te haga sentir bien.",
+    "di que no a algo que no quieres hacer, sin dar mil explicaciones."
+   ]
+  },
+  {
+   "id": "espiritualidad",
+   "nombre": "tu vida espiritual",
+   "titulo": "en lo espiritual",
+   "acciones": [
+    "regálate cinco minutos de silencio al despertar.",
+    "escribe tres cosas por las que das gracias hoy.",
+    "lee algo que te dé paz antes de dormir.",
+    "haz una buena acción sin contárselo a nadie.",
+    "camina al aire libre y fíjate en lo que te rodea.",
+    "suelta una preocupación que no depende de ti.",
+    "perdona en silencio a alguien, aunque no se lo digas.",
+    "cierra el día repasando lo que aprendiste."
+   ]
+  },
+  {
+   "id": "estudios",
+   "nombre": "tus estudios",
+   "titulo": "para estudiar",
+   "acciones": [
+    "estudia veinticinco minutos sin teléfono y luego descansa cinco.",
+    "explica en voz alta lo que aprendiste, como si enseñaras.",
+    "repasa hoy lo que viste ayer; así se queda.",
+    "pregunta lo que no entendiste: no hay pregunta tonta.",
+    "elige un solo tema y avanza en ese.",
+    "prepara tu lugar de estudio antes de empezar.",
+    "haz un resumen de una hoja con lo más importante.",
+    "enseña a alguien algo que ya dominas."
+   ]
+  },
+  {
+   "id": "cambios",
+   "nombre": "los cambios",
+   "titulo": "en tiempos de cambio",
+   "acciones": [
+    "escribe qué quieres dejar atrás y qué quieres empezar.",
+    "da un primer paso pequeño en lugar de esperar el momento perfecto.",
+    "acepta que es normal sentir miedo cuando algo empieza.",
+    "ordena un cajón o un espacio: el orden afuera ayuda adentro.",
+    "habla del cambio con alguien que ya pasó por algo parecido.",
+    "agradece lo que te enseñó la etapa que termina.",
+    "mira hacia atrás y nota un cambio que ya superaste.",
+    "cuida tu descanso mientras te adaptas."
+   ]
+  },
+  {
+   "id": "gratitud",
+   "nombre": "la gratitud",
+   "titulo": "y la gratitud",
+   "acciones": [
+    "agradece por mensaje a alguien que te ayudó este año.",
+    "antes de dormir, recuerda el mejor momento del día.",
+    "da las gracias por su nombre a quien te atiende.",
+    "comparte algo que tienes de sobra.",
+    "nota algo bueno de un día difícil.",
+    "agradece a tu cuerpo lo que hizo por ti hoy.",
+    "escribe una nota de agradecimiento y déjala donde alguien la encuentre.",
+    "agradece una lección que llegó con un error."
+   ]
+  }
+ ]
 }

@@ -7,6 +7,7 @@ import pytest
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "motor"))
+sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
 
 import comun  # noqa: E402
 import reloj  # noqa: E402
@@ -129,3 +130,101 @@ def test_canales_activos_completos():
             assert os.path.exists(os.path.join(RAIZ, "plantillas", c["plantilla"]))
             assert c["voz"].startswith("kokoro:")
             assert os.path.exists(os.path.join(RAIZ, ".github", "workflows", f"{clave}.yml"))
+
+
+# ------------------------------------------------------------ capacidad: más de 10 años sin repetir
+
+DIEZ_AÑOS = 3653
+
+
+def test_reloj_diez_años_sin_repetir():
+    c = cat("reloj")
+    vistos = set()
+    for k in range(DIEZ_AÑOS):
+        g = reloj.guion("2026-12-03", c["horas"][k % len(c["horas"])], k // len(c["horas"]), c)
+        clave = (g["titulo"], g["escenas"][3]["consejo"])
+        assert clave not in vistos, f"se repite el día {k}"
+        vistos.add(clave)
+
+
+def test_sabiduria_diez_años_sin_repetir():
+    """Un día versículo y otro frase: hacen falta al menos 1827 de cada tipo."""
+    entradas = sabiduria.catalogo_completo()["entradas"]
+    ids = [e["id"] for e in entradas]
+    assert len(ids) == len(set(ids))
+    for tipo in ("versiculo", "frase"):
+        assert sum(e["tipo"] == tipo for e in entradas) >= DIEZ_AÑOS // 2 + 1, tipo
+
+
+def test_sabiduria_auto_completa():
+    for e in cat("sabiduria_auto")["entradas"]:
+        assert e["texto"] and e["contexto"] and e["aplicacion"], e["id"]
+        assert " á " not in f" {e['texto']} ", e["id"]
+        g = sabiduria.guion("2026-12-03", e)
+        assert len(g["titulo"]) <= 100 and len(g["escenas"]) == 5
+
+
+def test_siguiente_aguanta_cambios_de_catalogo():
+    """Si el catálogo se reordena o crece, no se repite nada mientras queden entradas sin salir."""
+    usados = ["a", "b"]
+    assert comun.siguiente(["c", "b", "a", "d"], usados) == "c"
+    assert comun.siguiente(["b", "a"], usados + ["a"]) == "b"
+
+
+# ------------------------------------------------------------ canales nuevos
+
+import adivina  # noqa: E402
+import alchile  # noqa: E402
+import delicias  # noqa: E402
+import libro  # noqa: E402
+
+
+def _revisar(g):
+    comun.revisar_vacios(g)
+    assert len(g["titulo"]) <= 100 and g["titulo"].endswith("#Shorts"), g["titulo"]
+    for e in g["escenas"]:
+        assert not re.search(r"\d", e["voz"]), (g["id"], e["voz"])
+
+
+def test_alchile_recetas_validas():
+    ids = alchile.combinaciones()
+    assert len(ids) == len(set(ids)) and len(ids) >= 2000
+    for i in ids[::7]:
+        _revisar(alchile.guion("2026-12-04", i))
+
+
+def test_delicias_recetas_validas():
+    ids = delicias.combinaciones()
+    assert len(ids) == len(set(ids)) and len(ids) >= 900
+    for i in ids[::5]:
+        _revisar(delicias.guion("2026-12-04", i))
+
+
+def test_libros_completos():
+    libros = cat("libro")["libros"]
+    assert len({b["id"] for b in libros}) == len(libros)
+    for b in libros:
+        assert b["resumen"] and len(b["ideas"]) == 3 and b["pregunta"], b["id"]
+        _revisar(libro.guion("2026-12-04", b))
+
+
+def test_adivina_pistas_no_revelan_el_titulo():
+    if not os.path.exists(os.path.join(RAIZ, "catalogos", "adivina.json")):
+        pytest.skip("sin catálogo de Adivina")
+    from construir_adivina import revela
+    for tipo in ("pelicula", "cancion"):
+        lista = adivina.disponibles(tipo)
+        assert len(lista) >= DIEZ_AÑOS // 2 + 1, tipo
+        for e in lista[::9]:
+            for p in adivina.pistas(e):
+                assert not revela(e["titulo"], p), (e["titulo"], p)
+            _revisar(adivina.guion("2026-12-04", e))
+
+
+def test_revisar_vacios_detiene_null():
+    with pytest.raises(SystemExit):
+        comun.revisar_vacios({"escenas": [{"voz": "Lo dijo null"}], "titulo": "x", "descripcion": "y"})
+    for h in cat("reloj")["horas"][:5]:
+        comun.revisar_vacios(reloj.guion("2026-12-03", h))
+    for e in cat("sabiduria")["entradas"]:
+        comun.revisar_vacios(sabiduria.guion("2026-12-03", e))

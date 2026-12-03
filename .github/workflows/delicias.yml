@@ -1,0 +1,31 @@
+name: "Delicias de México"
+
+on:
+  schedule:
+    - cron: "7 14 * * *"  # 08:07 en Ciudad de México
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Entrada del catálogo (vacío = la que toca hoy). Ej.: tacos|pollo|nopal, agua|0|0"
+        required: false
+      forzar:
+        description: "Generar aunque ya haya video de hoy"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # el historial se guarda en el repositorio
+
+concurrency:
+  group: historial-delicias
+  cancel-in-progress: false
+
+jobs:
+  short:
+    uses: ./.github/workflows/_short.yml
+    with:
+      canal: delicias
+      secreto: YT_TOKEN_DELICIAS
+      id: ${{ inputs.id || '' }}
+      forzar: ${{ inputs.forzar == true }}
+    secrets: inherit

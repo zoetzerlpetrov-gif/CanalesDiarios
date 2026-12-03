@@ -4,23 +4,49 @@ Un Short diario por canal de YouTube, generado y subido de forma automática com
 
 | Canal | Estado | Hora (Ciudad de México) | Flujo |
 |---|---|---|---|
-| @fuentedelasabiduria | activo (piloto) | 06:07 | `.github/workflows/sabiduria.yml` |
-| @elrelojdelalma | activo (piloto) | 06:37 | `.github/workflows/reloj.yml` |
-| @alchilenipica8288 | pendiente | — | — |
-| @deliciasdemexico | pendiente | — | — |
-| @cadadiaunlibro | pendiente | — | — |
-| @AdivinaAdivinadorMx | pendiente | — | — |
+| @fuentedelasabiduria | activo | 06:07 | `.github/workflows/sabiduria.yml` |
+| @elrelojdelalma (La Hora del Alma) | activo | 06:37 | `.github/workflows/reloj.yml` |
+| @AdivinaAdivinadorMx | activo | 07:07 | `.github/workflows/adivina.yml` |
+| @cadadiaunlibro | activo | 07:37 | `.github/workflows/libro.yml` |
+| @deliciasdemexico | activo | 08:07 | `.github/workflows/delicias.yml` |
+| @alchilenipica8288 | activo | 08:37 | `.github/workflows/alchile.yml` |
 
 GitHub a veces arranca los flujos programados con retraso, así que el video puede llegar más tarde de la hora indicada.
 
 ## Cómo funciona
 
-1. **Tema del día.** Se toma del catálogo revisado (`catalogos/<canal>.json`) el siguiente tema que no ha salido en la vuelta actual. El historial está en `historial/<canal>.json`.
+1. **Tema del día.** Se toma del catálogo (`catalogos/`) la siguiente entrada que menos veces ha salido, empezando por lo aprobado. Lo rechazado nunca sale. El historial está en `historial/<canal>.json`.
 2. **Guion.** Lo arma con reglas fijas (`motor/<canal>.py`). No se usa IA para inventar datos.
 3. **Voz.** Kokoro-82M (licencia Apache-2.0), igual que Brújula Diaria. Sabiduría usa la voz `em_alex` y Reloj la voz `ef_dora`.
 4. **Imagen.** Una plantilla HTML por canal (`plantillas/`) con el logo, una paleta distinta cada día y tres disposiciones que se alternan. Playwright la graba cuadro por cuadro.
-5. **Montaje.** ffmpeg une la voz, los efectos y una música de fondo propia (sintetizada, sin licencias de terceros). Formato: 1080×1920, menos de 58 s.
+5. **Montaje.** ffmpeg une la voz, los efectos y una música de fondo propia (sintetizada, sin licencias de terceros). Formato: 1080×1920, menos de 58 s (recetas: hasta 90 s). Si algún texto trae «null», «None» o «undefined», el video no se arma.
 6. **Subida.** `motor/subir.py` comprueba que el token pertenezca al canal correcto y sube el video como privado. Declara voz sintética y que el video no es «hecho para niños».
+
+## Cuántos días alcanza cada canal (meta: más de 10 años sin repetir)
+
+| Canal | De dónde sale la variedad | Días distintos |
+|---|---|---|
+| Fuente de la Sabiduría | Versículos de la Reina-Valera 1909 y frases con fuente tomadas de Wikiquote, alternando un día cada tipo | ver `python3 -m pytest -q tests -k diez` |
+| La Hora del Alma | 39 horas × 12 enfoques (amor, trabajo, dinero…) × 8 acciones, más 61 afirmaciones | 3,783 (10.4 años) |
+| Adivina Adivinador | Películas y canciones conocidas con datos de Wikidata (CC0), un día cada tipo | ver `catalogos/adivina.json` |
+| Al Chile, Ni Pica | 22 chiles (solos o en pareja) × 15 bases × método (cruda, tatemada, cocida, frita, picada) | 2,258 (6.2 años) |
+| Delicias de México | 10 formatos × 12 proteínas × 12 verduras, más aguas frescas sin azúcar | 1,433 (3.9 años) |
+| Cada Día Un Libro | Resúmenes escritos por el canal, por lotes que se aprueban | 46 (lote 1); crece por lotes |
+
+Las pruebas `test_*_diez_años_sin_repetir` fallan si un cambio deja a un canal con menos de 3,653 días.
+
+## Aprobar el contenido
+
+1. Abre la página **Mesa de aprobación** (enlace en la conversación con Claude). Aprueba con **A**, rechaza con **R**, salta con **→**.
+2. Cuando quieras, pide a Claude «pasa mis aprobaciones». Claude lee tus decisiones y actualiza `catalogos/aprobaciones.json` con `herramientas/sincronizar_aprobaciones.py`.
+
+Para regenerar los catálogos grandes:
+
+```bash
+python3 herramientas/descargar_rv1909.py /tmp/rv1909.json
+python3 herramientas/extraer_wikiquote.py eswikiquote-latest-pages-articles.xml /tmp/frases.json
+python3 herramientas/construir_sabiduria.py /tmp/rv1909.json /tmp/frases.json
+```
 
 ## Secretos (Settings → Secrets and variables → Actions)
 
@@ -50,5 +76,5 @@ python3 -m pytest -q tests
 
 - **Fuentes tipográficas:** Cormorant Garamond, Inter y Outfit, con licencia SIL Open Font License.
 - **Versículos:** Reina-Valera 1909, de dominio público, con la ortografía actualizada.
-- **Frases célebres:** citas breves con su obra de origen.
+- **Frases célebres:** citas breves con su obra de origen. Las del catálogo automático vienen de es.wikiquote.org (CC BY-SA 4.0), solo de autores fallecidos antes de 1926, y cada descripción enlaza a su página.
 - **Textos de contexto y aplicación:** propios.

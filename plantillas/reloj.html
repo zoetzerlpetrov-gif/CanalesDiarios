@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>El Reloj del Alma · plantilla</title>
+<title>La Hora del Alma · plantilla</title>
 <style>
   /* 1080×1920. Cielo nocturno con estrellas, reloj digital grande y anillo de 72 puntos (uno por ángel, 20 minutos cada uno).
      Tres disposiciones: 0 anillo de fondo girando; 1 reloj con manecillas; 2 sin anillo, más limpio. */
@@ -109,7 +109,7 @@
       <div class="rueda" data-a="2">${anillo(820, e.numero, 6)}<div class="medio"><div class="n">Ángel nº ${esc(e.numero)}</div><div class="nombre">${esc(e.angel)}</div></div></div>
       <div class="franja" data-a="3">${esc(e.franja)}</div>`;
     else if (e.tipo === "afirmacion") cuerpo = `<span class="etq" data-a="1">Afirmación de hoy</span><div class="afirma" data-a="2">${esc(e.texto)}</div>
-      <div class="tarjeta" data-a="3"><b>Consejo:</b> ${esc(e.consejo)}</div>`;
+      <div class="tarjeta" data-a="3"><b>${esc(e.etiqueta_consejo || "Consejo")}:</b> ${esc(e.consejo)}</div>`;
     else cuerpo = `<img class="logo-grande" data-a="1" src="${m.logo}"><div class="gancho" data-a="2">${esc(e.titulo)}</div>
       <div class="cta" data-a="3">${(e.cta || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div><div class="sub" data-a="4">${esc(m.handle)}</div>`;
     const estrellas = cielo(semilla).map((s) => `<circle cx="${s.x.toFixed(0)}" cy="${s.y.toFixed(0)}" r="${s.t.toFixed(1)}" fill="var(--tinta)" data-f="${s.f.toFixed(2)}"/>`).join("");
