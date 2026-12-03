@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>El Reloj del Alma · plantilla</title>
+<style>
+  /* 1080×1920. Cielo nocturno con estrellas, reloj digital grande y anillo de 72 puntos (uno por ángel, 20 minutos cada uno).
+     Tres disposiciones: 0 anillo de fondo girando; 1 reloj con manecillas; 2 sin anillo, más limpio. */
+  :root { --fondo:#0a0b1a; --fondo2:#1b1d3d; --tinta:#f2f0ff; --gris:#b5b3d6; --acento:#a594ff; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--fondo); }
+  body { font-family: "Outfit", "Inter", "DejaVu Sans", sans-serif; color: var(--tinta); }
+  .lienzo { position: absolute; inset: 0; padding: 110px 80px 120px; display: flex; flex-direction: column; overflow: hidden;
+    background: radial-gradient(60% 40% at 80% 12%, color-mix(in srgb, var(--acento) 38%, transparent), transparent 70%),
+                radial-gradient(70% 45% at 10% 95%, color-mix(in srgb, var(--acento) 22%, transparent), transparent 70%),
+                linear-gradient(175deg, var(--fondo) 0%, var(--fondo2) 100%); }
+  #cielo { position: absolute; inset: 0; }
+  .anillo-fondo { position: absolute; left: 50%; top: 52%; width: 1500px; height: 1500px; margin: -750px 0 0 -750px; opacity: .16; }
+  .v2 .anillo-fondo { display: none; }
+  .cabeza { position: relative; display: flex; align-items: center; gap: 22px; }
+  .cabeza img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px var(--acento), 0 0 40px color-mix(in srgb, var(--acento) 60%, transparent); }
+  .cabeza .nombre { font-weight: 600; font-size: 48px; letter-spacing: .01em; }
+  .cabeza .handle { font-size: 27px; color: var(--gris); margin-top: 4px; }
+  .centro { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 46px; }
+  .reloj { font-weight: 300; font-size: 270px; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums;
+    text-shadow: 0 0 40px color-mix(in srgb, var(--acento) 80%, transparent), 0 0 120px color-mix(in srgb, var(--acento) 50%, transparent); }
+  .reloj .dp { display: inline-block; transform: translateY(-14px); }
+  .analogico { width: 560px; height: 560px; display: none; }
+  .v1 .analogico { display: block; }
+  .v1 .reloj { font-size: 200px; }
+  .gancho { font-weight: 700; font-size: 92px; line-height: 1.06; text-wrap: balance; }
+  .sub { font-size: 40px; color: var(--gris); }
+  .etq { padding: 14px 30px; border-radius: 999px; border: 3px solid var(--acento); color: var(--acento); font-weight: 700; font-size: 32px; letter-spacing: .12em; text-transform: uppercase; }
+  .horita { font-weight: 300; font-size: 120px; letter-spacing: .02em; color: var(--gris); }
+  .cuenta { font-weight: 500; font-size: 76px; font-variant-numeric: tabular-nums; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 22px; }
+  .num { width: 300px; height: 300px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 170px;
+    border: 6px solid var(--acento); box-shadow: 0 0 60px color-mix(in srgb, var(--acento) 55%, transparent), inset 0 0 40px color-mix(in srgb, var(--acento) 30%, transparent); }
+  .tema { font-weight: 700; font-size: 84px; color: var(--acento); text-wrap: balance; }
+  .detalle { font-size: 48px; line-height: 1.32; color: var(--tinta); max-width: 900px; text-wrap: pretty; }
+  .nota { font-size: 34px; color: var(--gris); max-width: 860px; }
+  .rueda { position: relative; width: 820px; height: 820px; }
+  .rueda svg { position: absolute; inset: 0; }
+  .rueda .medio { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px; }
+  .rueda .n { font-size: 44px; color: var(--gris); letter-spacing: .12em; text-transform: uppercase; }
+  .rueda .nombre { font-weight: 700; font-size: 110px; line-height: 1; }
+  .franja { font-size: 50px; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .afirma { font-weight: 600; font-size: 92px; line-height: 1.1; text-wrap: balance; }
+  .tarjeta { background: color-mix(in srgb, var(--tinta) 9%, transparent); border: 3px solid color-mix(in srgb, var(--acento) 60%, transparent);
+    border-radius: 36px; padding: 44px 50px; font-size: 46px; line-height: 1.32; max-width: 900px; text-wrap: pretty; }
+  .tarjeta b { color: var(--acento); }
+  .logo-grande { width: 340px; height: 340px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 8px var(--acento), 0 0 120px color-mix(in srgb, var(--acento) 55%, transparent); }
+  .cta { display: flex; gap: 22px; flex-wrap: wrap; justify-content: center; }
+  .cta span { padding: 20px 32px; border-radius: 22px; border: 3px solid var(--acento); background: color-mix(in srgb, var(--tinta) 8%, transparent); font-size: 42px; font-weight: 600; }
+  .pie { position: relative; display: flex; justify-content: center; gap: 16px; }
+  .pie i { width: 18px; height: 18px; border-radius: 50%; background: color-mix(in srgb, var(--tinta) 25%, transparent); }
+  .pie i.si { background: var(--acento); width: 54px; border-radius: 9px; }
+</style>
+</head>
+<body>
+<div class="lienzo" id="lienzo"></div>
+<script>
+  const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let dur = 5, animados = [], datos = {}, fuentesListas = false;
+  function cargarFuentes(base) {
+    if (fuentesListas) return; fuentesListas = true;
+    const st = document.createElement("style");
+    st.textContent = `@font-face{font-family:"Outfit";src:url("${base}/Outfit.ttf");font-weight:100 900}`;
+    document.head.appendChild(st);
+  }
+  // Estrellas con posiciones fijas (mismo cielo en todas las escenas de un video, distinto cada día).
+  function cielo(semilla) {
+    let s = semilla; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+    return Array.from({ length: 90 }, () => ({ x: r() * 1080, y: r() * 1920, t: 1 + r() * 2.6, f: r() * 6.28 }));
+  }
+  function anillo(tam, resaltar, tick) {
+    const c = tam / 2, rr = c - 30;
+    let s = `<svg viewBox="0 0 ${tam} ${tam}"><circle cx="${c}" cy="${c}" r="${rr}" fill="none" stroke="var(--gris)" stroke-opacity=".35" stroke-width="2"/>`;
+    for (let k = 0; k < 72; k++) {
+      const a = (k / 72) * Math.PI * 2 - Math.PI / 2, x = c + rr * Math.cos(a), y = c + rr * Math.sin(a);
+      const si = k + 1 === resaltar;
+      s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${si ? 20 : tick}" fill="${si ? "var(--acento)" : "var(--tinta)"}" fill-opacity="${si ? 1 : .45}" ${si ? 'id="punto"' : ""}/>`;
+    }
+    return s + "</svg>";
+  }
+  function analogico(hhmm) {
+    const [h, m] = hhmm.split(":").map(Number), ah = ((h % 12) + m / 60) * 30, am = m * 6;
+    let marcas = "";
+    for (let k = 0; k < 12; k++) { const a = k * 30 * Math.PI / 180; marcas += `<line x1="${280 + 230 * Math.sin(a)}" y1="${280 - 230 * Math.cos(a)}" x2="${280 + 255 * Math.sin(a)}" y2="${280 - 255 * Math.cos(a)}" stroke="var(--tinta)" stroke-width="6" stroke-linecap="round"/>`; }
+    return `<svg class="analogico" viewBox="0 0 560 560"><circle cx="280" cy="280" r="268" fill="none" stroke="var(--acento)" stroke-width="6"/>${marcas}
+      <line id="mh" x1="280" y1="280" x2="280" y2="140" stroke="var(--tinta)" stroke-width="16" stroke-linecap="round" style="transform-origin:280px 280px;transform:rotate(${ah}deg)"/>
+      <line id="mm" x1="280" y1="280" x2="280" y2="70" stroke="var(--acento)" stroke-width="10" stroke-linecap="round" style="transform-origin:280px 280px" data-am="${am}"/>
+      <circle cx="280" cy="280" r="16" fill="var(--acento)"/></svg>`;
+  }
+  const minutoAntes = (hhmm) => { let [h, m] = hhmm.split(":").map(Number); m -= 1; if (m < 0) { m = 59; h = (h + 23) % 24; } return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`; };
+  const digitos = (hhmm) => esc(hhmm).replace(":", '<span class="dp">:</span>');
+  window.escena = (e, m, i, n) => {
+    cargarFuentes(m.fuentes);
+    for (const [k, v] of Object.entries(m.paleta || {})) if (/^#[0-9a-f]{6}$/i.test(String(v))) document.documentElement.style.setProperty(`--${k}`, v);
+    dur = e.dur || 5; datos = e;
+    const v = Number(m.variante || 0) % 3;
+    const semilla = Number(String(m.fecha).replace(/-/g, "")) % 233280;
+    let cuerpo = "";
+    if (e.tipo === "portada") cuerpo = `${v === 1 ? analogico(e.hora) : ""}<div class="reloj" id="reloj" data-a="1">${digitos(minutoAntes(e.hora))}</div>
+      <div class="gancho" data-a="2">${esc(e.titulo)}</div><div class="sub" data-a="3">${esc(e.sub)}</div>`;
+    else if (e.tipo === "numerologia") cuerpo = `<div class="horita" data-a="1">${digitos(e.hora)}</div>
+      <div class="cuenta">${esc(e.cuenta).split(" ").map((p, k) => `<span data-c="${k}">${p}</span>`).join("")}</div>
+      <div class="num" data-a="7">${esc(e.numero)}</div><div class="tema" data-a="8">${esc(e.tema)}</div><div class="detalle" data-a="9">${esc(e.detalle)}</div>`;
+    else if (e.tipo === "angel") cuerpo = `<span class="etq" data-a="1">Tradición de los 72 ángeles</span>
+      <div class="rueda" data-a="2">${anillo(820, e.numero, 6)}<div class="medio"><div class="n">Ángel nº ${esc(e.numero)}</div><div class="nombre">${esc(e.angel)}</div></div></div>
+      <div class="franja" data-a="3">${esc(e.franja)}</div>`;
+    else if (e.tipo === "afirmacion") cuerpo = `<span class="etq" data-a="1">Afirmación de hoy</span><div class="afirma" data-a="2">${esc(e.texto)}</div>
+      <div class="tarjeta" data-a="3"><b>Consejo:</b> ${esc(e.consejo)}</div>`;
+    else cuerpo = `<img class="logo-grande" data-a="1" src="${m.logo}"><div class="gancho" data-a="2">${esc(e.titulo)}</div>
+      <div class="cta" data-a="3">${(e.cta || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div><div class="sub" data-a="4">${esc(m.handle)}</div>`;
+    const estrellas = cielo(semilla).map((s) => `<circle cx="${s.x.toFixed(0)}" cy="${s.y.toFixed(0)}" r="${s.t.toFixed(1)}" fill="var(--tinta)" data-f="${s.f.toFixed(2)}"/>`).join("");
+    const cabeza = e.tipo === "cierre" ? `<div class="cabeza" style="visibility:hidden"><img src="${m.logo}"></div>`
+      : `<div class="cabeza"><img src="${m.logo}"><div><div class="nombre">${esc(m.canal)}</div><div class="handle">${esc(m.handle)}</div></div></div>`;
+    const pie = `<div class="pie">${Array.from({ length: n }, (_, k) => `<i class="${k === i ? "si" : ""}"></i>`).join("")}</div>`;
+    const L = document.getElementById("lienzo");
+    L.className = `lienzo v${v}`;
+    L.innerHTML = `<svg id="cielo" viewBox="0 0 1080 1920">${estrellas}</svg><div class="anillo-fondo" id="af">${anillo(1500, 0, 4)}</div>${cabeza}<div class="centro">${cuerpo}</div>${pie}`;
+    animados = [...document.querySelectorAll("[data-a]")];
+    window.aTiempo(0);
+  };
+  const suave = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3));
+  window.aTiempo = (t) => {
+    for (const el of animados) {
+      const k = suave((t - 0.15 - (Number(el.dataset.a) - 1) * 0.3) / 0.5);
+      el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * 50}px)`;
+    }
+    document.querySelectorAll("#cielo circle").forEach((c) => { c.setAttribute("fill-opacity", (0.35 + 0.45 * (0.5 + 0.5 * Math.sin(t * 1.6 + Number(c.dataset.f)))).toFixed(2)); });
+    const af = document.getElementById("af"); if (af) af.style.transform = `rotate(${t * 2}deg)`;
+    const r = document.getElementById("reloj");
+    if (r && datos.tipo === "portada") r.innerHTML = digitos(t < 0.9 ? minutoAntes(datos.hora) : datos.hora);
+    const mm = document.getElementById("mm");
+    if (mm) { const am = Number(mm.dataset.am), k = suave((t - 0.3) / 0.6); mm.style.transform = `rotate(${am - 6 + 6 * k}deg)`; }
+    // Numerología: los términos de la suma aparecen uno a uno.
+    const terms = document.querySelectorAll("[data-c]");
+    terms.forEach((s, k) => { const x = suave((t - 0.5 - k * 0.22) / 0.3); s.style.opacity = x; });
+    const p = document.getElementById("punto"); if (p) p.setAttribute("r", (20 + 6 * Math.sin(t * 4)).toFixed(1));
+  };
+</script>
+</body>
+</html>

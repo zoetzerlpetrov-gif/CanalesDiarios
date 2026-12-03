@@ -1,0 +1,96 @@
+name: Short del día (reutilizable)
+
+# Lo llaman los flujos de cada canal (sabiduria.yml, reloj.yml…). Genera el Short con voz Kokoro y la plantilla del canal,
+# lo deja como artefacto (7 días), lo sube a YouTube SIEMPRE como privado y anota en historial/<canal>.json qué salió.
+# Un video por canal y por día: si el historial ya tiene video de hoy (hora de Ciudad de México), no hace nada.
+on:
+  workflow_call:
+    inputs:
+      canal:
+        required: true
+        type: string
+      secreto:
+        description: "Nombre del secreto con el refresh token del canal (p. ej. YT_TOKEN_RELOJ)"
+        required: true
+        type: string
+      id:
+        description: "Entrada del catálogo a forzar (vacío = la que toca)"
+        required: false
+        type: string
+        default: ""
+      forzar:
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # para guardar el historial
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: ¿Ya hay video de hoy?
+        id: hoy
+        env:
+          CANAL: ${{ inputs.canal }}
+          FORZAR: ${{ inputs.forzar }}
+          ID: ${{ inputs.id }}
+        run: python3 motor/generar.py "$CANAL" /tmp/sondeo --solo-revisar ${ID:+--id "$ID"} $([ "$FORZAR" = "true" ] && echo --forzar)
+      - name: ffmpeg, voz Kokoro y navegador
+        if: steps.hoy.outputs.seguir == '1'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-color-emoji
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "kokoro==0.9.4" soundfile==0.13.1
+          npm install --prefix /tmp/pw --no-save --no-audit --no-fund playwright@1.48.2
+          /tmp/pw/node_modules/.bin/playwright install --with-deps chromium
+      - name: Caché del modelo de voz Kokoro
+        if: steps.hoy.outputs.seguir == '1'
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-82m-v1_0
+      - name: Armar el Short
+        if: steps.hoy.outputs.seguir == '1'
+        id: render
+        env:
+          CANAL: ${{ inputs.canal }}
+          FORZAR: ${{ inputs.forzar }}
+          ID: ${{ inputs.id }}
+          PLAYWRIGHT_MODULE: /tmp/pw/node_modules/playwright
+        run: python3 motor/generar.py "$CANAL" salida ${ID:+--id "$ID"} $([ "$FORZAR" = "true" ] && echo --forzar)
+      - name: Guardar el Short como artefacto
+        if: steps.render.outputs.hay_video == '1'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ${{ inputs.canal }}-${{ github.run_number }}
+          path: |
+            salida/short.mp4
+            salida/miniatura.png
+            salida/descripcion.txt
+            salida/guion.json
+          retention-days: 7
+      - name: Subir a YouTube como privado
+        if: steps.render.outputs.hay_video == '1' && github.ref == 'refs/heads/main'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets[inputs.secreto] }}
+        run: python3 motor/subir.py "${{ inputs.canal }}" salida
+      - name: Guardar el historial (no repetir temas)
+        if: steps.render.outputs.hay_video == '1' && github.ref == 'refs/heads/main'
+        env:
+          CANAL: ${{ inputs.canal }}
+        run: |
+          git config user.name "canales-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add historial/
+          git diff --cached --quiet && { echo "Sin cambios en el historial (no se subió nada)."; exit 0; }
+          git commit -q -m "historial: Short de $CANAL del $(TZ=America/Mexico_City date +%F)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i * 5)); done
+          echo "::error::No se pudo guardar el historial"; exit 1
