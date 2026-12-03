@@ -113,8 +113,16 @@ def de_paises(filas):
     return salida, nombres, cont_de
 
 
+CAPITAL_CORTA = {"Xalapa-Enríquez": "Xalapa", "Toluca de Lerdo": "Toluca", "Chilpancingo de los Bravo": "Chilpancingo",
+                 "Tuxtla Gutiérrez": "Tuxtla Gutiérrez", "Heroica Puebla de Zaragoza": "Puebla", "Santiago de Querétaro": "Querétaro",
+                 "Oaxaca de Juárez": "Oaxaca", "Victoria de Durango": "Durango", "Ciudad Victoria": "Ciudad Victoria"}
+
+
 def de_estados(filas):
     es = agrupa(filas, "capl")
+    for e in es:
+        e["nombre"] = re.sub(r"^Estado de (?!México)", "", e["nombre"])
+        e["capl"] = {CAPITAL_CORTA.get(c, c) for c in e["capl"]}
     caps = [next(iter(e["capl"])) for e in es if len(e["capl"]) == 1]
     nombres = [e["nombre"] for e in es]
     salida = []
@@ -161,13 +169,17 @@ def de_obras(filas, tema, plantilla, minimo):
     return salida
 
 
+ISLAS = set()  # se llena en de_lugares: islas fuera (territorios como Guam confunden «país»)
+
+
 def de_lugares(filas, paises, cont_de):
+    ISLAS.update(f["x"] for f in filas if f.get("c") == "Q23442")
     ls = [x for x in agrupa(filas, "pl") if len(x["pl"]) == 1]
     salida = []
     for x in ls:
         p = next(iter(x["pl"]))
-        t = limpio(x["nombre"])
-        if p not in paises or revela(t, p) or revela(p, t):
+        t = may(limpio(x["nombre"]))
+        if x["x"] in ISLAS or p not in paises or revela(t, p) or revela(p, t):
             continue
         pool = [n for n in paises if cont_de.get(n) == cont_de.get(p)] or paises
         salida.append(pregunta("Lugares del mundo", f"¿En qué país se encuentra «{t}»?", p, falsas(x["x"], p, pool), x["links"]))
@@ -249,11 +261,16 @@ def main(trivia_json, p_json):
     if "pinturas" in raw:
         qs += de_obras(raw["pinturas"], "Arte", "¿Quién pintó «{t}»?", 30)
     if "libros" in raw:
-        qs += de_obras(raw["libros"], "Literatura", "¿Quién escribió «{t}»?", 40)
+        qs += de_obras(raw["libros"], "Literatura", "¿Quién escribió «{t}»?", 55)
     if "lugares" in raw:
         qs += de_lugares(raw["lugares"], paises, cont_de)
-    if "personas" in raw:
-        qs += de_personas(raw["personas"], paises, cont_de)
+    from descargar_trivia import OFICIOS
+    filas = []
+    for oc, dep in OFICIOS.items():
+        for f in raw.get("personas_" + oc, []):
+            filas.append({**f, "dl": dep} if dep else f)
+    if filas:
+        qs += de_personas(filas, paises, cont_de)
     qs += de_peliculas(json.load(open(p_json, encoding="utf-8")))
     # Canciones fuera: en Wikidata el intérprete a menudo es una versión o un invitado («God Save the King» → Sarah Brightman).
     qs += de_manual()

@@ -45,13 +45,20 @@ CONSULTAS = {
                      wd:Q33506 wd:Q12280 wd:Q483110 wd:Q46831 wd:Q8514 wd:Q23442 wd:Q34038 wd:Q8072 wd:Q16560 wd:Q44539 wd:Q1107656 }}
         ?x wdt:P31 ?c; wikibase:sitelinks ?links. FILTER(?links >= 45) ?x wdt:P17 ?p. ?p wikibase:sitelinks ?plinks.
         ?x rdfs:label ?xl. {ES.format(v='?xl')} {lab('pl', 'p')} }}""",
-    "personas": f"""SELECT ?x ?xl ?links ?nac ?pl ?dl WHERE {{
-        ?x wikibase:sitelinks ?links. FILTER(?links >= 90) ?x wdt:P31 wd:Q5.
+}
+
+
+# Personas por oficio (una consulta por oficio: buscar en todos los humanos a la vez excede el tiempo de Wikidata).
+OFICIOS = {"Q937857": "fútbol", "Q10833314": "tenis", "Q3665646": "baloncesto", "Q11338576": "boxeo", "Q10841764": "Fórmula 1",
+           "Q10871364": "béisbol", "Q11513337": "atletismo", "Q10843402": "natación", "Q2309784": "ciclismo",
+           "Q177220": None, "Q33999": None, "Q1028181": None, "Q36180": None, "Q901": None, "Q36834": None, "Q82955": None}
+for _oc, _dep in OFICIOS.items():
+    _min = 60 if _dep else 110
+    CONSULTAS["personas_" + _oc] = f"""SELECT ?x ?xl ?links ?nac ?pl WHERE {{
+        ?x wdt:P106 wd:{_oc}; wikibase:sitelinks ?links. FILTER(?links >= {_min}) ?x wdt:P31 wd:Q5.
         OPTIONAL {{ ?x wdt:P569 ?n. BIND(YEAR(?n) AS ?nac) }}
         OPTIONAL {{ ?x wdt:P27 ?p. ?p wdt:P31 wd:Q3624078. {lab('pl', 'p')} }}
-        OPTIONAL {{ ?x wdt:P641 ?d. {lab('dl', 'd')} }}
-        ?x rdfs:label ?xl. {ES.format(v='?xl')} }}""",
-}
+        ?x rdfs:label ?xl. {ES.format(v='?xl')} }}"""
 
 
 def main(salida):
