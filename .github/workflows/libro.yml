@@ -2,7 +2,7 @@ name: "Cada Día Un Libro"
 
 on:
   schedule:
-    - cron: "37 13 * * *"  # 07:37 en Ciudad de México
+    - cron: "37 8 * * *"  # 02:37 en Ciudad de México
   workflow_dispatch:
     inputs:
       id:

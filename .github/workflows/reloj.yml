@@ -2,7 +2,7 @@ name: "La Hora del Alma"
 
 on:
   schedule:
-    - cron: "37 12 * * *"  # 06:37 en Ciudad de México
+    - cron: "37 7 * * *"  # 01:37 en Ciudad de México
   workflow_dispatch:
     inputs:
       id:

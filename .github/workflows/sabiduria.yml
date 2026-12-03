@@ -2,7 +2,7 @@ name: "Fuente de la Sabiduría"
 
 on:
   schedule:
-    - cron: "7 12 * * *"  # 06:07 en Ciudad de México
+    - cron: "7 7 * * *"  # 01:07 en Ciudad de México
   workflow_dispatch:
     inputs:
       id:

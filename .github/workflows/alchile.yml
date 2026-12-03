@@ -2,7 +2,7 @@ name: "Al Chile, Ni Pica"
 
 on:
   schedule:
-    - cron: "37 14 * * *"  # 08:37 en Ciudad de México
+    - cron: "37 9 * * *"  # 03:37 en Ciudad de México
   workflow_dispatch:
     inputs:
       id:

@@ -2,7 +2,7 @@ name: "Delicias de México"
 
 on:
   schedule:
-    - cron: "7 14 * * *"  # 08:07 en Ciudad de México
+    - cron: "7 9 * * *"  # 03:07 en Ciudad de México
   workflow_dispatch:
     inputs:
       id:
