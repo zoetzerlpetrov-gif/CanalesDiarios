@@ -1,0 +1,31 @@
+name: "Cada Día Un Libro"
+
+on:
+  schedule:
+    - cron: "37 13 * * *"  # 07:37 en Ciudad de México
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Entrada del catálogo (vacío = la que toca hoy). Ej.: quijote, principito"
+        required: false
+      forzar:
+        description: "Generar aunque ya haya video de hoy"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # el historial se guarda en el repositorio
+
+concurrency:
+  group: historial-libro
+  cancel-in-progress: false
+
+jobs:
+  short:
+    uses: ./.github/workflows/_short.yml
+    with:
+      canal: libro
+      secreto: YT_TOKEN_LIBRO
+      id: ${{ inputs.id || '' }}
+      forzar: ${{ inputs.forzar == true }}
+    secrets: inherit

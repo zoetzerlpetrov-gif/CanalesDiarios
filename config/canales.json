@@ -1,50 +1,442 @@
 {
-  "_nota": "Un canal por clave. «activo»: si el flujo diario lo genera. «secreto»: nombre del secreto de GitHub con su refresh token. Horarios en .github/workflows/<canal>.yml (hora de Ciudad de México en el comentario).",
-  "duracion_max_s": 58,
-  "canales": {
-    "sabiduria": {
-      "activo": true,
-      "nombre": "Fuente de la Sabiduría",
-      "handle": "@fuentedelasabiduria",
-      "secreto": "YT_TOKEN_SABIDURIA",
-      "logo": "logos/sabiduria.jpg",
-      "plantilla": "sabiduria.html",
-      "voz": "kokoro:em_alex",
-      "categoria": "27",
-      "hashtags": ["FraseDelDía", "Reflexión", "Sabiduría", "Motivación"],
-      "acorde": [146.83, 220.0, 293.66, 369.99],
-      "paletas": [
-        {"nombre": "pergamino", "fondo": "#f6f0e4", "fondo2": "#e9dcc2", "tinta": "#2a2218", "gris": "#5f513d", "acento": "#9a6a14"},
-        {"nombre": "noche-dorada", "fondo": "#14120f", "fondo2": "#2a241a", "tinta": "#f5ecd9", "gris": "#c4b69a", "acento": "#d9a84e"},
-        {"nombre": "marfil-turquesa", "fondo": "#f3f5f1", "fondo2": "#dce8e4", "tinta": "#1d2b2c", "gris": "#4c5f5e", "acento": "#1b6f79"},
-        {"nombre": "azul-tinta", "fondo": "#0f1b26", "fondo2": "#1d3346", "tinta": "#eef3f6", "gris": "#a9bccb", "acento": "#e0b562"},
-        {"nombre": "salvia", "fondo": "#eef1e8", "fondo2": "#d9e2cc", "tinta": "#232a1c", "gris": "#535f49", "acento": "#7a5716"},
-        {"nombre": "rosa-palo", "fondo": "#f7eeec", "fondo2": "#ebd9d3", "tinta": "#2e2020", "gris": "#664e4b", "acento": "#97482f"}
-      ]
+ "_nota": "Un canal por clave. «activo»: si el flujo diario lo genera. «secreto»: nombre del secreto de GitHub con su refresh token. Horarios en .github/workflows/<canal>.yml (hora de Ciudad de México en el comentario).",
+ "duracion_max_s": 58,
+ "canales": {
+  "sabiduria": {
+   "activo": true,
+   "nombre": "Fuente de la Sabiduría",
+   "handle": "@fuentedelasabiduria",
+   "secreto": "YT_TOKEN_SABIDURIA",
+   "logo": "logos/sabiduria.jpg",
+   "plantilla": "sabiduria.html",
+   "voz": "kokoro:em_alex",
+   "categoria": "27",
+   "hashtags": [
+    "FraseDelDía",
+    "Reflexión",
+    "Sabiduría",
+    "Motivación"
+   ],
+   "acorde": [
+    146.83,
+    220.0,
+    293.66,
+    369.99
+   ],
+   "paletas": [
+    {
+     "nombre": "pergamino",
+     "fondo": "#f6f0e4",
+     "fondo2": "#e9dcc2",
+     "tinta": "#2a2218",
+     "gris": "#5f513d",
+     "acento": "#9a6a14"
     },
-    "reloj": {
-      "activo": true,
-      "nombre": "El Reloj del Alma",
-      "handle": "@elrelojdelalma",
-      "secreto": "YT_TOKEN_RELOJ",
-      "logo": "logos/reloj.jpg",
-      "plantilla": "reloj.html",
-      "voz": "kokoro:ef_dora",
-      "categoria": "22",
-      "hashtags": ["HorasEspejo", "Numerología", "Ángeles", "Espiritualidad"],
-      "acorde": [130.81, 196.0, 261.63, 392.0],
-      "paletas": [
-        {"nombre": "medianoche", "fondo": "#0a0b1a", "fondo2": "#1b1d3d", "tinta": "#f2f0ff", "gris": "#b5b3d6", "acento": "#a594ff"},
-        {"nombre": "aurora", "fondo": "#061a1f", "fondo2": "#0f3a45", "tinta": "#e9fbff", "gris": "#a3cdd6", "acento": "#5fd6c8"},
-        {"nombre": "violeta", "fondo": "#140a1f", "fondo2": "#321a4a", "tinta": "#f7efff", "gris": "#c8b2dc", "acento": "#d38cff"},
-        {"nombre": "carbon-azul", "fondo": "#111418", "fondo2": "#222a35", "tinta": "#f1f4f8", "gris": "#b0bac6", "acento": "#7fb2ff"},
-        {"nombre": "indigo-oro", "fondo": "#0e0f24", "fondo2": "#23265a", "tinta": "#f3f1ff", "gris": "#bdbbe0", "acento": "#f2c76e"},
-        {"nombre": "ciruela", "fondo": "#1a0c16", "fondo2": "#3d1a33", "tinta": "#fff0f8", "gris": "#d8b3c8", "acento": "#ff9ec7"}
-      ]
+    {
+     "nombre": "noche-dorada",
+     "fondo": "#14120f",
+     "fondo2": "#2a241a",
+     "tinta": "#f5ecd9",
+     "gris": "#c4b69a",
+     "acento": "#d9a84e"
     },
-    "adivina": {"activo": false, "nombre": "Adivina Adivinador Mx", "handle": "@AdivinaAdivinadorMx", "secreto": "YT_TOKEN_ADIVINA", "logo": "logos/adivina.jpg"},
-    "libro": {"activo": false, "nombre": "Cada Día Un Libro", "handle": "@cadadiaunlibro", "secreto": "YT_TOKEN_LIBRO", "logo": "logos/libro.jpg"},
-    "delicias": {"activo": false, "nombre": "Delicias de México", "handle": "@deliciasdemexico", "secreto": "YT_TOKEN_DELICIAS", "logo": "logos/delicias.jpg"},
-    "alchile": {"activo": false, "nombre": "Al Chile, Ni Pica", "handle": "@alchilenipica8288", "secreto": "YT_TOKEN_ALCHILE", "logo": "logos/alchile.jpg"}
+    {
+     "nombre": "marfil-turquesa",
+     "fondo": "#f3f5f1",
+     "fondo2": "#dce8e4",
+     "tinta": "#1d2b2c",
+     "gris": "#4c5f5e",
+     "acento": "#1b6f79"
+    },
+    {
+     "nombre": "azul-tinta",
+     "fondo": "#0f1b26",
+     "fondo2": "#1d3346",
+     "tinta": "#eef3f6",
+     "gris": "#a9bccb",
+     "acento": "#e0b562"
+    },
+    {
+     "nombre": "salvia",
+     "fondo": "#eef1e8",
+     "fondo2": "#d9e2cc",
+     "tinta": "#232a1c",
+     "gris": "#535f49",
+     "acento": "#7a5716"
+    },
+    {
+     "nombre": "rosa-palo",
+     "fondo": "#f7eeec",
+     "fondo2": "#ebd9d3",
+     "tinta": "#2e2020",
+     "gris": "#664e4b",
+     "acento": "#97482f"
+    }
+   ]
+  },
+  "reloj": {
+   "activo": true,
+   "nombre": "La Hora del Alma",
+   "handle": "@elrelojdelalma",
+   "secreto": "YT_TOKEN_RELOJ",
+   "logo": "logos/reloj.jpg",
+   "plantilla": "reloj.html",
+   "voz": "kokoro:ef_dora",
+   "categoria": "22",
+   "hashtags": [
+    "HorasEspejo",
+    "Numerología",
+    "Ángeles",
+    "Espiritualidad"
+   ],
+   "acorde": [
+    130.81,
+    196.0,
+    261.63,
+    392.0
+   ],
+   "paletas": [
+    {
+     "nombre": "medianoche",
+     "fondo": "#0a0b1a",
+     "fondo2": "#1b1d3d",
+     "tinta": "#f2f0ff",
+     "gris": "#b5b3d6",
+     "acento": "#a594ff"
+    },
+    {
+     "nombre": "aurora",
+     "fondo": "#061a1f",
+     "fondo2": "#0f3a45",
+     "tinta": "#e9fbff",
+     "gris": "#a3cdd6",
+     "acento": "#5fd6c8"
+    },
+    {
+     "nombre": "violeta",
+     "fondo": "#140a1f",
+     "fondo2": "#321a4a",
+     "tinta": "#f7efff",
+     "gris": "#c8b2dc",
+     "acento": "#d38cff"
+    },
+    {
+     "nombre": "carbon-azul",
+     "fondo": "#111418",
+     "fondo2": "#222a35",
+     "tinta": "#f1f4f8",
+     "gris": "#b0bac6",
+     "acento": "#7fb2ff"
+    },
+    {
+     "nombre": "indigo-oro",
+     "fondo": "#0e0f24",
+     "fondo2": "#23265a",
+     "tinta": "#f3f1ff",
+     "gris": "#bdbbe0",
+     "acento": "#f2c76e"
+    },
+    {
+     "nombre": "ciruela",
+     "fondo": "#1a0c16",
+     "fondo2": "#3d1a33",
+     "tinta": "#fff0f8",
+     "gris": "#d8b3c8",
+     "acento": "#ff9ec7"
+    }
+   ]
+  },
+  "adivina": {
+   "activo": true,
+   "nombre": "Adivina Adivinador Mx",
+   "handle": "@AdivinaAdivinadorMx",
+   "secreto": "YT_TOKEN_ADIVINA",
+   "logo": "logos/adivina.jpg",
+   "plantilla": "tarjetas.html",
+   "estilo": "juego",
+   "voz": "kokoro:em_santa",
+   "categoria": "24",
+   "duracion_max_s": 80,
+   "hashtags": [
+    "Adivina",
+    "Trivia",
+    "Reto"
+   ],
+   "acorde": [
+    130.81,
+    196.0,
+    261.63,
+    329.63
+   ],
+   "paletas": [
+    {
+     "nombre": "neon",
+     "fondo": "#0b0820",
+     "fondo2": "#1c1450",
+     "tinta": "#f5f3ff",
+     "gris": "#c2bbf0",
+     "acento": "#ffd23f"
+    },
+    {
+     "nombre": "cine",
+     "fondo": "#120d0d",
+     "fondo2": "#2b1a1a",
+     "tinta": "#fff6f0",
+     "gris": "#e0c6bb",
+     "acento": "#ff4d4d"
+    },
+    {
+     "nombre": "pop",
+     "fondo": "#06141c",
+     "fondo2": "#0d2e40",
+     "tinta": "#eefaff",
+     "gris": "#a9d6ea",
+     "acento": "#3fe0ff"
+    },
+    {
+     "nombre": "lima",
+     "fondo": "#0b1508",
+     "fondo2": "#1d3314",
+     "tinta": "#f3fff0",
+     "gris": "#bfe3b3",
+     "acento": "#9bff5c"
+    },
+    {
+     "nombre": "magenta",
+     "fondo": "#170717",
+     "fondo2": "#3a0e3a",
+     "tinta": "#fff0ff",
+     "gris": "#e2b8e2",
+     "acento": "#ff5cf0"
+    },
+    {
+     "nombre": "naranja",
+     "fondo": "#1a0e02",
+     "fondo2": "#3a2006",
+     "tinta": "#fff7ec",
+     "gris": "#e9cfa8",
+     "acento": "#ffa133"
+    }
+   ]
+  },
+  "libro": {
+   "activo": true,
+   "nombre": "Cada Día Un Libro",
+   "handle": "@cadadiaunlibro",
+   "secreto": "YT_TOKEN_LIBRO",
+   "logo": "logos/libro.jpg",
+   "plantilla": "tarjetas.html",
+   "estilo": "libro",
+   "voz": "kokoro:em_alex",
+   "categoria": "27",
+   "duracion_max_s": 58,
+   "hashtags": [
+    "Libros",
+    "Lectura",
+    "ResumenDeLibros"
+   ],
+   "acorde": [
+    110.0,
+    164.81,
+    220.0,
+    329.63
+   ],
+   "paletas": [
+    {
+     "nombre": "tinta",
+     "fondo": "#0f1420",
+     "fondo2": "#1e2738",
+     "tinta": "#f2f4f8",
+     "gris": "#b9c2d3",
+     "acento": "#e0b45a"
+    },
+    {
+     "nombre": "biblioteca",
+     "fondo": "#1a1410",
+     "fondo2": "#33271e",
+     "tinta": "#f8f1e8",
+     "gris": "#d6c5b0",
+     "acento": "#d99a4e"
+    },
+    {
+     "nombre": "papel",
+     "fondo": "#f4efe6",
+     "fondo2": "#e8dfcf",
+     "tinta": "#1d1a15",
+     "gris": "#4e463a",
+     "acento": "#8a3b12"
+    },
+    {
+     "nombre": "azul",
+     "fondo": "#eef2f8",
+     "fondo2": "#dde5f0",
+     "tinta": "#0e1a2b",
+     "gris": "#3b4a60",
+     "acento": "#2a5db0"
+    },
+    {
+     "nombre": "verde",
+     "fondo": "#0c1a16",
+     "fondo2": "#16302a",
+     "tinta": "#eef8f4",
+     "gris": "#b2d1c6",
+     "acento": "#5cc7a0"
+    },
+    {
+     "nombre": "vino",
+     "fondo": "#1d0b10",
+     "fondo2": "#3a1620",
+     "tinta": "#fbf0f2",
+     "gris": "#dcbcc4",
+     "acento": "#ff7d97"
+    }
+   ]
+  },
+  "delicias": {
+   "activo": true,
+   "nombre": "Delicias de México",
+   "handle": "@deliciasdemexico",
+   "secreto": "YT_TOKEN_DELICIAS",
+   "logo": "logos/delicias.jpg",
+   "plantilla": "tarjetas.html",
+   "estilo": "cocina",
+   "voz": "kokoro:ef_dora",
+   "categoria": "26",
+   "duracion_max_s": 90,
+   "hashtags": [
+    "RecetasSaludables",
+    "ComidaMexicana",
+    "RecetasFáciles"
+   ],
+   "acorde": [
+    174.61,
+    261.63,
+    349.23,
+    440.0
+   ],
+   "paletas": [
+    {
+     "nombre": "aguacate",
+     "fondo": "#f3f7ea",
+     "fondo2": "#e2ecd0",
+     "tinta": "#17230f",
+     "gris": "#45553a",
+     "acento": "#3f7d20"
+    },
+    {
+     "nombre": "talavera",
+     "fondo": "#eef3fb",
+     "fondo2": "#dbe5f5",
+     "tinta": "#0f1b33",
+     "gris": "#3c4a66",
+     "acento": "#1f4fbf"
+    },
+    {
+     "nombre": "jamaica",
+     "fondo": "#fbeef2",
+     "fondo2": "#f3d9e2",
+     "tinta": "#2a0f1b",
+     "gris": "#5d3846",
+     "acento": "#b0245a"
+    },
+    {
+     "nombre": "maiz",
+     "fondo": "#fbf5e6",
+     "fondo2": "#f2e6c4",
+     "tinta": "#2a2110",
+     "gris": "#5a4a2a",
+     "acento": "#9a5f00"
+    },
+    {
+     "nombre": "nopal",
+     "fondo": "#edf6f2",
+     "fondo2": "#d6ebe1",
+     "tinta": "#0e2a1f",
+     "gris": "#3c5a4d",
+     "acento": "#1b7a55"
+    },
+    {
+     "nombre": "barro",
+     "fondo": "#f8efe9",
+     "fondo2": "#efdcd0",
+     "tinta": "#2b170f",
+     "gris": "#5e4033",
+     "acento": "#b2471c"
+    }
+   ]
+  },
+  "alchile": {
+   "activo": true,
+   "nombre": "Al Chile, Ni Pica",
+   "handle": "@alchilenipica8288",
+   "secreto": "YT_TOKEN_ALCHILE",
+   "logo": "logos/alchile.jpg",
+   "plantilla": "tarjetas.html",
+   "estilo": "chile",
+   "voz": "kokoro:em_alex",
+   "categoria": "26",
+   "duracion_max_s": 90,
+   "hashtags": [
+    "Salsa",
+    "SalsaMexicana",
+    "RecetasMexicanas"
+   ],
+   "acorde": [
+    146.83,
+    220.0,
+    293.66,
+    369.99
+   ],
+   "paletas": [
+    {
+     "nombre": "brasa",
+     "fondo": "#1a0b07",
+     "fondo2": "#3b130b",
+     "tinta": "#fff4ec",
+     "gris": "#f0c4ad",
+     "acento": "#ff5a36"
+    },
+    {
+     "nombre": "comal",
+     "fondo": "#14110f",
+     "fondo2": "#2e2620",
+     "tinta": "#fbf3ea",
+     "gris": "#d8c6b4",
+     "acento": "#f2a03d"
+    },
+    {
+     "nombre": "verde",
+     "fondo": "#08160d",
+     "fondo2": "#153222",
+     "tinta": "#effbf1",
+     "gris": "#b6dcc0",
+     "acento": "#5fd17a"
+    },
+    {
+     "nombre": "tamarindo",
+     "fondo": "#1c0f05",
+     "fondo2": "#3d2410",
+     "tinta": "#fff3e3",
+     "gris": "#e3c7a3",
+     "acento": "#ffae42"
+    },
+    {
+     "nombre": "jamaica",
+     "fondo": "#1c0619",
+     "fondo2": "#3d0f37",
+     "tinta": "#fff0fb",
+     "gris": "#e7bfe0",
+     "acento": "#ff5fae"
+    },
+    {
+     "nombre": "molcajete",
+     "fondo": "#111214",
+     "fondo2": "#26282d",
+     "tinta": "#f3f4f6",
+     "gris": "#c2c6cd",
+     "acento": "#ff7a45"
+    }
+   ]
   }
+ }
 }

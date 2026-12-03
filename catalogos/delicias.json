@@ -1,0 +1,321 @@
+{
+ "_nota": "Reglas para recetas saludables mexicanas. «Saludable» aquí significa: sin freír, con verdura en cada plato, tortilla de maíz y sin azúcar añadida en bebidas. No se dan calorías ni promesas de salud.",
+ "proteinas": [
+  {
+   "id": "pollo",
+   "nombre": "pollo deshebrado",
+   "ing": "1 pechuga de pollo cocida y deshebrada",
+   "prep": "Cuece la pechuga en agua con ajo, cebolla y sal unos 25 minutos; deja entibiar y deshébrala."
+  },
+  {
+   "id": "frijol",
+   "nombre": "frijoles",
+   "ing": "1 taza de frijoles de la olla escurridos",
+   "prep": "Calienta los frijoles y machaca la mitad para que queden cremosos sin usar manteca."
+  },
+  {
+   "id": "huevo",
+   "nombre": "huevo",
+   "ing": "3 huevos",
+   "prep": "Bate los huevos con una pizca de sal y cocínalos en sartén antiadherente sin aceite, moviendo suave."
+  },
+  {
+   "id": "pescado",
+   "nombre": "pescado",
+   "ing": "2 filetes de pescado blanco",
+   "prep": "Sazona los filetes con limón, ajo y sal, y cocínalos en sartén caliente 3 minutos por lado."
+  },
+  {
+   "id": "champinon",
+   "nombre": "champiñones",
+   "ing": "250 gramos de champiñones rebanados",
+   "prep": "Saltea los champiñones en sartén caliente con un chorrito de aceite de oliva hasta que suelten su jugo y se doren."
+  },
+  {
+   "id": "res",
+   "nombre": "bistec de res",
+   "ing": "300 gramos de bistec de res magro",
+   "prep": "Asa el bistec en comal bien caliente 2 minutos por lado y córtalo en tiras delgadas."
+  },
+  {
+   "id": "lenteja",
+   "nombre": "lentejas",
+   "ing": "1 taza de lentejas cocidas",
+   "prep": "Calienta las lentejas con un poco de su caldo, ajo y comino hasta que se sequen un poco."
+  },
+  {
+   "id": "garbanzo",
+   "nombre": "garbanzos",
+   "ing": "1 taza de garbanzos cocidos",
+   "prep": "Dora los garbanzos en sartén con paprika, comino y sal hasta que estén crujientes por fuera."
+  },
+  {
+   "id": "panela",
+   "nombre": "queso panela",
+   "ing": "200 gramos de queso panela en rebanadas",
+   "prep": "Asa las rebanadas de panela en comal caliente hasta que tengan marcas doradas."
+  },
+  {
+   "id": "atun",
+   "nombre": "atún",
+   "ing": "1 lata de atún en agua escurrido",
+   "prep": "Mezcla el atún con jugo de limón, cebolla picada y pimienta."
+  },
+  {
+   "id": "camaron",
+   "nombre": "camarón",
+   "ing": "250 gramos de camarones limpios",
+   "prep": "Saltea los camarones con ajo en sartén caliente 2 minutos, hasta que se pongan rosados."
+  },
+  {
+   "id": "tofu",
+   "nombre": "tofu",
+   "ing": "200 gramos de tofu firme",
+   "prep": "Desmorona el tofu y dóralo en sartén con cúrcuma, ajo y sal, como si fuera huevo revuelto."
+  }
+ ],
+ "verduras": [
+  {
+   "id": "calabacita",
+   "nombre": "calabacita",
+   "ing": "2 calabacitas en cubos",
+   "prep": "Saltea la calabacita con cebolla 5 minutos; debe quedar firme."
+  },
+  {
+   "id": "nopal",
+   "nombre": "nopales",
+   "ing": "3 nopales en tiras",
+   "prep": "Asa los nopales en comal hasta que cambien de color y se seque su baba."
+  },
+  {
+   "id": "rajas",
+   "nombre": "rajas poblanas",
+   "ing": "2 chiles poblanos",
+   "prep": "Asa los poblanos, déjalos sudar en una bolsa 10 minutos, pélalos y córtalos en rajas."
+  },
+  {
+   "id": "espinaca",
+   "nombre": "espinaca",
+   "ing": "2 tazas de espinaca",
+   "prep": "Saltea la espinaca 1 minuto, solo hasta que se marchite."
+  },
+  {
+   "id": "elote",
+   "nombre": "elote",
+   "ing": "1 taza de granos de elote",
+   "prep": "Dora los granos de elote en sartén seca hasta que tengan puntos tostados."
+  },
+  {
+   "id": "col",
+   "nombre": "col morada",
+   "ing": "2 tazas de col morada fileteada",
+   "prep": "Mezcla la col con jugo de limón y sal, y déjala reposar 10 minutos."
+  },
+  {
+   "id": "pimiento",
+   "nombre": "pimientos",
+   "ing": "2 pimientos de colores en tiras",
+   "prep": "Saltea los pimientos con cebolla a fuego alto 4 minutos."
+  },
+  {
+   "id": "chayote",
+   "nombre": "chayote",
+   "ing": "1 chayote en cubos",
+   "prep": "Cuece el chayote al vapor 8 minutos."
+  },
+  {
+   "id": "zanahoria",
+   "nombre": "zanahoria",
+   "ing": "2 zanahorias ralladas",
+   "prep": "Ralla la zanahoria y mézclala con limón y una pizca de sal."
+  },
+  {
+   "id": "ejote",
+   "nombre": "ejotes",
+   "ing": "1 taza de ejotes en trozos",
+   "prep": "Cuece los ejotes en agua con sal 4 minutos y pásalos a agua fría."
+  },
+  {
+   "id": "brocoli",
+   "nombre": "brócoli",
+   "ing": "1 taza de floretes de brócoli",
+   "prep": "Cuece el brócoli al vapor 4 minutos; debe quedar verde brillante."
+  },
+  {
+   "id": "jicama",
+   "nombre": "jícama",
+   "ing": "1 taza de jícama en bastones",
+   "prep": "Pela la jícama y córtala en bastones delgados; se usa cruda."
+  }
+ ],
+ "formatos": [
+  {
+   "id": "tacos",
+   "nombre": "Tacos de {p} con {v}",
+   "base": "6 tortillas de maíz",
+   "armado": "Calienta las tortillas en comal y rellénalas con {p} y {v}.",
+   "final": "Agrega salsa verde, cilantro y unas gotas de limón."
+  },
+  {
+   "id": "tostadas",
+   "nombre": "Tostadas horneadas de {p} con {v}",
+   "base": "6 tortillas de maíz",
+   "armado": "Hornea las tortillas a 180 grados unos 10 minutos, hasta que estén crujientes, y unta o acomoda encima {p} y {v}.",
+   "final": "Termina con lechuga picada, salsa y un poco de queso fresco."
+  },
+  {
+   "id": "tazon",
+   "nombre": "Tazón mexicano de {p} con {v}",
+   "base": "1 taza de arroz integral cocido",
+   "armado": "En un tazón sirve el arroz y acomoda encima {p} y {v} por secciones.",
+   "final": "Agrega aguacate en rebanadas, pico de gallo y limón."
+  },
+  {
+   "id": "quesadillas",
+   "nombre": "Quesadillas al comal de {p} con {v}",
+   "base": "6 tortillas de maíz y 1 taza de queso Oaxaca deshebrado",
+   "armado": "Pon en cada tortilla un poco de queso, {p} y {v}; dóblala y cocina en comal sin aceite hasta que el queso se derrita.",
+   "final": "Acompaña con salsa y una ensalada de pepino."
+  },
+  {
+   "id": "ensalada",
+   "nombre": "Ensalada mexicana de {p} con {v}",
+   "base": "4 tazas de lechuga o mezcla de hojas",
+   "armado": "En un tazón grande mezcla las hojas con {p} y {v}.",
+   "final": "Adereza con limón, aceite de oliva, sal y pepitas tostadas."
+  },
+  {
+   "id": "burritos",
+   "nombre": "Burritos de {p} con {v} en tortilla de maíz grande",
+   "base": "4 tortillas de maíz grandes",
+   "armado": "Calienta las tortillas, rellénalas con {p} y {v} y enróllalas bien apretadas.",
+   "final": "Dóralas en comal por fuera y sirve con salsa roja."
+  },
+  {
+   "id": "enfrijoladas",
+   "nombre": "Enfrijoladas de {p} con {v}",
+   "base": "8 tortillas de maíz y 2 tazas de frijoles licuados con su caldo",
+   "armado": "Calienta los frijoles licuados en una olla; pasa cada tortilla caliente por los frijoles, rellénala con {p} y {v} y dóblala.",
+   "final": "Báñalas con más frijoles y termina con cebolla, queso fresco y un poco de crema ligera."
+  },
+  {
+   "id": "sopa",
+   "nombre": "Caldo casero de {v} con {p}",
+   "base": "1 litro de caldo de pollo o de verduras y 2 jitomates licuados",
+   "armado": "Hierve el caldo con el jitomate licuado 5 minutos; agrega {v} y {p} y cocina 10 minutos más a fuego bajo.",
+   "final": "Sirve con limón, cilantro picado y chile al gusto."
+  },
+  {
+   "id": "lechuga",
+   "nombre": "Tacos de lechuga con {p} y {v}",
+   "base": "8 hojas grandes de lechuga orejona",
+   "armado": "Lava y seca las hojas de lechuga y úsalas como tortilla: rellénalas con {p} y {v}.",
+   "final": "Agrega pico de gallo, aguacate y unas gotas de limón."
+  },
+  {
+   "id": "sopes",
+   "nombre": "Sopes al comal de {p} con {v}",
+   "base": "8 sopes de maíz crudos y 1 taza de frijoles refritos sin manteca",
+   "armado": "Cuece los sopes en comal sin aceite, voltéalos y unta frijoles; acomoda encima {p} y {v}.",
+   "final": "Termina con lechuga, queso fresco y salsa."
+  }
+ ],
+ "aguas": {
+  "frutas": [
+   [
+    "jamaica",
+    "1/2 taza de flor de jamaica, hervida 10 minutos y colada"
+   ],
+   [
+    "pepino",
+    "2 pepinos con cáscara"
+   ],
+   [
+    "sandía",
+    "3 tazas de sandía en cubos"
+   ],
+   [
+    "melón",
+    "3 tazas de melón en cubos"
+   ],
+   [
+    "piña",
+    "2 tazas de piña en cubos"
+   ],
+   [
+    "guayaba",
+    "6 guayabas"
+   ],
+   [
+    "mango",
+    "2 mangos"
+   ],
+   [
+    "fresa",
+    "2 tazas de fresas"
+   ],
+   [
+    "mandarina",
+    "el jugo de 8 mandarinas"
+   ],
+   [
+    "toronja",
+    "el jugo de 2 toronjas"
+   ],
+   [
+    "papaya",
+    "2 tazas de papaya"
+   ],
+   [
+    "tamarindo",
+    "1 taza de pulpa de tamarindo remojada"
+   ],
+   [
+    "limón con chía",
+    "el jugo de 4 limones y 2 cucharadas de chía hidratada"
+   ],
+   [
+    "naranja con zanahoria",
+    "el jugo de 4 naranjas y 2 zanahorias"
+   ]
+  ],
+  "extras": [
+   [
+    "hierbabuena",
+    "un puño de hierbabuena"
+   ],
+   [
+    "jengibre",
+    "1 trocito de jengibre"
+   ],
+   [
+    "limón",
+    "el jugo de 1 limón"
+   ],
+   [
+    "chía",
+    "1 cucharada de chía"
+   ],
+   [
+    "albahaca",
+    "unas hojas de albahaca"
+   ],
+   [
+    "canela",
+    "1 raja de canela"
+   ],
+   [
+    "pepino",
+    "1 pepino"
+   ]
+  ]
+ },
+ "consejos": [
+  "Si usas tortillas de maíz recién hechas, no necesitas aceite para calentarlas.",
+  "Prepara la proteína y la verdura desde la noche anterior y arma el plato en 5 minutos.",
+  "Agrega aguacate al final para sumar grasas buenas y saciedad.",
+  "Si cocinas para niños, sirve la salsa aparte.",
+  "Guarda lo que sobre en recipientes de vidrio; dura unos 3 días en refrigeración.",
+  "Cambia la verdura según la temporada: suele ser más barata y más sabrosa."
+ ]
+}

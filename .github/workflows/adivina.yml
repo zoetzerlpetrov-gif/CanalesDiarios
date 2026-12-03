@@ -1,0 +1,31 @@
+name: "Adivina Adivinador Mx"
+
+on:
+  schedule:
+    - cron: "7 13 * * *"  # 07:07 en Ciudad de México
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Entrada del catálogo (vacío = la que toca hoy). Ej.: p-Q44578, c-Q..."
+        required: false
+      forzar:
+        description: "Generar aunque ya haya video de hoy"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # el historial se guarda en el repositorio
+
+concurrency:
+  group: historial-adivina
+  cancel-in-progress: false
+
+jobs:
+  short:
+    uses: ./.github/workflows/_short.yml
+    with:
+      canal: adivina
+      secreto: YT_TOKEN_ADIVINA
+      id: ${{ inputs.id || '' }}
+      forzar: ${{ inputs.forzar == true }}
+    secrets: inherit

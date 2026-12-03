@@ -1,0 +1,754 @@
+{
+ "_nota": "Preguntas de cultura general escritas a mano. Formato: [pregunta, respuesta correcta, opción falsa, opción falsa, tema]. Solo datos comprobables y estables.",
+ "preguntas": [
+  [
+   "¿Cuál es el planeta más grande del sistema solar?",
+   "Júpiter",
+   "Saturno",
+   "Neptuno",
+   "Ciencia"
+  ],
+  [
+   "¿Cuál es el planeta más cercano al Sol?",
+   "Mercurio",
+   "Venus",
+   "Marte",
+   "Ciencia"
+  ],
+  [
+   "¿Qué planeta es conocido como el planeta rojo?",
+   "Marte",
+   "Venus",
+   "Júpiter",
+   "Ciencia"
+  ],
+  [
+   "¿Qué planeta tiene los anillos más visibles?",
+   "Saturno",
+   "Urano",
+   "Marte",
+   "Ciencia"
+  ],
+  [
+   "¿Cuántos planetas tiene el sistema solar?",
+   "Ocho",
+   "Nueve",
+   "Siete",
+   "Ciencia"
+  ],
+  [
+   "¿Cuál es el satélite natural de la Tierra?",
+   "La Luna",
+   "Fobos",
+   "Titán",
+   "Ciencia"
+  ],
+  [
+   "¿Qué gas necesitan las plantas para hacer la fotosíntesis?",
+   "Dióxido de carbono",
+   "Helio",
+   "Nitrógeno",
+   "Ciencia"
+  ],
+  [
+   "¿Cuál es la fórmula química del agua?",
+   "H₂O",
+   "CO₂",
+   "O₃",
+   "Ciencia"
+  ],
+  [
+   "¿A cuántos grados Celsius hierve el agua al nivel del mar?",
+   "Cien",
+   "Ochenta",
+   "Ciento veinte",
+   "Ciencia"
+  ],
+  [
+   "¿A cuántos grados Celsius se congela el agua?",
+   "Cero",
+   "Diez",
+   "Menos diez",
+   "Ciencia"
+  ],
+  [
+   "¿Qué científico propuso la teoría de la relatividad?",
+   "Albert Einstein",
+   "Isaac Newton",
+   "Nikola Tesla",
+   "Ciencia"
+  ],
+  [
+   "¿Quién formuló la ley de la gravitación universal?",
+   "Isaac Newton",
+   "Galileo Galilei",
+   "Charles Darwin",
+   "Ciencia"
+  ],
+  [
+   "¿Quién propuso la teoría de la evolución por selección natural?",
+   "Charles Darwin",
+   "Gregor Mendel",
+   "Louis Pasteur",
+   "Ciencia"
+  ],
+  [
+   "¿Quién descubrió la penicilina?",
+   "Alexander Fleming",
+   "Louis Pasteur",
+   "Marie Curie",
+   "Ciencia"
+  ],
+  [
+   "¿Cuál es el metal más abundante en la corteza terrestre?",
+   "Aluminio",
+   "Oro",
+   "Cobre",
+   "Ciencia"
+  ],
+  [
+   "¿Qué estrella está más cerca de la Tierra?",
+   "El Sol",
+   "Sirio",
+   "Polaris",
+   "Ciencia"
+  ],
+  [
+   "¿Cuál es el gas más abundante en el aire que respiramos?",
+   "Nitrógeno",
+   "Oxígeno",
+   "Dióxido de carbono",
+   "Ciencia"
+  ],
+  [
+   "¿Cuántos huesos tiene el cuerpo humano adulto?",
+   "Doscientos seis",
+   "Ciento cincuenta",
+   "Trescientos diez",
+   "Cuerpo humano"
+  ],
+  [
+   "¿Cuál es el órgano más grande del cuerpo humano?",
+   "La piel",
+   "El hígado",
+   "Los pulmones",
+   "Cuerpo humano"
+  ],
+  [
+   "¿Qué órgano bombea la sangre por todo el cuerpo?",
+   "El corazón",
+   "El hígado",
+   "El riñón",
+   "Cuerpo humano"
+  ],
+  [
+   "¿Cuántos dientes tiene normalmente un adulto?",
+   "Treinta y dos",
+   "Veintiocho",
+   "Cuarenta",
+   "Cuerpo humano"
+  ],
+  [
+   "¿Cuál es el hueso más largo del cuerpo humano?",
+   "El fémur",
+   "La tibia",
+   "El húmero",
+   "Cuerpo humano"
+  ],
+  [
+   "¿Cuántas cámaras tiene el corazón humano?",
+   "Cuatro",
+   "Dos",
+   "Tres",
+   "Cuerpo humano"
+  ],
+  [
+   "¿Cuál es el animal terrestre más rápido?",
+   "El guepardo",
+   "El león",
+   "El caballo",
+   "Animales"
+  ],
+  [
+   "¿Cuál es el animal más grande del planeta?",
+   "La ballena azul",
+   "El elefante africano",
+   "El tiburón ballena",
+   "Animales"
+  ],
+  [
+   "¿Cuántas patas tiene una araña?",
+   "Ocho",
+   "Seis",
+   "Diez",
+   "Animales"
+  ],
+  [
+   "¿Cuántas patas tiene un insecto?",
+   "Seis",
+   "Ocho",
+   "Cuatro",
+   "Animales"
+  ],
+  [
+   "¿Qué animal es el ajolote?",
+   "Un anfibio",
+   "Un pez",
+   "Un reptil",
+   "Animales"
+  ],
+  [
+   "¿De qué se alimenta principalmente el panda gigante?",
+   "Bambú",
+   "Pescado",
+   "Frutas",
+   "Animales"
+  ],
+  [
+   "¿Qué mamífero puede volar?",
+   "El murciélago",
+   "La ardilla",
+   "El pingüino",
+   "Animales"
+  ],
+  [
+   "¿Cómo se llama la cría del caballo?",
+   "Potro",
+   "Ternero",
+   "Cordero",
+   "Animales"
+  ],
+  [
+   "¿Qué ave es símbolo del escudo de México?",
+   "El águila real",
+   "El quetzal",
+   "El halcón",
+   "México"
+  ],
+  [
+   "¿En qué año inició la Independencia de México?",
+   "1810",
+   "1821",
+   "1910",
+   "México"
+  ],
+  [
+   "¿En qué año inició la Revolución mexicana?",
+   "1910",
+   "1810",
+   "1857",
+   "México"
+  ],
+  [
+   "¿Quién dio el Grito de Dolores?",
+   "Miguel Hidalgo",
+   "José María Morelos",
+   "Vicente Guerrero",
+   "México"
+  ],
+  [
+   "¿Qué batalla se recuerda cada 5 de mayo?",
+   "La Batalla de Puebla",
+   "La Batalla de Celaya",
+   "La Batalla del Álamo",
+   "México"
+  ],
+  [
+   "¿Cuántos estados tiene México?",
+   "Treinta y dos",
+   "Treinta y uno",
+   "Veintinueve",
+   "México"
+  ],
+  [
+   "¿Cuál es el estado más grande de México?",
+   "Chihuahua",
+   "Sonora",
+   "Durango",
+   "México"
+  ],
+  [
+   "¿Cuál es el volcán más alto de México?",
+   "Pico de Orizaba",
+   "Popocatépetl",
+   "Iztaccíhuatl",
+   "México"
+  ],
+  [
+   "¿En qué estado está Chichén Itzá?",
+   "Yucatán",
+   "Quintana Roo",
+   "Chiapas",
+   "México"
+  ],
+  [
+   "¿En qué estado está la zona arqueológica de Palenque?",
+   "Chiapas",
+   "Oaxaca",
+   "Tabasco",
+   "México"
+  ],
+  [
+   "¿Qué pueblo fundó Tenochtitlan?",
+   "Los mexicas",
+   "Los mayas",
+   "Los olmecas",
+   "México"
+  ],
+  [
+   "¿Quién pintó el mural «Sueño de una tarde dominical en la Alameda Central»?",
+   "Diego Rivera",
+   "José Clemente Orozco",
+   "Rufino Tamayo",
+   "México"
+  ],
+  [
+   "¿Quién escribió «Pedro Páramo»?",
+   "Juan Rulfo",
+   "Carlos Fuentes",
+   "Octavio Paz",
+   "México"
+  ],
+  [
+   "¿Qué escritor mexicano ganó el Premio Nobel de Literatura en 1990?",
+   "Octavio Paz",
+   "Juan Rulfo",
+   "Carlos Fuentes",
+   "México"
+  ],
+  [
+   "¿Qué presidente mexicano expropió el petróleo en 1938?",
+   "Lázaro Cárdenas",
+   "Benito Juárez",
+   "Plutarco Elías Calles",
+   "México"
+  ],
+  [
+   "¿Qué presidente de México es conocido como el Benemérito de las Américas?",
+   "Benito Juárez",
+   "Porfirio Díaz",
+   "Venustiano Carranza",
+   "México"
+  ],
+  [
+   "¿En qué estado se originó el mole poblano?",
+   "Puebla",
+   "Oaxaca",
+   "Tlaxcala",
+   "México"
+  ],
+  [
+   "¿De qué planta se obtiene el tequila?",
+   "Agave azul",
+   "Maguey pulquero",
+   "Caña de azúcar",
+   "México"
+  ],
+  [
+   "¿Cuál es el océano más grande del mundo?",
+   "Pacífico",
+   "Atlántico",
+   "Índico",
+   "Geografía"
+  ],
+  [
+   "¿Cuál es el continente más grande?",
+   "Asia",
+   "África",
+   "América",
+   "Geografía"
+  ],
+  [
+   "¿Cuál es la montaña más alta del mundo?",
+   "Everest",
+   "K2",
+   "Aconcagua",
+   "Geografía"
+  ],
+  [
+   "¿Cuál es el desierto cálido más grande del mundo?",
+   "Sahara",
+   "Gobi",
+   "Atacama",
+   "Geografía"
+  ],
+  [
+   "¿Cuál es el río más caudaloso del mundo?",
+   "Amazonas",
+   "Nilo",
+   "Misisipi",
+   "Geografía"
+  ],
+  [
+   "¿Cuál es el país más grande del mundo por superficie?",
+   "Rusia",
+   "Canadá",
+   "China",
+   "Geografía"
+  ],
+  [
+   "¿Cuál es el país más pequeño del mundo?",
+   "Ciudad del Vaticano",
+   "Mónaco",
+   "San Marino",
+   "Geografía"
+  ],
+  [
+   "¿Qué línea imaginaria divide la Tierra en hemisferio norte y sur?",
+   "El ecuador",
+   "El meridiano de Greenwich",
+   "El trópico de Cáncer",
+   "Geografía"
+  ],
+  [
+   "¿Qué canal une el océano Atlántico con el Pacífico en Centroamérica?",
+   "Canal de Panamá",
+   "Canal de Suez",
+   "Canal de la Mancha",
+   "Geografía"
+  ],
+  [
+   "¿Cuántos lados tiene un hexágono?",
+   "Seis",
+   "Cinco",
+   "Ocho",
+   "Matemáticas"
+  ],
+  [
+   "¿Cuántos lados tiene un pentágono?",
+   "Cinco",
+   "Seis",
+   "Siete",
+   "Matemáticas"
+  ],
+  [
+   "¿Cuánto suman los ángulos internos de un triángulo?",
+   "Ciento ochenta grados",
+   "Noventa grados",
+   "Trescientos sesenta grados",
+   "Matemáticas"
+  ],
+  [
+   "¿Cuántos minutos tiene un día?",
+   "Mil cuatrocientos cuarenta",
+   "Mil doscientos",
+   "Tres mil seiscientos",
+   "Matemáticas"
+  ],
+  [
+   "¿Cuál es el número romano que representa cincuenta?",
+   "L",
+   "C",
+   "D",
+   "Matemáticas"
+  ],
+  [
+   "¿Cuál es el número romano que representa mil?",
+   "M",
+   "D",
+   "C",
+   "Matemáticas"
+  ],
+  [
+   "¿Cuántos centímetros tiene un metro?",
+   "Cien",
+   "Mil",
+   "Diez",
+   "Matemáticas"
+  ],
+  [
+   "¿Cuántos días tiene un año bisiesto?",
+   "Trescientos sesenta y seis",
+   "Trescientos sesenta y cinco",
+   "Trescientos sesenta",
+   "Matemáticas"
+  ],
+  [
+   "¿Cuántos jugadores tiene un equipo de futbol en la cancha?",
+   "Once",
+   "Diez",
+   "Nueve",
+   "Deportes"
+  ],
+  [
+   "¿Cuántos jugadores tiene un equipo de basquetbol en la cancha?",
+   "Cinco",
+   "Seis",
+   "Siete",
+   "Deportes"
+  ],
+  [
+   "¿Cada cuántos años se celebran los Juegos Olímpicos de verano?",
+   "Cuatro",
+   "Dos",
+   "Cinco",
+   "Deportes"
+  ],
+  [
+   "¿En qué país se inventó el futbol moderno?",
+   "Inglaterra",
+   "Brasil",
+   "Italia",
+   "Deportes"
+  ],
+  [
+   "¿En qué deporte se usa un «guante» y un «bat»?",
+   "Beisbol",
+   "Críquet",
+   "Hockey",
+   "Deportes"
+  ],
+  [
+   "¿Cuántos aros tiene el símbolo olímpico?",
+   "Cinco",
+   "Cuatro",
+   "Seis",
+   "Deportes"
+  ],
+  [
+   "¿En qué año fue el primer Mundial de futbol jugado en México?",
+   "1970",
+   "1986",
+   "1966",
+   "Deportes"
+  ],
+  [
+   "¿Qué selección ganó el primer Mundial de futbol en 1930?",
+   "Uruguay",
+   "Brasil",
+   "Argentina",
+   "Deportes"
+  ],
+  [
+   "¿Quién pintó «La Gioconda»?",
+   "Leonardo da Vinci",
+   "Miguel Ángel",
+   "Rafael",
+   "Arte"
+  ],
+  [
+   "¿Quién pintó el techo de la Capilla Sixtina?",
+   "Miguel Ángel",
+   "Leonardo da Vinci",
+   "Botticelli",
+   "Arte"
+  ],
+  [
+   "¿Quién compuso la «Quinta sinfonía» que empieza «ta ta ta taaan»?",
+   "Beethoven",
+   "Mozart",
+   "Bach",
+   "Música"
+  ],
+  [
+   "¿Cuántas cuerdas tiene una guitarra clásica?",
+   "Seis",
+   "Cuatro",
+   "Doce",
+   "Música"
+  ],
+  [
+   "¿Cuántas notas musicales tiene la escala básica do, re, mi?",
+   "Siete",
+   "Ocho",
+   "Cinco",
+   "Música"
+  ],
+  [
+   "¿Quién escribió «Don Quijote de la Mancha»?",
+   "Miguel de Cervantes",
+   "Lope de Vega",
+   "Federico García Lorca",
+   "Literatura"
+  ],
+  [
+   "¿Quién escribió «Cien años de soledad»?",
+   "Gabriel García Márquez",
+   "Mario Vargas Llosa",
+   "Julio Cortázar",
+   "Literatura"
+  ],
+  [
+   "¿Quién escribió «Romeo y Julieta»?",
+   "William Shakespeare",
+   "Charles Dickens",
+   "Oscar Wilde",
+   "Literatura"
+  ],
+  [
+   "¿Cómo se llama el niño de madera que crece su nariz al mentir?",
+   "Pinocho",
+   "Peter Pan",
+   "Hansel",
+   "Literatura"
+  ],
+  [
+   "¿Qué poeta chilena fue la primera persona latinoamericana en ganar el Nobel de Literatura?",
+   "Gabriela Mistral",
+   "Pablo Neruda",
+   "Isabel Allende",
+   "Literatura"
+  ],
+  [
+   "¿En qué año llegó Cristóbal Colón a América?",
+   "1492",
+   "1519",
+   "1500",
+   "Historia"
+  ],
+  [
+   "¿En qué año llegó el ser humano a la Luna?",
+   "1969",
+   "1959",
+   "1975",
+   "Historia"
+  ],
+  [
+   "¿Qué muro cayó en 1989?",
+   "El Muro de Berlín",
+   "La Gran Muralla",
+   "El Muro de Adriano",
+   "Historia"
+  ],
+  [
+   "¿Qué barco se hundió en 1912 tras chocar con un iceberg?",
+   "Titanic",
+   "Lusitania",
+   "Britannic",
+   "Historia"
+  ],
+  [
+   "¿Qué civilización construyó las pirámides de Giza?",
+   "La egipcia",
+   "La romana",
+   "La griega",
+   "Historia"
+  ],
+  [
+   "¿Quién fue el primer ser humano en viajar al espacio?",
+   "Yuri Gagarin",
+   "Neil Armstrong",
+   "Buzz Aldrin",
+   "Historia"
+  ],
+  [
+   "¿Quién fue la primera persona en pisar la Luna?",
+   "Neil Armstrong",
+   "Buzz Aldrin",
+   "Yuri Gagarin",
+   "Historia"
+  ],
+  [
+   "¿En qué ciudad se encuentra el Coliseo?",
+   "Roma",
+   "Atenas",
+   "Madrid",
+   "Historia"
+  ],
+  [
+   "¿Qué inventó Johannes Gutenberg?",
+   "La imprenta de tipos móviles",
+   "El telescopio",
+   "La brújula",
+   "Inventos"
+  ],
+  [
+   "¿Quién patentó el teléfono en 1876?",
+   "Alexander Graham Bell",
+   "Thomas Edison",
+   "Nikola Tesla",
+   "Inventos"
+  ],
+  [
+   "¿Quiénes hicieron el primer vuelo en avión con motor en 1903?",
+   "Los hermanos Wright",
+   "Los hermanos Lumière",
+   "Santos Dumont y Blériot",
+   "Inventos"
+  ],
+  [
+   "¿Qué inventor es famoso por la bombilla eléctrica comercial?",
+   "Thomas Edison",
+   "Benjamin Franklin",
+   "James Watt",
+   "Inventos"
+  ],
+  [
+   "¿En qué país nació la pizza napolitana?",
+   "Italia",
+   "Francia",
+   "Grecia",
+   "Comida"
+  ],
+  [
+   "¿De qué país es originario el sushi?",
+   "Japón",
+   "China",
+   "Corea del Sur",
+   "Comida"
+  ],
+  [
+   "¿De qué fruta se hace el guacamole?",
+   "Aguacate",
+   "Pepino",
+   "Kiwi",
+   "Comida"
+  ],
+  [
+   "¿De qué grano se hace la tortilla tradicional mexicana?",
+   "Maíz",
+   "Trigo",
+   "Arroz",
+   "Comida"
+  ],
+  [
+   "¿De qué planta se obtiene el chocolate?",
+   "Cacao",
+   "Café",
+   "Vainilla",
+   "Comida"
+  ],
+  [
+   "¿Cuántos colores tiene el arcoíris tradicional?",
+   "Siete",
+   "Cinco",
+   "Seis",
+   "Curiosidades"
+  ],
+  [
+   "¿Qué color se obtiene al mezclar azul y amarillo?",
+   "Verde",
+   "Morado",
+   "Naranja",
+   "Curiosidades"
+  ],
+  [
+   "¿Qué color se obtiene al mezclar rojo y blanco?",
+   "Rosa",
+   "Naranja",
+   "Morado",
+   "Curiosidades"
+  ],
+  [
+   "¿Cuántas horas tiene una semana?",
+   "Ciento sesenta y ocho",
+   "Ciento cuarenta",
+   "Doscientas",
+   "Curiosidades"
+  ],
+  [
+   "¿Cuál es el idioma con más hablantes nativos del mundo?",
+   "Chino mandarín",
+   "Inglés",
+   "Español",
+   "Curiosidades"
+  ],
+  [
+   "¿Cuántas letras tiene el abecedario español actual?",
+   "Veintisiete",
+   "Veintiséis",
+   "Treinta",
+   "Curiosidades"
+  ]
+ ]
+}

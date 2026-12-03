@@ -1,0 +1,31 @@
+name: "Al Chile, Ni Pica"
+
+on:
+  schedule:
+    - cron: "37 14 * * *"  # 08:37 en Ciudad de México
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Entrada del catálogo (vacío = la que toca hoy). Ej.: arbol|roja|asada"
+        required: false
+      forzar:
+        description: "Generar aunque ya haya video de hoy"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # el historial se guarda en el repositorio
+
+concurrency:
+  group: historial-alchile
+  cancel-in-progress: false
+
+jobs:
+  short:
+    uses: ./.github/workflows/_short.yml
+    with:
+      canal: alchile
+      secreto: YT_TOKEN_ALCHILE
+      id: ${{ inputs.id || '' }}
+      forzar: ${{ inputs.forzar == true }}
+    secrets: inherit

@@ -1,0 +1,701 @@
+{
+ "_nota": "Resúmenes propios, sin revelar finales. Año = primera publicación. Lote 1 (para aprobar en la Mesa de aprobación). Los datos de autor, año y país se pueden contrastar con Wikidata.",
+ "libros": [
+  {
+   "id": "quijote",
+   "titulo": "Don Quijote de la Mancha",
+   "autor": "Miguel de Cervantes",
+   "anio": 1605,
+   "pais": "España",
+   "genero": "Novela",
+   "resumen": "Un hidalgo de La Mancha lee tantos libros de caballerías que decide hacerse caballero andante. Con su escudero Sancho Panza recorre caminos donde ve gigantes en molinos y castillos en ventas.",
+   "ideas": [
+    "Los sueños mueven, aunque el mundo se ría de ellos.",
+    "La amistad entre Quijote y Sancho cambia a los dos.",
+    "Leer moldea la forma en que vemos la realidad."
+   ],
+   "pregunta": "¿Qué «molino» has confundido tú con un gigante?"
+  },
+  {
+   "id": "cien-anos",
+   "titulo": "Cien años de soledad",
+   "autor": "Gabriel García Márquez",
+   "anio": 1967,
+   "pais": "Colombia",
+   "genero": "Novela · realismo mágico",
+   "resumen": "La historia de siete generaciones de la familia Buendía en Macondo, un pueblo fundado en medio de la selva. Lo extraordinario convive con lo cotidiano: lluvias de flores, pestes de insomnio y nombres que se repiten.",
+   "ideas": [
+    "Las familias repiten patrones si no los miran de frente.",
+    "La memoria es lo que sostiene a un pueblo.",
+    "La soledad puede heredarse como un apellido."
+   ],
+   "pregunta": "¿Qué patrón se repite en tu familia?"
+  },
+  {
+   "id": "pedro-paramo",
+   "titulo": "Pedro Páramo",
+   "autor": "Juan Rulfo",
+   "anio": 1955,
+   "pais": "México",
+   "genero": "Novela",
+   "resumen": "Juan Preciado llega a Comala para buscar a su padre, Pedro Páramo, como le pidió su madre antes de morir. Encuentra un pueblo lleno de murmullos donde los vivos y los muertos se confunden.",
+   "ideas": [
+    "El poder sin límites deja pueblos vacíos.",
+    "Las promesas a los muertos pesan.",
+    "Una novela corta puede ser enorme."
+   ],
+   "pregunta": "¿Habías leído a Rulfo en la escuela?"
+  },
+  {
+   "id": "principito",
+   "titulo": "El principito",
+   "autor": "Antoine de Saint-Exupéry",
+   "anio": 1943,
+   "pais": "Francia",
+   "genero": "Novela corta · fábula",
+   "resumen": "Un piloto cae en el desierto del Sahara y conoce a un niño que viene de un asteroide diminuto. El principito le cuenta su viaje por otros planetas y lo que aprendió de una rosa y de un zorro.",
+   "ideas": [
+    "Lo esencial es invisible a los ojos.",
+    "Uno se vuelve responsable de lo que cuida.",
+    "Los adultos olvidan que fueron niños."
+   ],
+   "pregunta": "¿Cuál es tu «rosa»?"
+  },
+  {
+   "id": "1984",
+   "titulo": "1984",
+   "autor": "George Orwell",
+   "anio": 1949,
+   "pais": "Reino Unido",
+   "genero": "Novela distópica",
+   "resumen": "Winston Smith trabaja en el Ministerio de la Verdad reescribiendo el pasado para un régimen que lo vigila todo. Un día empieza un diario secreto, y eso ya es un delito.",
+   "ideas": [
+    "Quien controla el lenguaje controla el pensamiento.",
+    "La vigilancia constante cambia cómo actuamos.",
+    "La verdad necesita memoria y valentía."
+   ],
+   "pregunta": "¿Qué te parece más actual de este libro?"
+  },
+  {
+   "id": "rebelion-granja",
+   "titulo": "Rebelión en la granja",
+   "autor": "George Orwell",
+   "anio": 1945,
+   "pais": "Reino Unido",
+   "genero": "Fábula satírica",
+   "resumen": "Los animales de una granja expulsan al granjero para gobernarse solos, con reglas que prometen igualdad. Poco a poco, los cerdos que los guían empiezan a cambiar esas reglas.",
+   "ideas": [
+    "El poder tiende a corromper a quien lo concentra.",
+    "Las palabras pueden torcerse hasta decir lo contrario.",
+    "Una fábula sencilla puede explicar la historia."
+   ],
+   "pregunta": "¿Con qué animal de la granja te identificas?"
+  },
+  {
+   "id": "orgullo-prejuicio",
+   "titulo": "Orgullo y prejuicio",
+   "autor": "Jane Austen",
+   "anio": 1813,
+   "pais": "Reino Unido",
+   "genero": "Novela",
+   "resumen": "Elizabeth Bennet, aguda e independiente, conoce al señor Darcy, rico y aparentemente arrogante. Ambos tendrán que revisar sus primeras impresiones sobre el otro.",
+   "ideas": [
+    "La primera impresión casi nunca es completa.",
+    "El orgullo y el prejuicio nos afectan a todos.",
+    "El humor también sirve para criticar a la sociedad."
+   ],
+   "pregunta": "¿Alguna vez te equivocaste por juzgar rápido?"
+  },
+  {
+   "id": "moby-dick",
+   "titulo": "Moby Dick",
+   "autor": "Herman Melville",
+   "anio": 1851,
+   "pais": "Estados Unidos",
+   "genero": "Novela",
+   "resumen": "Ismael se embarca en el ballenero Pequod, cuyo capitán, Ahab, perdió una pierna por una ballena blanca. Ahab no busca aceite: busca venganza.",
+   "ideas": [
+    "Una obsesión puede arrastrar a todos los que te rodean.",
+    "El mar como espejo de lo que no controlamos.",
+    "Hay batallas que no vale la pena pelear."
+   ],
+   "pregunta": "¿Cuál es la «ballena blanca» de nuestra época?"
+  },
+  {
+   "id": "crimen-castigo",
+   "titulo": "Crimen y castigo",
+   "autor": "Fiódor Dostoyevski",
+   "anio": 1866,
+   "pais": "Rusia",
+   "genero": "Novela",
+   "resumen": "Raskólnikov, un estudiante pobre de San Petersburgo, se convence de que algunas personas tienen derecho a romper las reglas. Comete un crimen y la novela sigue lo que pasa en su conciencia.",
+   "ideas": [
+    "La culpa puede ser un castigo más fuerte que la cárcel.",
+    "Las ideas extremas tienen consecuencias reales.",
+    "Nadie se salva solo."
+   ],
+   "pregunta": "¿Crees que la conciencia siempre cobra factura?"
+  },
+  {
+   "id": "miserables",
+   "titulo": "Los miserables",
+   "autor": "Victor Hugo",
+   "anio": 1862,
+   "pais": "Francia",
+   "genero": "Novela",
+   "resumen": "Jean Valjean sale de prisión tras años de condena por robar pan, y un obispo le muestra una bondad que no esperaba. Intenta rehacer su vida mientras el inspector Javert lo persigue.",
+   "ideas": [
+    "Un acto de bondad puede cambiar una vida.",
+    "La ley y la justicia no siempre coinciden.",
+    "La pobreza empuja a decisiones desesperadas."
+   ],
+   "pregunta": "¿Quién fue tu «obispo», la persona que creyó en ti?"
+  },
+  {
+   "id": "montecristo",
+   "titulo": "El conde de Montecristo",
+   "autor": "Alejandro Dumas",
+   "anio": 1844,
+   "pais": "Francia",
+   "genero": "Novela de aventuras",
+   "resumen": "Edmundo Dantès es encarcelado injustamente el día de su boda por la envidia de quienes lo rodean. Años después reaparece con otra identidad y una fortuna.",
+   "ideas": [
+    "La paciencia es una forma de poder.",
+    "La venganza cobra también a quien la busca.",
+    "Esperar y confiar puede sostenerte."
+   ],
+   "pregunta": "¿Perdonar o cobrar la deuda?"
+  },
+  {
+   "id": "metamorfosis",
+   "titulo": "La metamorfosis",
+   "autor": "Franz Kafka",
+   "anio": 1915,
+   "pais": "Austria-Hungría",
+   "genero": "Novela corta",
+   "resumen": "Gregorio Samsa despierta una mañana convertido en un insecto enorme. Su primera preocupación no es su cuerpo, sino que llegará tarde al trabajo y su familia depende de él.",
+   "ideas": [
+    "A veces solo valemos para otros por lo que producimos.",
+    "La familia también puede dar la espalda.",
+    "Lo absurdo revela lo que normalizamos."
+   ],
+   "pregunta": "¿Qué te dejó este final si ya lo leíste?"
+  },
+  {
+   "id": "frankenstein",
+   "titulo": "Frankenstein o el moderno Prometeo",
+   "autor": "Mary Shelley",
+   "anio": 1818,
+   "pais": "Reino Unido",
+   "genero": "Novela gótica",
+   "resumen": "Víctor Frankenstein, un joven científico, logra dar vida a un ser hecho con partes de cadáveres. Horrorizado, lo abandona, y la criatura tiene que aprender sola qué significa ser rechazada.",
+   "ideas": [
+    "Crear algo implica hacerse responsable.",
+    "El rechazo puede volver monstruoso a cualquiera.",
+    "La ciencia sin ética da miedo."
+   ],
+   "pregunta": "¿Quién es el verdadero monstruo?"
+  },
+  {
+   "id": "dracula",
+   "titulo": "Drácula",
+   "autor": "Bram Stoker",
+   "anio": 1897,
+   "pais": "Reino Unido",
+   "genero": "Novela de terror · epistolar",
+   "resumen": "Jonathan Harker viaja a Transilvania para cerrar una venta de propiedades con un conde misterioso. La historia se cuenta con diarios, cartas y recortes de periódico.",
+   "ideas": [
+    "El miedo a lo desconocido es muy antiguo.",
+    "Trabajar en equipo vence lo que uno solo no puede.",
+    "Una forma de contar puede crear suspenso."
+   ],
+   "pregunta": "¿Prefieres al Drácula del libro o el del cine?"
+  },
+  {
+   "id": "gatsby",
+   "titulo": "El gran Gatsby",
+   "autor": "F. Scott Fitzgerald",
+   "anio": 1925,
+   "pais": "Estados Unidos",
+   "genero": "Novela",
+   "resumen": "Nick Carraway se muda junto a la mansión de Jay Gatsby, famoso por sus fiestas enormes. Pronto descubre que todo ese brillo tiene un propósito: recuperar un amor del pasado.",
+   "ideas": [
+    "El dinero no compra el pasado.",
+    "Las apariencias pueden ser una jaula.",
+    "El sueño americano tiene un lado amargo."
+   ],
+   "pregunta": "¿Se puede repetir el pasado?"
+  },
+  {
+   "id": "ruisenor",
+   "titulo": "Matar a un ruiseñor",
+   "autor": "Harper Lee",
+   "anio": 1960,
+   "pais": "Estados Unidos",
+   "genero": "Novela",
+   "resumen": "En un pueblo de Alabama en los años treinta, la niña Scout ve a su padre, el abogado Atticus Finch, defender a un hombre negro acusado injustamente.",
+   "ideas": [
+    "Para entender a alguien hay que ponerse en sus zapatos.",
+    "La valentía es seguir aunque sepas que puedes perder.",
+    "Los niños ven el prejuicio con claridad."
+   ],
+   "pregunta": "¿Quién ha sido un Atticus en tu vida?"
+  },
+  {
+   "id": "viejo-mar",
+   "titulo": "El viejo y el mar",
+   "autor": "Ernest Hemingway",
+   "anio": 1952,
+   "pais": "Estados Unidos",
+   "genero": "Novela corta",
+   "resumen": "Santiago, un viejo pescador cubano, lleva ochenta y cuatro días sin pescar nada. Sale solo mar adentro y engancha un pez enorme que lo arrastra durante días.",
+   "ideas": [
+    "Uno puede ser destruido, pero no derrotado.",
+    "La dignidad está en el esfuerzo, no solo en el resultado.",
+    "La soledad también enseña."
+   ],
+   "pregunta": "¿Cuál ha sido tu pez más grande?"
+  },
+  {
+   "id": "fahrenheit",
+   "titulo": "Fahrenheit 451",
+   "autor": "Ray Bradbury",
+   "anio": 1953,
+   "pais": "Estados Unidos",
+   "genero": "Novela distópica",
+   "resumen": "Montag es bombero, pero en su mundo los bomberos no apagan incendios: queman libros. Una vecina curiosa le hace una pregunta sencilla que lo cambia todo.",
+   "ideas": [
+    "Una sociedad sin libros se vuelve fácil de controlar.",
+    "El entretenimiento constante puede adormecer.",
+    "Preguntar es el primer acto de libertad."
+   ],
+   "pregunta": "Si tuvieras que memorizar un libro para salvarlo, ¿cuál sería?"
+  },
+  {
+   "id": "mundo-feliz",
+   "titulo": "Un mundo feliz",
+   "autor": "Aldous Huxley",
+   "anio": 1932,
+   "pais": "Reino Unido",
+   "genero": "Novela distópica",
+   "resumen": "En un futuro donde las personas se producen en laboratorios y se condicionan para estar contentas, nadie sufre ni pregunta. Hasta que llega alguien criado fuera de ese sistema.",
+   "ideas": [
+    "La comodidad también puede quitar libertad.",
+    "Sin dolor tampoco hay arte ni profundidad.",
+    "Cuidado con la felicidad impuesta."
+   ],
+   "pregunta": "¿Cambiarías libertad por comodidad?"
+  },
+  {
+   "id": "meditaciones",
+   "titulo": "Meditaciones",
+   "autor": "Marco Aurelio",
+   "anio": 180,
+   "pais": "Imperio romano",
+   "genero": "Filosofía · estoicismo",
+   "resumen": "Son las notas personales del emperador Marco Aurelio, escritas para sí mismo durante campañas militares. No las pensó para publicarse: son recordatorios para actuar con calma y justicia.",
+   "ideas": [
+    "Ocúpate de lo que sí depende de ti.",
+    "Cada mañana prepárate para tratar con gente difícil.",
+    "La vida es corta: no la gastes en quejas."
+   ],
+   "pregunta": "¿Qué recordatorio te escribirías hoy?",
+   "fecha": "hacia el año 180",
+   "fecha_voz": "alrededor del año ciento ochenta"
+  },
+  {
+   "id": "arte-guerra",
+   "titulo": "El arte de la guerra",
+   "autor": "Sun Tzu",
+   "anio": -500,
+   "pais": "China",
+   "genero": "Tratado de estrategia",
+   "resumen": "Un tratado militar atribuido a Sun Tzu, escrito hace unos dos mil quinientos años en China. Hoy se lee también como guía de estrategia para negocios, deporte y negociación.",
+   "ideas": [
+    "La mejor victoria es la que no necesita pelea.",
+    "Conoce a tu rival y conócete a ti.",
+    "Planear bien vale más que reaccionar rápido."
+   ],
+   "pregunta": "¿Dónde aplicarías esta estrategia?",
+   "fecha": "siglo V a. C.",
+   "fecha_voz": "el siglo quinto antes de Cristo"
+  },
+  {
+   "id": "sentido",
+   "titulo": "El hombre en busca de sentido",
+   "autor": "Viktor Frankl",
+   "anio": 1946,
+   "pais": "Austria",
+   "genero": "Testimonio · psicología",
+   "resumen": "El psiquiatra Viktor Frankl cuenta lo que vivió como prisionero en campos de concentración nazis. A partir de eso explica la logoterapia: la idea de que encontrar un sentido nos ayuda a resistir.",
+   "ideas": [
+    "Nos pueden quitar todo, menos la actitud ante lo que pasa.",
+    "Quien tiene un porqué soporta casi cualquier cómo.",
+    "El sentido se encuentra en el amor, el trabajo y la forma de enfrentar el dolor."
+   ],
+   "pregunta": "¿Cuál es tu «porqué»?"
+  },
+  {
+   "id": "alquimista",
+   "titulo": "El alquimista",
+   "autor": "Paulo Coelho",
+   "anio": 1988,
+   "pais": "Brasil",
+   "genero": "Novela",
+   "resumen": "Santiago, un joven pastor andaluz, sueña dos veces con un tesoro junto a las pirámides de Egipto y decide ir a buscarlo. En el camino conoce a un rey, a un comerciante y a un alquimista.",
+   "ideas": [
+    "Seguir tu sueño cuesta, pero quedarte quieto también.",
+    "Las señales están en lo cotidiano.",
+    "El camino enseña tanto como la meta."
+   ],
+   "pregunta": "¿Qué «tesoro» estás buscando?"
+  },
+  {
+   "id": "agua-chocolate",
+   "titulo": "Como agua para chocolate",
+   "autor": "Laura Esquivel",
+   "anio": 1989,
+   "pais": "México",
+   "genero": "Novela",
+   "resumen": "Tita, la hija menor de una familia del norte de México, tiene prohibido casarse porque debe cuidar a su madre. Sus emociones pasan a la comida que cocina, y quienes la prueban las sienten.",
+   "ideas": [
+    "La cocina también es una forma de hablar.",
+    "Las tradiciones pueden ser una carga injusta.",
+    "Lo que callamos encuentra otra salida."
+   ],
+   "pregunta": "¿Qué platillo te recuerda a alguien?"
+  },
+  {
+   "id": "tunel",
+   "titulo": "El túnel",
+   "autor": "Ernesto Sabato",
+   "anio": 1948,
+   "pais": "Argentina",
+   "genero": "Novela psicológica",
+   "resumen": "El pintor Juan Pablo Castel confiesa desde la primera línea que mató a María Iribarne. El libro cuenta, desde su mente obsesiva, cómo llegó a eso.",
+   "ideas": [
+    "La obsesión distorsiona lo que vemos.",
+    "Sentirse incomprendido puede aislarnos.",
+    "Un narrador puede no ser confiable."
+   ],
+   "pregunta": "¿Te gustan las novelas narradas por el culpable?"
+  },
+  {
+   "id": "lazarillo",
+   "titulo": "Lazarillo de Tormes",
+   "autor": "Anónimo",
+   "anio": 1554,
+   "pais": "España",
+   "genero": "Novela picaresca",
+   "resumen": "Lázaro cuenta su vida desde niño, cuando sirvió a un ciego, a un clérigo avaro y a un escudero sin dinero. Con cada amo aprende a sobrevivir con astucia.",
+   "ideas": [
+    "El hambre agudiza el ingenio.",
+    "Las apariencias de honra pueden esconder miseria.",
+    "Contar la propia vida es también defenderse."
+   ],
+   "pregunta": "¿Cuál amo de Lázaro te pareció peor?"
+  },
+  {
+   "id": "odisea",
+   "titulo": "La Odisea",
+   "autor": "Homero",
+   "anio": -700,
+   "pais": "Antigua Grecia",
+   "genero": "Poema épico",
+   "resumen": "Tras la guerra de Troya, Odiseo tarda diez años en volver a su isla, Ítaca. En el camino enfrenta cíclopes, sirenas y dioses enojados, mientras su esposa Penélope lo espera.",
+   "ideas": [
+    "El viaje de regreso a casa también transforma.",
+    "La astucia vale tanto como la fuerza.",
+    "La paciencia de Penélope es otra forma de valentía."
+   ],
+   "pregunta": "¿Cuál es tu Ítaca?",
+   "fecha": "siglo VIII a. C.",
+   "fecha_voz": "el siglo octavo antes de Cristo"
+  },
+  {
+   "id": "mujercitas",
+   "titulo": "Mujercitas",
+   "autor": "Louisa May Alcott",
+   "anio": 1868,
+   "pais": "Estados Unidos",
+   "genero": "Novela",
+   "resumen": "Las hermanas March, Meg, Jo, Beth y Amy, crecen con su madre mientras su padre está en la guerra civil estadounidense. Cada una busca su lugar con sueños muy distintos.",
+   "ideas": [
+    "Los hermanos pueden ser tan distintos como cercanos.",
+    "Escribir puede ser un camino de libertad.",
+    "Crecer significa elegir."
+   ],
+   "pregunta": "¿Eres más Meg, Jo, Beth o Amy?"
+  },
+  {
+   "id": "alicia",
+   "titulo": "Alicia en el país de las maravillas",
+   "autor": "Lewis Carroll",
+   "anio": 1865,
+   "pais": "Reino Unido",
+   "genero": "Novela fantástica",
+   "resumen": "Alicia sigue a un conejo blanco con reloj y cae por una madriguera a un mundo donde nada tiene lógica. Allí conoce a un gato que sonríe, a un sombrerero loco y a una reina que grita.",
+   "ideas": [
+    "Crecer a veces se siente como cambiar de tamaño sin control.",
+    "Las preguntas raras también enseñan.",
+    "El juego con el lenguaje es parte de la diversión."
+   ],
+   "pregunta": "¿Qué personaje del País de las Maravillas eres?"
+  },
+  {
+   "id": "robinson",
+   "titulo": "Robinson Crusoe",
+   "autor": "Daniel Defoe",
+   "anio": 1719,
+   "pais": "Reino Unido",
+   "genero": "Novela de aventuras",
+   "resumen": "Tras un naufragio, Robinson queda solo en una isla. Con lo que rescata del barco aprende a construir, cultivar y llevar la cuenta de los días durante años.",
+   "ideas": [
+    "La rutina puede salvarte en la adversidad.",
+    "Aprender haciendo es la mejor escuela.",
+    "La compañía se valora más cuando falta."
+   ],
+   "pregunta": "¿Qué tres cosas llevarías a una isla?"
+  },
+  {
+   "id": "dorian-gray",
+   "titulo": "El retrato de Dorian Gray",
+   "autor": "Oscar Wilde",
+   "anio": 1890,
+   "pais": "Reino Unido",
+   "genero": "Novela",
+   "resumen": "Dorian Gray, un joven muy atractivo, desea que su retrato envejezca en su lugar. El deseo se cumple: él sigue igual, pero la pintura empieza a mostrar cada uno de sus actos.",
+   "ideas": [
+    "Lo que hacemos deja marca, aunque no se vea.",
+    "La obsesión por la juventud tiene un precio.",
+    "Las malas influencias suenan muy convincentes."
+   ],
+   "pregunta": "¿Qué mostraría tu retrato?"
+  },
+  {
+   "id": "jane-eyre",
+   "titulo": "Jane Eyre",
+   "autor": "Charlotte Brontë",
+   "anio": 1847,
+   "pais": "Reino Unido",
+   "genero": "Novela",
+   "resumen": "Jane, huérfana y maltratada de niña, se convierte en institutriz en la mansión de Thornfield. Allí conoce al señor Rochester y descubre que la casa guarda un secreto.",
+   "ideas": [
+    "La dignidad propia no se negocia.",
+    "Una infancia difícil no define tu destino.",
+    "Amar no significa perderse a uno mismo."
+   ],
+   "pregunta": "¿Qué harías en el lugar de Jane?"
+  },
+  {
+   "id": "madame-bovary",
+   "titulo": "Madame Bovary",
+   "autor": "Gustave Flaubert",
+   "anio": 1857,
+   "pais": "Francia",
+   "genero": "Novela",
+   "resumen": "Emma, casada con un médico de pueblo, se aburre de una vida que no se parece a las novelas románticas que leyó. Busca emociones fuera del matrimonio y se endeuda cada vez más.",
+   "ideas": [
+    "Comparar la vida con la ficción trae frustración.",
+    "Las deudas emocionales y de dinero se parecen.",
+    "El aburrimiento puede empujar a malas decisiones."
+   ],
+   "pregunta": "¿Emma es víctima o responsable?"
+  },
+  {
+   "id": "extranjero",
+   "titulo": "El extranjero",
+   "autor": "Albert Camus",
+   "anio": 1942,
+   "pais": "Francia",
+   "genero": "Novela",
+   "resumen": "Meursault, un empleado en Argel, no llora en el funeral de su madre y parece indiferente a casi todo. Un día de calor intenso hace algo que lo lleva a juicio.",
+   "ideas": [
+    "La sociedad juzga también lo que no sentimos «correctamente».",
+    "Lo absurdo de la vida puede aceptarse con calma.",
+    "La sinceridad puede costar caro."
+   ],
+   "pregunta": "¿Juzgamos a otros por cómo expresan sus emociones?"
+  },
+  {
+   "id": "siddhartha",
+   "titulo": "Siddhartha",
+   "autor": "Hermann Hesse",
+   "anio": 1922,
+   "pais": "Alemania",
+   "genero": "Novela",
+   "resumen": "Siddhartha, hijo de un brahmán en la antigua India, deja su casa para buscar la iluminación. Prueba la vida de asceta, la de comerciante y la del amor, hasta aprender de un río.",
+   "ideas": [
+    "La sabiduría no se enseña: se vive.",
+    "Cada etapa, incluso los errores, suma.",
+    "Escuchar con paciencia es un camino."
+   ],
+   "pregunta": "¿Qué te ha enseñado tu «río»?"
+  },
+  {
+   "id": "ceguera",
+   "titulo": "Ensayo sobre la ceguera",
+   "autor": "José Saramago",
+   "anio": 1995,
+   "pais": "Portugal",
+   "genero": "Novela",
+   "resumen": "Una epidemia de ceguera blanca se extiende por una ciudad sin nombre y el gobierno encierra a los primeros ciegos. Solo una mujer conserva la vista y es testigo de lo que pasa.",
+   "ideas": [
+    "En la crisis aparece lo mejor y lo peor de las personas.",
+    "La solidaridad se vuelve cuestión de supervivencia.",
+    "Ver no es lo mismo que mirar."
+   ],
+   "pregunta": "¿Qué harías tú si fueras la única persona que ve?"
+  },
+  {
+   "id": "artemio-cruz",
+   "titulo": "La muerte de Artemio Cruz",
+   "autor": "Carlos Fuentes",
+   "anio": 1962,
+   "pais": "México",
+   "genero": "Novela",
+   "resumen": "Artemio Cruz, un hombre poderoso que peleó en la Revolución y se enriqueció después, recuerda su vida desde su lecho de muerte. Cada recuerdo es una decisión que lo hizo quien es.",
+   "ideas": [
+    "Las decisiones pequeñas forman el destino.",
+    "Los ideales pueden venderse poco a poco.",
+    "La historia de México se cuenta también en una vida."
+   ],
+   "pregunta": "¿Qué decisión cambió tu camino?"
+  },
+  {
+   "id": "los-de-abajo",
+   "titulo": "Los de abajo",
+   "autor": "Mariano Azuela",
+   "anio": 1915,
+   "pais": "México",
+   "genero": "Novela de la Revolución",
+   "resumen": "Demetrio Macías, un campesino de Jalisco, se une a la Revolución mexicana después de que le queman su casa. La novela sigue a su grupo de hombres por batallas y saqueos.",
+   "ideas": [
+    "En la guerra muchos pelean sin saber bien por qué.",
+    "Los ideales se desgastan con la violencia.",
+    "La Revolución vista desde los de abajo."
+   ],
+   "pregunta": "¿Qué otra novela de la Revolución recomiendas?"
+  },
+  {
+   "id": "llano-llamas",
+   "titulo": "El llano en llamas",
+   "autor": "Juan Rulfo",
+   "anio": 1953,
+   "pais": "México",
+   "genero": "Cuentos",
+   "resumen": "Diecisiete cuentos sobre el campo de Jalisco después de la Revolución, con tierras secas, pobreza y violencia. Rulfo escribe con frases cortas que suenan a cómo habla la gente.",
+   "ideas": [
+    "Pocas palabras pueden decir mucho.",
+    "El paisaje también es un personaje.",
+    "La injusticia en el campo tiene raíces profundas."
+   ],
+   "pregunta": "¿Conoces «No oyes ladrar los perros»?"
+  },
+  {
+   "id": "aura",
+   "titulo": "Aura",
+   "autor": "Carlos Fuentes",
+   "anio": 1962,
+   "pais": "México",
+   "genero": "Novela corta",
+   "resumen": "Felipe Montero, un joven historiador, acepta un trabajo bien pagado en una vieja casa del centro de la Ciudad de México. Ahí viven una anciana y su sobrina, Aura, y nada es lo que parece.",
+   "ideas": [
+    "El deseo de juventud puede ser inquietante.",
+    "El pasado vive en las casas viejas.",
+    "Una historia corta puede atrapar de principio a fin."
+   ],
+   "pregunta": "¿Te gustan las historias de casas misteriosas?"
+  },
+  {
+   "id": "batallas-desierto",
+   "titulo": "Las batallas en el desierto",
+   "autor": "José Emilio Pacheco",
+   "anio": 1981,
+   "pais": "México",
+   "genero": "Novela corta",
+   "resumen": "Carlos, ya adulto, recuerda su infancia en la colonia Roma de la Ciudad de México a fines de los años cuarenta. Ahí se enamoró de la mamá de su mejor amigo.",
+   "ideas": [
+    "La memoria mezcla nostalgia y dolor.",
+    "Una ciudad cambia y con ella nosotros.",
+    "Los adultos no siempre entienden a los niños."
+   ],
+   "pregunta": "¿Qué recuerdo de tu infancia tiene banda sonora?"
+  },
+  {
+   "id": "balun-canan",
+   "titulo": "Balún Canán",
+   "autor": "Rosario Castellanos",
+   "anio": 1957,
+   "pais": "México",
+   "genero": "Novela",
+   "resumen": "Una niña de una familia terrateniente en Comitán, Chiapas, cuenta su vida en los años treinta, cuando el reparto agrario amenaza las tierras de su padre. Su nana indígena le enseña otra forma de ver el mundo.",
+   "ideas": [
+    "La infancia ve injusticias que los adultos normalizan.",
+    "Las mujeres y los indígenas tienen historias propias.",
+    "El cambio social también llega a las familias."
+   ],
+   "pregunta": "¿Has leído a Rosario Castellanos?"
+  },
+  {
+   "id": "platero",
+   "titulo": "Platero y yo",
+   "autor": "Juan Ramón Jiménez",
+   "anio": 1914,
+   "pais": "España",
+   "genero": "Prosa poética",
+   "resumen": "Un poeta cuenta su vida en Moguer, un pueblo de Andalucía, junto a su burro Platero, «pequeño, peludo, suave». Son estampas breves de la vida del pueblo, con ternura y tristeza.",
+   "ideas": [
+    "Lo sencillo también es poesía.",
+    "Los animales nos acompañan de verdad.",
+    "Mirar con calma descubre belleza."
+   ],
+   "pregunta": "¿Tuviste un «Platero» en tu vida?"
+  },
+  {
+   "id": "habitos-atomicos",
+   "titulo": "Hábitos atómicos",
+   "autor": "James Clear",
+   "anio": 2018,
+   "pais": "Estados Unidos",
+   "genero": "Desarrollo personal",
+   "resumen": "James Clear explica cómo los cambios pequeños, repetidos todos los días, producen resultados grandes con el tiempo. Propone hacer los buenos hábitos obvios, atractivos, sencillos y satisfactorios.",
+   "ideas": [
+    "Mejorar un poco cada día se acumula.",
+    "Diseña tu entorno para que lo bueno sea fácil.",
+    "Enfócate en quién quieres ser, no solo en metas."
+   ],
+   "pregunta": "¿Qué hábito pequeño empezarías hoy?"
+  },
+  {
+   "id": "padre-rico",
+   "titulo": "Padre rico, padre pobre",
+   "autor": "Robert Kiyosaki",
+   "anio": 1997,
+   "pais": "Estados Unidos",
+   "genero": "Finanzas personales",
+   "resumen": "El autor compara los consejos sobre dinero de su padre, un empleado con estudios, con los del padre de su amigo, un empresario. De ahí saca ideas sobre activos, pasivos y educación financiera.",
+   "ideas": [
+    "Distingue lo que te da dinero de lo que te lo quita.",
+    "La educación financiera casi no se enseña en la escuela.",
+    "Revisa tus creencias sobre el dinero."
+   ],
+   "pregunta": "¿Quién te enseñó sobre dinero?"
+  },
+  {
+   "id": "sapiens",
+   "titulo": "Sapiens: de animales a dioses",
+   "autor": "Yuval Noah Harari",
+   "anio": 2011,
+   "pais": "Israel",
+   "genero": "Divulgación histórica",
+   "resumen": "Un recorrido por la historia de la humanidad, desde los primeros Homo sapiens hasta hoy. Harari propone que nuestra capacidad de creer en historias compartidas nos permitió cooperar en grandes grupos.",
+   "ideas": [
+    "El dinero, las naciones y las leyes son acuerdos que todos creemos.",
+    "La revolución agrícola cambió todo, no siempre para bien.",
+    "Preguntarse qué nos hace felices es parte de la historia."
+   ],
+   "pregunta": "¿Qué «historia compartida» mueve tu día?"
+  }
+ ]
+}

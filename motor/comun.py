@@ -3,6 +3,7 @@
 Adaptado del motor de Brújula Diaria (repositorio Geopolitica, tools/shorts y tools/noticiero_video).
 """
 import json
+import re
 import os
 import shutil
 import subprocess
@@ -87,14 +88,23 @@ def ya_hay_video(clave, fecha):
 
 
 def siguiente(ids, usados):
-    """Primer id del catálogo que no salió en la vuelta actual. Cuando ya salieron todos, empieza otra vuelta."""
+    """Primer id del catálogo con menos salidas. Así nada se repite hasta que salieron todos, aunque el catálogo
+    crezca, se reordene por aprobaciones o pierda entradas rechazadas."""
     if not ids:
         raise ValueError("catálogo vacío")
-    vuelta = usados[-(len(usados) % len(ids)):] if usados and len(usados) % len(ids) else []
-    for i in ids:
-        if i not in vuelta:
-            return i
-    return ids[0]
+    veces = {}
+    for u in usados:
+        veces[u] = veces.get(u, 0) + 1
+    minimo = min(veces.get(i, 0) for i in ids)
+    return next(i for i in ids if veces.get(i, 0) == minimo)
+
+
+def aprobaciones(clave):
+    """Decisiones de la página de aprobación: {id: "aprobado" | "rechazado"} (catalogos/aprobaciones.json)."""
+    try:
+        return leer_json("catalogos/aprobaciones.json").get(clave, {})
+    except FileNotFoundError:
+        return {}
 
 
 # ---------------------------------------------------------------- números en palabras (para la voz)
@@ -120,6 +130,41 @@ def en_palabras(n):
         return "cien"
     c, r = divmod(n, 100)
     return _CENTENAS[c * 100] + (f" {en_palabras(r)}" if r else "")
+
+
+_CENTENAS_EXTRA = {600: "seiscientos", 700: "setecientos", 800: "ochocientos", 900: "novecientos"}
+
+
+def numero_en_palabras(n):
+    """0..9999 en palabras: 1997 → «mil novecientos noventa y siete»."""
+    n = int(n)
+    if n < 600:
+        return en_palabras(n)
+    if n < 1000:
+        c, r = divmod(n, 100)
+        return _CENTENAS_EXTRA[c * 100] + (f" {numero_en_palabras(r)}" if r else "")
+    m, r = divmod(n, 1000)
+    miles = "mil" if m == 1 else f"{en_palabras(m)} mil"
+    return miles + (f" {numero_en_palabras(r)}" if r else "")
+
+
+_FRACCIONES = {"1/2": "media", "1/3": "un tercio de", "1/4": "un cuarto de", "3/4": "tres cuartos de", "2/3": "dos tercios de"}
+
+
+def numeros_para_voz(texto):
+    """Cambia cifras por palabras para que la voz sintética no las lea mal: «1/4 de taza» → «un cuarto de taza»,
+    «1 cucharada» → «una cucharada», «2 jitomates» → «dos jitomates», «1997» → «mil novecientos noventa y siete»."""
+    t = re.sub(r"\b(1/2) taza\b", "media taza", texto)
+    t = re.sub(r"\b(\d)/(\d) de\b", lambda m: _FRACCIONES.get(f"{m.group(1)}/{m.group(2)}", m.group(0)).removesuffix(" de") + " de", t)
+    t = re.sub(r"\b(\d)/(\d)\b", lambda m: _FRACCIONES.get(f"{m.group(1)}/{m.group(2)}", m.group(0)).removesuffix(" de"), t)
+
+    def entero(m):
+        n, sig = int(m.group(1)), m.group(2) or ""
+        if n == 1:
+            palabra = sig.strip().split(" ")[0] if sig.strip() else ""
+            return ("una" if palabra.endswith("a") or palabra.endswith("as") else "un") + sig if palabra else "uno"
+        return numero_en_palabras(n) + sig
+    return re.sub(r"\b(\d{1,4})\b( [a-záéíóúñ]+)?", entero, t)
 
 
 def hora_en_palabras(hhmm):
@@ -227,17 +272,45 @@ def acelerar(voz_s, disponible_s, maximo=1.25):
 
 # ---------------------------------------------------------------- montaje
 
+VACIOS = re.compile(r"\b(null|None|undefined|NaN)\b")
+
+
+def revisar_vacios(g):
+    """Ningún dato vacío llega al video: si un texto en pantalla o en la voz dice «null», «None» o «undefined», se detiene."""
+    malos = []
+
+    def ver(v, donde):
+        if isinstance(v, str):
+            if VACIOS.search(v):
+                malos.append(f"{donde}: {v[:80]}")
+        elif isinstance(v, list):
+            for k, x in enumerate(v):
+                ver(x, f"{donde}[{k}]")
+        elif isinstance(v, dict):
+            for k, x in v.items():
+                ver(x, f"{donde}.{k}")
+        elif v is None and not donde.endswith(".dur"):
+            malos.append(f"{donde}: vacío")
+    for i, e in enumerate(g["escenas"]):
+        ver(e, f"escena {i + 1}")
+    ver(g.get("titulo"), "título")
+    ver(g.get("descripcion"), "descripción")
+    if malos:
+        raise SystemExit("::error::El guion trae datos vacíos; no se arma el video:\n" + "\n".join(malos))
+
+
 def armar_video(g, c, salida, paleta):
     """Voz por escena, video por escena (plantilla + grabar.mjs), efectos y música. Deja SALIDA/short.mp4 y miniatura.png."""
     tmp = os.path.join(salida, "tmp")
     os.makedirs(tmp, exist_ok=True)
+    revisar_vacios(g)
     escenas = g["escenas"]
     wavs = [os.path.join(tmp, f"{i:02d}.voz.wav") for i in range(len(escenas))]
     hay = []
     for e, wav in zip(escenas, wavs):
         hay.append(voz(e["voz"], wav, c["voz"]))
         e["dur"] = round(duracion(wav) + ADELANTO_VOZ + e.get("respiro", 0.6), 2) if hay[-1] else round(duracion_estimada(e["voz"]), 2)
-    tope = config().get("duracion_max_s", 58)
+    tope = c.get("duracion_max_s") or config().get("duracion_max_s", 58)
     total = sum(e["dur"] for e in escenas)
     if total > tope and all(hay):
         relleno = total - sum(duracion(w) for w in wavs)
@@ -260,7 +333,7 @@ def armar_video(g, c, salida, paleta):
     logo = os.path.join(RAIZ, c["logo"])
     with open(datos, "w", encoding="utf-8") as f:
         json.dump({"meta": {"paleta": paleta, "fecha": g["fecha"], "canal": c["nombre"], "handle": c["handle"],
-                            "logo": "file://" + logo, "variante": g.get("variante", 0), "fuentes": "file://" + os.path.join(RAIZ, "fuentes")},
+                            "logo": "file://" + logo, "variante": g.get("variante", 0), "estilo": c.get("estilo", ""), "fuentes": "file://" + os.path.join(RAIZ, "fuentes")},
                    "escenas": escenas}, f, ensure_ascii=False)
     plantilla = os.path.join(RAIZ, "plantillas", c["plantilla"])
     subprocess.run(["node", os.path.join(AQUI, "grabar.mjs"), datos, tmp, plantilla], check=True, timeout=TOPE_GRABAR_S)

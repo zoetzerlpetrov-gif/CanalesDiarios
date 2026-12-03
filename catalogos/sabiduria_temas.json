@@ -1,0 +1,327 @@
+{
+ "_nota": "Temas para el catálogo automático. Cada entrada se etiqueta con el primer tema cuyas palabras clave aparecen en su texto. «contexto» explica de qué habla la frase; «aplicaciones» se rotan como propuesta práctica.",
+ "temas": [
+  {
+   "id": "trabajo",
+   "claves": "trabajo|trabaja|mano|manos|diligente|perezoso|pereza|esfuerzo|obra|obras|sembrar|siembra|cosecha|labrar",
+   "contexto": "Trata del trabajo constante: lo que se siembra con esfuerzo se cosecha después.",
+   "aplicaciones": [
+    "Avanza hoy en una tarea que vienes posponiendo.",
+    "Haz bien una cosa pequeña en lugar de muchas a medias.",
+    "Dedica quince minutos sin distracciones a tu meta.",
+    "Termina lo que empiezas hoy."
+   ]
+  },
+  {
+   "id": "dinero",
+   "claves": "riqueza|riquezas|rico|ricos|pobre|pobres|pobreza|dinero|oro|plata|tesoro|tesoros|codicia|avaricia",
+   "contexto": "Habla del dinero y de lo que vale más que él.",
+   "aplicaciones": [
+    "Antes de comprar algo hoy, pregúntate si lo necesitas.",
+    "Comparte algo con quien tiene menos.",
+    "Anota en qué gastas esta semana.",
+    "Agradece tres cosas que el dinero no puede comprar."
+   ]
+  },
+  {
+   "id": "ira",
+   "claves": "ira|enojo|furor|cólera|enoja|airado|venganza|paciencia|paciente|calma",
+   "contexto": "Trata del enojo y de la paciencia: reaccionar rápido casi siempre cuesta caro.",
+   "aplicaciones": [
+    "Cuando algo te moleste hoy, respira hondo antes de contestar.",
+    "Espera a calmarte para hablar de lo que te enojó.",
+    "Escribe lo que sientes en papel y léelo una hora después.",
+    "Elige una batalla menos hoy."
+   ]
+  },
+  {
+   "id": "palabras",
+   "claves": "lengua|boca|labios|palabra|palabras|hablar|callar|calla|silencio|charla|elocuencia|discurso",
+   "contexto": "Habla del poder de las palabras: lo que decimos puede construir o herir.",
+   "aplicaciones": [
+    "Antes de responder hoy, cuenta hasta tres.",
+    "Di una palabra amable a alguien que no la espera.",
+    "Si no tienes algo bueno que decir, prueba a escuchar.",
+    "Revisa un mensaje antes de enviarlo: ¿lo dirías en persona?"
+   ]
+  },
+  {
+   "id": "humildad",
+   "claves": "soberbia|soberbio|humilde|humildad|orgullo|altivez|altivo|vanidad|vano|jactancia|alabanza",
+   "contexto": "Habla de la humildad: reconocer los propios límites abre la puerta a aprender.",
+   "aplicaciones": [
+    "Reconoce hoy un error sin justificarte.",
+    "Pide ayuda en algo que te cuesta.",
+    "Celebra el logro de otra persona.",
+    "Escucha una crítica sin defenderte de inmediato."
+   ]
+  },
+  {
+   "id": "perdon",
+   "claves": "perdón|perdona|perdonad|misericordia|misericordioso|compasión|piedad|clemencia",
+   "contexto": "Trata del perdón y la compasión, hacia otros y hacia uno mismo.",
+   "aplicaciones": [
+    "Perdona algo pequeño que todavía te pesa.",
+    "Sé amable contigo después de un error.",
+    "Ten paciencia con alguien que se equivoca.",
+    "Ofrece ayuda a alguien sin juzgarlo."
+   ]
+  },
+  {
+   "id": "gratitud",
+   "claves": "gracias|alabad|alabanza|bendecid|bendice|bendito|agradecido|gratitud|cantad",
+   "contexto": "Habla de la gratitud: dar gracias cambia la forma de ver lo que tenemos.",
+   "aplicaciones": [
+    "Escribe tres cosas por las que agradeces hoy.",
+    "Da las gracias por su nombre a alguien que te atiende.",
+    "Agradece algo que normalmente das por hecho.",
+    "Cierra el día recordando un buen momento."
+   ]
+  },
+  {
+   "id": "familia",
+   "claves": "padre|madre|hijo|hijos|hija|casa|familia|hermano|hermanos|mujer|marido|esposa",
+   "contexto": "Habla de la familia y de los lazos que nos forman.",
+   "aplicaciones": [
+    "Dedica tiempo de calidad a alguien de tu familia.",
+    "Agradece a tus padres o a quien te crió algo concreto.",
+    "Perdona un roce familiar pequeño.",
+    "Comparte una comida sin pantallas."
+   ]
+  },
+  {
+   "id": "consejo",
+   "claves": "consejo|consejos|corrección|disciplina|enseñanza|instrucción|reprensión|aprende|maestro",
+   "contexto": "Trata de escuchar consejos y aceptar la corrección para crecer.",
+   "aplicaciones": [
+    "Pide consejo a alguien que admiras.",
+    "Acepta una corrección sin enojarte.",
+    "Anota una lección que aprendiste esta semana.",
+    "Comparte un buen consejo que te dieron."
+   ]
+  },
+  {
+   "id": "miedo",
+   "claves": "temor|temer|teme|miedo|valor|valiente|esfuérzate|ánimo|angustia|confía|confianza|fuerza|fortaleza",
+   "contexto": "Habla del miedo y del valor: el valor no es no tener miedo, sino avanzar con él.",
+   "aplicaciones": [
+    "Da hoy un paso pequeño en algo que te da miedo.",
+    "Escribe qué es lo peor que podría pasar y qué harías.",
+    "Habla con alguien de lo que te preocupa.",
+    "Recuerda una vez que saliste adelante."
+   ]
+  },
+  {
+   "id": "esperanza",
+   "claves": "esperanza|espera|esperad|paz|descanso|consuelo|consolación|refugio|amparo|socorro",
+   "contexto": "Trata de la esperanza y la paz interior en medio de las dificultades.",
+   "aplicaciones": [
+    "Regálate cinco minutos de silencio hoy.",
+    "Escribe algo que esperas con ilusión.",
+    "Suelta una preocupación que no depende de ti.",
+    "Ofrece una palabra de ánimo a quien la necesite."
+   ]
+  },
+  {
+   "id": "alegria",
+   "claves": "alegría|alegre|gozo|goza|feliz|felicidad|risa|contento|contentamiento|tristeza|triste|llanto|lágrimas",
+   "contexto": "Habla de la alegría y la tristeza: las dos son parte de vivir.",
+   "aplicaciones": [
+    "Busca hoy un motivo para sonreír y compártelo.",
+    "Permítete sentir lo que sientes sin juzgarte.",
+    "Haz algo que disfrutabas de niño.",
+    "Acompaña a alguien que está pasando un mal momento."
+   ]
+  },
+  {
+   "id": "libertad",
+   "claves": "libertad|libre|libres|esclavo|esclavitud|deseo|deseos|desear|pasiones|placer|placeres",
+   "contexto": "Habla de la libertad y de los deseos que a veces nos dominan.",
+   "aplicaciones": [
+    "Identifica un hábito que te quita tiempo y redúcelo hoy.",
+    "Di que no a algo que no quieres hacer.",
+    "Pasa un día sin quejarte.",
+    "Pregúntate si lo que deseas te hace más libre."
+   ]
+  },
+  {
+   "id": "verdad",
+   "claves": "verdad|verdadero|mentira|mentiroso|engaño|engaña|falso|fiel|fidelidad|justo|justicia|honra|honradez",
+   "contexto": "Trata de la verdad y de la honradez: la confianza se gana con hechos.",
+   "aplicaciones": [
+    "Cumple hoy algo que prometiste.",
+    "Di la verdad con tacto, aunque cueste.",
+    "Corrige algo que dijiste a medias.",
+    "Actúa igual cuando nadie te ve."
+   ]
+  },
+  {
+   "id": "amor",
+   "claves": "amor|ama|amar|amad|amado|amigo|amigos|amistad|prójimo|caridad|corazón",
+   "contexto": "Trata del amor y del cuidado por los demás.",
+   "aplicaciones": [
+    "Haz algo por alguien sin que te lo pida.",
+    "Llama a un amigo con quien no hablas hace tiempo.",
+    "Escucha a alguien con toda tu atención.",
+    "Di gracias a quien te cuida."
+   ]
+  },
+  {
+   "id": "sabiduria",
+   "claves": "sabiduría|sabio|sabios|entendimiento|prudente|prudencia|necio|necios|ciencia|conocimiento|saber|ignorancia|ignorante",
+   "contexto": "Habla de la sabiduría: saber usar lo que uno conoce y aprender de lo que no.",
+   "aplicaciones": [
+    "Aprende hoy una cosa nueva, aunque sea pequeña.",
+    "Pregunta en lugar de suponer.",
+    "Escucha a alguien que sabe más que tú de un tema.",
+    "Antes de opinar, busca un dato."
+   ]
+  },
+  {
+   "id": "tiempo",
+   "claves": "tiempo|días|día|mañana|hoy|año|años|vida|muerte|juventud|vejez|hora",
+   "contexto": "Trata del tiempo y de cómo usamos los días que tenemos.",
+   "aplicaciones": [
+    "Dedica hoy una hora a lo que de verdad importa.",
+    "Deja de postergar una conversación pendiente.",
+    "Disfruta un momento sin mirar el teléfono.",
+    "Pregúntate en qué quieres usar tu tiempo esta semana."
+   ]
+  },
+  {
+   "id": "virtud",
+   "claves": "virtud|virtudes|bien|bueno|bondad|malo|maldad|mal|vicio|vicios|honor|deber|carácter",
+   "contexto": "Trata del carácter: lo que hacemos cada día nos va formando.",
+   "aplicaciones": [
+    "Haz hoy una buena acción en silencio.",
+    "Elige un hábito pequeño que te haga mejor persona.",
+    "Revisa al final del día qué harías distinto.",
+    "Sé coherente entre lo que dices y lo que haces."
+   ]
+  }
+ ],
+ "general": {
+  "contextos": [
+   "Es una frase breve que resume una experiencia de vida en pocas palabras.",
+   "Es de esas ideas que se entienden en un segundo y se aplican toda la vida.",
+   "Invita a detenerse un momento y mirar lo cotidiano con otros ojos.",
+   "Muestra que muchas preocupaciones de hoy ya se pensaban hace siglos.",
+   "Es una observación sobre cómo somos las personas, escrita con humor y precisión.",
+   "Funciona como un recordatorio corto para tomar mejores decisiones."
+  ],
+  "aplicaciones": [
+   "Lee la frase otra vez en voz baja y piensa a quién te recuerda.",
+   "Escríbela en un papel y déjala donde la veas hoy.",
+   "Compártela con alguien a quien le pueda servir.",
+   "Pregúntate qué cambiaría si la vivieras esta semana.",
+   "Piensa en una situación de esta semana donde te habría servido.",
+   "Comenta con alguien si estás de acuerdo o no, y por qué."
+  ]
+ },
+ "libros": {
+  "PRO": [
+   "Proverbios",
+   "Libro de dichos breves atribuidos en buena parte al rey Salomón. Enseña a vivir con prudencia en lo cotidiano."
+  ],
+  "ECC": [
+   "Eclesiastés",
+   "Reflexión de un sabio, llamado «el Predicador», sobre el sentido de la vida y el paso del tiempo."
+  ],
+  "PSA": [
+   "Salmos",
+   "Colección de cantos y oraciones del antiguo Israel; muchos se atribuyen al rey David."
+  ],
+  "MAT": [
+   "Evangelio de Mateo",
+   "Relato de la vida y enseñanzas de Jesús; aquí están el Sermón del Monte y muchas parábolas."
+  ],
+  "LUK": [
+   "Evangelio de Lucas",
+   "Relato de la vida de Jesús escrito por Lucas, compañero del apóstol Pablo."
+  ],
+  "JHN": [
+   "Evangelio de Juan",
+   "El cuarto evangelio; estos capítulos recogen lo que Jesús dijo a sus discípulos en la última cena."
+  ],
+  "ROM": [
+   "Carta a los Romanos",
+   "Carta del apóstol Pablo a la comunidad cristiana de Roma, escrita hacia el año 57."
+  ],
+  "1CO": [
+   "Primera carta a los Corintios",
+   "Carta de Pablo a la comunidad de Corinto, Grecia; incluye el conocido himno al amor."
+  ],
+  "2CO": [
+   "Segunda carta a los Corintios",
+   "Pablo escribe de nuevo a Corinto sobre la fortaleza en medio de la debilidad."
+  ],
+  "GAL": [
+   "Carta a los Gálatas",
+   "Carta de Pablo a las comunidades de Galacia sobre la libertad y sus frutos."
+  ],
+  "EPH": [
+   "Carta a los Efesios",
+   "Carta atribuida a Pablo para la comunidad de Éfeso sobre la unidad y la vida diaria."
+  ],
+  "PHP": [
+   "Carta a los Filipenses",
+   "Carta de Pablo, escrita desde la prisión, a la comunidad de Filipos; habla de la alegría."
+  ],
+  "COL": [
+   "Carta a los Colosenses",
+   "Carta atribuida a Pablo con consejos para la convivencia y el trato diario."
+  ],
+  "1TH": [
+   "Primera carta a los Tesalonicenses",
+   "Uno de los escritos más antiguos del Nuevo Testamento, hacia el año 50."
+  ],
+  "1TI": [
+   "Primera carta a Timoteo",
+   "Consejos de Pablo a su joven colaborador Timoteo."
+  ],
+  "2TI": [
+   "Segunda carta a Timoteo",
+   "Carta de Pablo a Timoteo con ánimo para no rendirse."
+  ],
+  "HEB": [
+   "Carta a los Hebreos",
+   "Escrito anónimo del siglo I que anima a perseverar en la fe."
+  ],
+  "JAS": [
+   "Carta de Santiago",
+   "Carta práctica: insiste en que la fe se nota en las obras y en cómo hablamos."
+  ],
+  "1PE": [
+   "Primera carta de Pedro",
+   "Carta atribuida al apóstol Pedro para comunidades que pasaban por dificultades."
+  ],
+  "1JN": [
+   "Primera carta de Juan",
+   "Carta atribuida al apóstol Juan; su tema central es el amor."
+  ],
+  "ISA": [
+   "Isaías",
+   "Libro profético del antiguo Israel; estos capítulos hablan de consuelo y esperanza."
+  ],
+  "JER": [
+   "Jeremías",
+   "Profeta que escribió a los desterrados en Babilonia un mensaje de esperanza."
+  ],
+  "LAM": [
+   "Lamentaciones",
+   "Poemas de duelo por la caída de Jerusalén, con un capítulo central de esperanza."
+  ],
+  "MIC": [
+   "Miqueas",
+   "Profeta del siglo VIII a. C. que resume lo esencial: justicia, misericordia y humildad."
+  ],
+  "DEU": [
+   "Deuteronomio",
+   "Últimos discursos de Moisés al pueblo antes de entrar a la tierra prometida."
+  ],
+  "JOS": [
+   "Josué",
+   "Relato de Josué, sucesor de Moisés, al empezar una nueva etapa."
+  ]
+ }
+}

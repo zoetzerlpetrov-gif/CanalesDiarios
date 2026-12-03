@@ -1,0 +1,617 @@
+{
+ "_nota": "Reglas para armar recetas de salsa: chile(s) × base × método. Las cantidades son para un tazón de unas 6 porciones. «picor» es una escala propia de 1 a 5 (aproximada; cada chile varía).",
+ "chiles": [
+  {
+   "id": "jalapeno",
+   "nombre": "jalapeño",
+   "forma": "fresco",
+   "picor": 2,
+   "sabor": "fresco y verde",
+   "piezas": 3,
+   "plural": "jalapeños"
+  },
+  {
+   "id": "serrano",
+   "nombre": "serrano",
+   "forma": "fresco",
+   "picor": 3,
+   "sabor": "brillante y directo",
+   "piezas": 4,
+   "plural": "serranos"
+  },
+  {
+   "id": "habanero",
+   "nombre": "habanero",
+   "forma": "fresco",
+   "picor": 5,
+   "sabor": "afrutado y muy picante",
+   "piezas": 1,
+   "plural": "habaneros"
+  },
+  {
+   "id": "manzano",
+   "nombre": "manzano",
+   "forma": "fresco",
+   "picor": 4,
+   "sabor": "jugoso y afrutado",
+   "piezas": 1,
+   "plural": "manzanos"
+  },
+  {
+   "id": "poblano",
+   "nombre": "poblano",
+   "forma": "fresco",
+   "picor": 1,
+   "sabor": "suave y herbal",
+   "piezas": 2,
+   "plural": "poblanos"
+  },
+  {
+   "id": "guero",
+   "nombre": "güero",
+   "forma": "fresco",
+   "picor": 2,
+   "sabor": "suave y ligeramente dulce",
+   "piezas": 3,
+   "plural": "güeros"
+  },
+  {
+   "id": "arbol",
+   "nombre": "de árbol",
+   "forma": "seco",
+   "picor": 4,
+   "sabor": "tostado y picante",
+   "piezas": 10,
+   "plural": "de árbol"
+  },
+  {
+   "id": "guajillo",
+   "nombre": "guajillo",
+   "forma": "seco",
+   "picor": 2,
+   "sabor": "afrutado y terroso",
+   "piezas": 4,
+   "plural": "guajillo"
+  },
+  {
+   "id": "pasilla",
+   "nombre": "pasilla",
+   "forma": "seco",
+   "picor": 2,
+   "sabor": "a pasas y chocolate amargo",
+   "piezas": 3,
+   "plural": "pasilla"
+  },
+  {
+   "id": "ancho",
+   "nombre": "ancho",
+   "forma": "seco",
+   "picor": 1,
+   "sabor": "dulce y profundo",
+   "piezas": 2,
+   "plural": "ancho"
+  },
+  {
+   "id": "mulato",
+   "nombre": "mulato",
+   "forma": "seco",
+   "picor": 1,
+   "sabor": "achocolatado y dulce",
+   "piezas": 2,
+   "plural": "mulato"
+  },
+  {
+   "id": "morita",
+   "nombre": "morita",
+   "forma": "seco",
+   "picor": 3,
+   "sabor": "ahumado y afrutado",
+   "piezas": 5,
+   "plural": "morita"
+  },
+  {
+   "id": "chipotle",
+   "nombre": "chipotle seco",
+   "forma": "seco",
+   "picor": 3,
+   "sabor": "ahumado",
+   "piezas": 4,
+   "plural": "chipotle seco"
+  },
+  {
+   "id": "cascabel",
+   "nombre": "cascabel",
+   "forma": "seco",
+   "picor": 2,
+   "sabor": "a nuez tostada",
+   "piezas": 5,
+   "plural": "cascabel"
+  },
+  {
+   "id": "puya",
+   "nombre": "puya",
+   "forma": "seco",
+   "picor": 3,
+   "sabor": "afrutado y picante",
+   "piezas": 6,
+   "plural": "puya"
+  },
+  {
+   "id": "piquin",
+   "nombre": "piquín",
+   "forma": "seco",
+   "picor": 4,
+   "sabor": "picante y ligeramente cítrico",
+   "piezas": 20,
+   "plural": "piquín"
+  },
+  {
+   "id": "chilaca",
+   "nombre": "chilaca",
+   "plural": "chilaca",
+   "forma": "fresco",
+   "picor": 1,
+   "sabor": "suave y herbal",
+   "piezas": 2
+  },
+  {
+   "id": "deagua",
+   "nombre": "de agua",
+   "plural": "de agua",
+   "forma": "fresco",
+   "picor": 3,
+   "sabor": "vegetal y picante, típico de Oaxaca",
+   "piezas": 2
+  },
+  {
+   "id": "costeno",
+   "nombre": "costeño",
+   "plural": "costeño",
+   "forma": "seco",
+   "picor": 3,
+   "sabor": "afrutado y vivo",
+   "piezas": 6
+  },
+  {
+   "id": "meco",
+   "nombre": "chipotle meco",
+   "plural": "chipotle meco",
+   "forma": "seco",
+   "picor": 3,
+   "sabor": "muy ahumado",
+   "piezas": 3
+  },
+  {
+   "id": "chilhuacle",
+   "nombre": "chilhuacle negro",
+   "plural": "chilhuacle negro",
+   "forma": "seco",
+   "picor": 1,
+   "sabor": "profundo, a tabaco y chocolate",
+   "piezas": 1
+  },
+  {
+   "id": "serranoseco",
+   "nombre": "serrano seco",
+   "plural": "serrano seco",
+   "forma": "seco",
+   "picor": 3,
+   "sabor": "picante y tostado",
+   "piezas": 6
+  }
+ ],
+ "bases": [
+  {
+   "id": "roja",
+   "nombre": "jitomate",
+   "titulo": "roja",
+   "ingredientes": [
+    "4 jitomates",
+    "1/4 de cebolla blanca",
+    "1 diente de ajo"
+   ],
+   "metodos": [
+    "asada",
+    "hervida",
+    "frita",
+    "cruda"
+   ],
+   "acompana": [
+    "tacos de bistec",
+    "huevos rancheros",
+    "chilaquiles",
+    "carne asada"
+   ],
+   "articulo": "los jitomates"
+  },
+  {
+   "id": "verde",
+   "nombre": "tomate verde",
+   "titulo": "verde",
+   "ingredientes": [
+    "6 tomates verdes",
+    "1/4 de cebolla blanca",
+    "1 diente de ajo",
+    "un puño de cilantro"
+   ],
+   "metodos": [
+    "asada",
+    "hervida",
+    "cruda",
+    "frita"
+   ],
+   "acompana": [
+    "tacos al pastor",
+    "enchiladas",
+    "quesadillas",
+    "chicharrón en salsa"
+   ],
+   "articulo": "los tomates verdes"
+  },
+  {
+   "id": "cacahuate",
+   "nombre": "cacahuate",
+   "titulo": "de cacahuate",
+   "ingredientes": [
+    "1/2 taza de cacahuates pelados sin sal",
+    "1 diente de ajo",
+    "1/2 taza de agua",
+    "1 cucharada de aceite"
+   ],
+   "metodos": [
+    "frita"
+   ],
+   "formas": [
+    "seco"
+   ],
+   "acompana": [
+    "tacos dorados",
+    "carnitas",
+    "papas al horno",
+    "tlacoyos"
+   ],
+   "articulo": "los cacahuates"
+  },
+  {
+   "id": "aceite",
+   "nombre": "aceite",
+   "titulo": "macha",
+   "ingredientes": [
+    "3/4 de taza de aceite",
+    "4 dientes de ajo",
+    "1 cucharada de ajonjolí",
+    "1 cucharada de cacahuate picado"
+   ],
+   "metodos": [
+    "frita"
+   ],
+   "formas": [
+    "seco"
+   ],
+   "acompana": [
+    "tacos de canasta",
+    "elotes",
+    "pizza",
+    "huevos estrellados"
+   ],
+   "articulo": "el ajo"
+  },
+  {
+   "id": "aguacate",
+   "nombre": "aguacate",
+   "titulo": "de aguacate",
+   "ingredientes": [
+    "1 aguacate maduro",
+    "3 tomates verdes",
+    "1/4 de cebolla blanca",
+    "un puño de cilantro",
+    "el jugo de 1 limón"
+   ],
+   "metodos": [
+    "cruda",
+    "hervida"
+   ],
+   "formas": [
+    "fresco"
+   ],
+   "acompana": [
+    "tacos de suadero",
+    "flautas",
+    "carne asada",
+    "tostadas"
+   ],
+   "articulo": "el aguacate y los tomates"
+  },
+  {
+   "id": "mango",
+   "nombre": "mango",
+   "titulo": "de mango",
+   "ingredientes": [
+    "1 mango maduro",
+    "1/4 de cebolla morada",
+    "el jugo de 1 limón",
+    "un puño de cilantro"
+   ],
+   "metodos": [
+    "cruda"
+   ],
+   "formas": [
+    "fresco"
+   ],
+   "acompana": [
+    "pescado a la plancha",
+    "tacos de camarón",
+    "tostadas de atún",
+    "pollo asado"
+   ],
+   "articulo": "el mango"
+  },
+  {
+   "id": "pina",
+   "nombre": "piña",
+   "titulo": "de piña",
+   "ingredientes": [
+    "2 rebanadas gruesas de piña",
+    "1/4 de cebolla morada",
+    "el jugo de 1 limón",
+    "un puño de cilantro"
+   ],
+   "metodos": [
+    "asada",
+    "cruda"
+   ],
+   "formas": [
+    "fresco",
+    "seco"
+   ],
+   "acompana": [
+    "tacos al pastor",
+    "costillas",
+    "pescado zarandeado",
+    "nachos"
+   ],
+   "articulo": "la piña"
+  },
+  {
+   "id": "ajonjoli",
+   "nombre": "ajonjolí",
+   "titulo": "de ajonjolí",
+   "ingredientes": [
+    "1/3 de taza de ajonjolí",
+    "2 jitomates",
+    "1 diente de ajo",
+    "1 cucharada de aceite"
+   ],
+   "metodos": [
+    "frita"
+   ],
+   "formas": [
+    "seco"
+   ],
+   "acompana": [
+    "enfrijoladas",
+    "pollo deshebrado",
+    "tamales",
+    "arroz blanco"
+   ],
+   "articulo": "el ajonjolí y los jitomates"
+  },
+  {
+   "id": "xoconostle",
+   "nombre": "xoconostle",
+   "articulo": "los xoconostles pelados y sin semillas, junto con el jitomate",
+   "titulo": "de xoconostle",
+   "ingredientes": [
+    "3 xoconostles",
+    "1 jitomate",
+    "1/4 de cebolla blanca",
+    "1 diente de ajo"
+   ],
+   "metodos": [
+    "asada",
+    "hervida"
+   ],
+   "acompana": [
+    "carne asada",
+    "barbacoa",
+    "quesadillas",
+    "frijoles de la olla"
+   ]
+  },
+  {
+   "id": "tamarindo",
+   "nombre": "tamarindo",
+   "articulo": "la pulpa de tamarindo",
+   "titulo": "de tamarindo",
+   "ingredientes": [
+    "1 taza de pulpa de tamarindo sin semillas",
+    "1 cucharada de piloncillo rallado",
+    "1 diente de ajo",
+    "1 taza de agua"
+   ],
+   "metodos": [
+    "hervida"
+   ],
+   "formas": [
+    "seco"
+   ],
+   "acompana": [
+    "alitas",
+    "jícama y pepino",
+    "costillas",
+    "tacos de pescado"
+   ]
+  },
+  {
+   "id": "jamaica",
+   "nombre": "jamaica",
+   "articulo": "la flor de jamaica",
+   "titulo": "de jamaica",
+   "ingredientes": [
+    "1/2 taza de flor de jamaica",
+    "2 jitomates",
+    "1/4 de cebolla blanca",
+    "1 diente de ajo"
+   ],
+   "metodos": [
+    "hervida"
+   ],
+   "formas": [
+    "seco"
+   ],
+   "acompana": [
+    "tacos de cochinita",
+    "pollo asado",
+    "tostadas",
+    "quesadillas"
+   ]
+  },
+  {
+   "id": "pepita",
+   "nombre": "pepita",
+   "articulo": "las pepitas de calabaza",
+   "titulo": "de pepita",
+   "ingredientes": [
+    "1/2 taza de pepitas de calabaza peladas",
+    "2 tomates verdes",
+    "1 diente de ajo",
+    "1/2 taza de agua"
+   ],
+   "metodos": [
+    "frita"
+   ],
+   "formas": [
+    "seco"
+   ],
+   "acompana": [
+    "tacos de pollo",
+    "verduras asadas",
+    "tlayudas",
+    "huevos revueltos"
+   ]
+  },
+  {
+   "id": "cebolla",
+   "nombre": "cebolla morada",
+   "articulo": "la cebolla morada en plumas delgadas",
+   "titulo": "de cebolla morada",
+   "ingredientes": [
+    "1 cebolla morada",
+    "el jugo de 3 limones",
+    "1 pizca de orégano",
+    "sal al gusto"
+   ],
+   "metodos": [
+    "cruda"
+   ],
+   "formas": [
+    "fresco"
+   ],
+   "acompana": [
+    "cochinita pibil",
+    "panuchos",
+    "tacos de pescado",
+    "frijoles refritos"
+   ]
+  },
+  {
+   "id": "pico",
+   "nombre": "jitomate picado",
+   "articulo": "los jitomates",
+   "titulo": "pico de gallo",
+   "ingredientes": [
+    "3 jitomates",
+    "1/2 cebolla blanca",
+    "un puño de cilantro",
+    "el jugo de 1 limón"
+   ],
+   "metodos": [
+    "picada"
+   ],
+   "formas": [
+    "fresco"
+   ],
+   "acompana": [
+    "tostadas",
+    "nachos",
+    "fajitas",
+    "tacos de bistec"
+   ]
+  },
+  {
+   "id": "naranja",
+   "nombre": "naranja",
+   "articulo": "los gajos de naranja",
+   "titulo": "de naranja agria",
+   "ingredientes": [
+    "el jugo de 2 naranjas agrias o 1 naranja con 1 limón",
+    "1/4 de cebolla morada",
+    "un puño de cilantro"
+   ],
+   "metodos": [
+    "cruda"
+   ],
+   "formas": [
+    "fresco"
+   ],
+   "acompana": [
+    "cochinita pibil",
+    "pescado frito",
+    "tacos de lechón",
+    "pollo asado"
+   ]
+  }
+ ],
+ "metodos": {
+  "cruda": {
+   "adjetivo": "cruda",
+   "pasos_base": "Lava y pica {base} y los demás ingredientes; no se cocinan.",
+   "molido": "Machaca todo en molcajete o licúa con pulsos cortos, sin agua: debe quedar con trocitos.",
+   "final": "Sazona con sal y deja reposar 10 minutos para que se mezclen los sabores."
+  },
+  "asada": {
+   "adjetivo": "tatemada",
+   "pasos_base": "Asa en comal {base}, la cebolla y el ajo hasta que tengan manchas negras por todos lados.",
+   "molido": "Licúa todo con 1/4 de taza de agua; para textura de molcajete, licúa poco.",
+   "final": "Sazona con sal. Sabe mejor tibia o a temperatura ambiente."
+  },
+  "hervida": {
+   "adjetivo": "cocida",
+   "pasos_base": "Hierve {base} en agua con la cebolla y el ajo unos 10 minutos, hasta que cambie de color.",
+   "molido": "Licúa con 1/2 taza del agua de cocción.",
+   "final": "Sazona con sal y deja enfriar antes de servir."
+  },
+  "frita": {
+   "adjetivo": "frita",
+   "pasos_base": "Dora ligeramente en una cucharada de aceite {base} con el ajo, a fuego medio y moviendo para que no se queme.",
+   "molido": "Licúa todo; agrega agua de poco en poco hasta la textura que te guste.",
+   "final": "Regresa la salsa a la sartén con un chorrito de aceite y cocina 5 minutos a fuego bajo. Sazona con sal."
+  },
+  "picada": {
+   "adjetivo": "picada",
+   "pasos_base": "Pica en cubitos {base}, la cebolla y el cilantro; no se licúa.",
+   "molido": "Mezcla todo en un tazón con el jugo de limón.",
+   "final": "Sazona con sal justo antes de servir para que no suelte demasiado jugo."
+  }
+ },
+ "preparacion_chile": {
+  "fresco": {
+   "cruda": "Quita el tallo a los chiles {chiles}; si los quieres menos picantes, retira venas y semillas.",
+   "asada": "Asa los chiles {chiles} junto con lo demás, volteándolos para que se tateme la piel.",
+   "hervida": "Hierve los chiles {chiles} junto con lo demás.",
+   "frita": "Dora los chiles {chiles} en el aceite junto con lo demás.",
+   "picada": "Pica finamente los chiles {chiles}; si los quieres menos picantes, retira venas y semillas."
+  },
+  "seco": {
+   "todos": "Limpia los chiles {chiles} con un trapo, quítales el tallo y, si quieres menos picor, las semillas. Tuéstalos en comal unos segundos por lado, sin dejar que se quemen, porque amargan."
+  }
+ },
+ "consejos": [
+  "Si se te pasa de picante, agrega más {base} o un poco de aguacate.",
+  "Guárdala en un frasco de vidrio en el refrigerador y consúmela en unos 3 a 4 días.",
+  "Prueba la sal al final: los chiles y la {base} cambian mucho de sabor al cocinarse.",
+  "Usa guantes al limpiar chiles picantes y no te toques los ojos.",
+  "Si la quieres más espesa, licúa con menos agua; si la quieres más ligera, agrega de cucharada en cucharada.",
+  "Un molcajete deja una textura que la licuadora no logra; vale la pena probar."
+ ]
+}
