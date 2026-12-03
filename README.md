@@ -4,12 +4,12 @@ Un Short diario por canal de YouTube, generado y subido de forma automática com
 
 | Canal | Estado | Hora (Ciudad de México) | Flujo |
 |---|---|---|---|
-| @fuentedelasabiduria | activo | 06:07 | `.github/workflows/sabiduria.yml` |
-| @elrelojdelalma (La Hora del Alma) | activo | 06:37 | `.github/workflows/reloj.yml` |
-| @AdivinaAdivinadorMx | activo | 07:07 | `.github/workflows/adivina.yml` |
-| @cadadiaunlibro | activo | 07:37 | `.github/workflows/libro.yml` |
-| @deliciasdemexico | activo | 08:07 | `.github/workflows/delicias.yml` |
-| @alchilenipica8288 | activo | 08:37 | `.github/workflows/alchile.yml` |
+| @fuentedelasabiduria | activo | 01:07 | `.github/workflows/sabiduria.yml` |
+| @elrelojdelalma (La Hora del Alma) | activo | 01:37 | `.github/workflows/reloj.yml` |
+| @AdivinaAdivinadorMx | activo | 02:07 | `.github/workflows/adivina.yml` |
+| @cadadiaunlibro | activo | 02:37 | `.github/workflows/libro.yml` |
+| @deliciasdemexico | activo | 03:07 | `.github/workflows/delicias.yml` |
+| @alchilenipica8288 | activo | 03:37 | `.github/workflows/alchile.yml` |
 
 GitHub a veces arranca los flujos programados con retraso, así que el video puede llegar más tarde de la hora indicada.
 
@@ -85,8 +85,8 @@ python3 -m pytest -q tests
 
 | Hora (CDMX) | Qué hace |
 |---|---|
-| 10:23 | Si falta un canal y su flujo no está en cola ni corriendo, lo relanza una vez. |
-| 12:53 | Si sigue faltando, abre un aviso (issue) con la etiqueta `revision-diaria` y el error de cada flujo. Si ya están todos, cierra los avisos abiertos. |
-| 13:17 | Una tarea programada de Claude lee el aviso, diagnostica, relanza lo que sea pasajero y propone en un PR lo que requiera cambiar código. Nada se publica ni se hace público sin ti. |
+| 04:53 | Si falta un canal y su flujo no está en cola ni corriendo, lo relanza una vez. |
+| 06:23 | Si sigue faltando, abre un aviso (issue) con la etiqueta `revision-diaria` y el error de cada flujo. Si ya están todos, cierra los avisos abiertos. |
+| 06:47 | Una tarea programada de Claude lee el aviso, diagnostica, relanza lo que sea pasajero y arregla el código con un PR que une sola si pasan las pruebas y no toca `.github/` ni secretos. Ningún video se hace público sin ti. |
 
 Para revisar otro día a mano: Actions → «Revisión diaria» → Run workflow → modo `final` y la fecha.

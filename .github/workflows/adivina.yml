@@ -2,7 +2,7 @@ name: "Adivina Adivinador Mx"
 
 on:
   schedule:
-    - cron: "7 13 * * *"  # 07:07 en Ciudad de México
+    - cron: "7 8 * * *"  # 02:07 en Ciudad de México
   workflow_dispatch:
     inputs:
       id:

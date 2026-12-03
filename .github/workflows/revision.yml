@@ -1,14 +1,14 @@
 name: "Revisión diaria"
 
 # ¿Salieron los 6 Shorts de hoy? Se basa en historial/<canal>.json, que solo se escribe cuando YouTube confirmó la subida.
-#  - 10:23 (CDMX): si falta alguno, vuelve a lanzar el flujo de ese canal (una vez; si ya está en cola o corriendo, lo espera).
-#  - 12:53 (CDMX): revisión final. Si sigue faltando, abre (o actualiza) un aviso con la etiqueta «revision-diaria»
+#  - 04:53 (CDMX): si falta alguno, vuelve a lanzar el flujo de ese canal (una vez; si ya está en cola o corriendo, lo espera).
+#  - 06:23 (CDMX): revisión final. Si sigue faltando, abre (o actualiza) un aviso con la etiqueta «revision-diaria»
 #    con el error de cada flujo. Si ya están todos, cierra los avisos abiertos.
 # No toca secretos ni cambia la privacidad de ningún video.
 on:
   schedule:
-    - cron: "23 16 * * *"  # 10:23 en Ciudad de México: reintento
-    - cron: "53 18 * * *"  # 12:53 en Ciudad de México: revisión final y aviso
+    - cron: "53 10 * * *"  # 04:53 en Ciudad de México: reintento
+    - cron: "23 12 * * *"  # 06:23 en Ciudad de México: revisión final y aviso
   workflow_dispatch:
     inputs:
       modo:
@@ -73,10 +73,10 @@ jobs:
           gh label create revision-diaria --color B60205 --description "Faltó algún Short del día" 2>/dev/null || true
           cuerpo="$RUNNER_TEMP/aviso.md"
           {
-            echo "La revisión de las 12:53 (Ciudad de México) encontró Shorts sin subir el $FECHA: **$FALTAN**."
+            echo "La revisión de las 06:23 (Ciudad de México) encontró Shorts sin subir el $FECHA: **$FALTAN**."
             echo
-            echo "Ya hubo un reintento automático a las 10:23. Abajo va el error de la última ejecución de cada canal."
-            echo "La revisión de Claude de las 13:17 lee este aviso, diagnostica y relanza o propone el arreglo en un PR."
+            echo "Ya hubo un reintento automático a las 04:53. Abajo va el error de la última ejecución de cada canal."
+            echo "La revisión de Claude de las 06:47 lee este aviso, diagnostica y relanza o propone el arreglo en un PR."
             for c in $FALTAN; do
               echo; echo "### $c"
               run=$(gh run list --workflow "$c.yml" --limit 1 --json databaseId,conclusion,status,url,createdAt --jq '.[0]')
