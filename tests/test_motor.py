@@ -252,3 +252,11 @@ def test_revisar_vacios_detiene_null():
         comun.revisar_vacios(reloj.guion("2026-12-03", h))
     for e in cat("sabiduria")["entradas"]:
         comun.revisar_vacios(sabiduria.guion("2026-12-03", e))
+
+
+def test_revision_diaria_lee_el_historial():
+    import revisar_dia
+    filas = {f["canal"]: f for f in revisar_dia.estado("2026-12-02")}
+    assert set(filas) == {k for k, c in comun.config()["canales"].items() if c.get("activo")}
+    assert filas["reloj"]["ok"] and filas["reloj"]["video"] == "DK0OilwJqWU"
+    assert not revisar_dia.estado("1999-01-01")[0]["ok"]
