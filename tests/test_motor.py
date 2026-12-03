@@ -212,13 +212,37 @@ def test_adivina_pistas_no_revelan_el_titulo():
     if not os.path.exists(os.path.join(RAIZ, "catalogos", "adivina.json")):
         pytest.skip("sin catálogo de Adivina")
     from construir_adivina import revela
-    for tipo in ("pelicula", "cancion"):
-        lista = adivina.disponibles(tipo)
-        assert len(lista) >= DIEZ_AÑOS // 2 + 1, tipo
-        for e in lista[::9]:
-            for p in adivina.pistas(e):
-                assert not revela(e["titulo"], p), (e["titulo"], p)
-            _revisar(adivina.guion("2026-12-04", e))
+    lista = adivina.disponibles("pelicula")
+    assert len(lista) >= DIEZ_AÑOS // 2 + 1  # un día película, otro cultura general
+    for e in lista[::9]:
+        for p in adivina.pistas(e):
+            assert not revela(e["titulo"], p), (e["titulo"], p)
+        _revisar(adivina.guion("2026-12-04", e))
+
+
+def test_adivina_alterna_pelicula_y_cultura():
+    tipos = {adivina.tipo_del_dia(f"2026-12-{d:02d}") for d in range(4, 8)}
+    assert tipos == {"pelicula", "cultura"}
+
+
+def test_trivia_preguntas_validas():
+    if not os.path.exists(os.path.join(RAIZ, "catalogos", "trivia.json")):
+        pytest.skip("sin catálogo de trivia")
+    qs = adivina.preguntas_vivas()
+    assert len({q["id"] for q in qs}) == len(qs)
+    for q in qs:
+        assert len(q["opciones"]) == 3 and len(set(o.lower() for o in q["opciones"])) == 3, q
+        assert q["correcta"] in q["opciones"], q
+        assert all(str(o).strip() and "null" not in str(o).lower() for o in q["opciones"]), q
+    usados = []
+    for _ in range(30):  # un mes de videos de cultura: sin preguntas repetidas ni dos del mismo tema en un video
+        elegidas = adivina.elegir_preguntas(usados)
+        assert len(elegidas) == adivina.POR_VIDEO and len({q["tema"] for q in elegidas}) == adivina.POR_VIDEO
+        g = adivina.guion_cultura("2026-12-05", elegidas)
+        _revisar(g)
+        usados.append(g["id"])
+    todas = [i for u in usados for i in u[2:].split("+")]
+    assert len(todas) == len(set(todas))
 
 
 def test_revisar_vacios_detiene_null():

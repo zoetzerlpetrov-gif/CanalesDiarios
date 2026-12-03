@@ -63,6 +63,17 @@
   dl.ficha dd { font-weight: 700; }
   .cta { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
   .cta span { padding: 20px 32px; border-radius: 22px; border: 4px solid var(--acento); font-size: 40px; font-weight: 800; }
+  .opciones { display: flex; flex-direction: column; gap: 26px; width: 100%; text-align: left; }
+  .opciones div { display: grid; grid-template-columns: 92px 1fr; gap: 26px; align-items: center; padding: 26px 34px; border-radius: 30px;
+    border: 4px solid color-mix(in srgb, var(--acento) 45%, transparent); background: color-mix(in srgb, var(--tinta) 6%, transparent);
+    font-size: 50px; font-weight: 700; line-height: 1.15; }
+  .opciones b { display: grid; place-items: center; width: 92px; height: 92px; border-radius: 50%; background: var(--acento); color: var(--fondo);
+    font-family: var(--display); font-size: 52px; font-weight: 800; }
+  .opciones div.mal { opacity: .32; }
+  .opciones div.bien { background: var(--acento); color: var(--fondo); border-color: var(--acento); }
+  .opciones div.bien b { background: var(--fondo); color: var(--acento); }
+  .t-pregunta .centro, .t-respuesta .centro { align-items: center; text-align: center; justify-content: center !important; padding-top: 0 !important; gap: 40px !important; }
+  .t-pregunta .pill, .t-respuesta .pill { align-self: center; }
   .pie { position: relative; display: flex; justify-content: center; gap: 16px; }
   .pie i { width: 18px; height: 18px; border-radius: 50%; background: color-mix(in srgb, var(--tinta) 25%, transparent); }
   .pie i.si { background: var(--acento); width: 54px; border-radius: 9px; }
@@ -86,7 +97,7 @@
   window.escena = (e, m, i, n) => {
     cargarFuentes(m.fuentes);
     for (const [k, v] of Object.entries(m.paleta || {})) if (/^#[0-9a-f]{6}$/i.test(String(v))) document.documentElement.style.setProperty(`--${k}`, v);
-    dur = e.dur || 5; reloj = null;
+    dur = e.dur || 5; reloj = null; window.__tras = e.tras || 0;
     const v = Number(m.variante || 0) % 3, estilo = m.estilo || "chile";
     const items = (e.items || []).filter((x) => x != null && String(x).trim() !== "");
     let cuerpo = "";
@@ -113,6 +124,18 @@
         ${e.cuenta ? `<div class="reloj" data-a="3"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-opacity=".2" stroke-width="8"/>
           <circle id="arco" cx="50" cy="50" r="44" fill="none" stroke="var(--acento)" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0"/></svg>
           <div class="n" id="cuenta">${e.cuenta}</div></div>` : ""}`;
+    } else if (e.tipo === "pregunta" || e.tipo === "respuesta") {
+      const ops = (e.opciones || []).filter((x) => x != null && String(x).trim() !== "");
+      if (e.tipo === "pregunta" && e.cuenta) reloj = { desde: e.cuenta };
+      const largo = Math.max(...ops.map((x) => String(x).length), 0), fo = largo > 34 ? 40 : largo > 22 ? 46 : 52;
+      const A = (k) => (e.tipo === "respuesta" ? "" : ` data-a="${k}"`);  // la respuesta repite la pantalla: aparece completa, sin animación
+      cuerpo = `<span class="pill"${A(1)}>${esc(e.etiqueta)}</span>
+        <div class="puntos"${A(1)}>${Array.from({ length: e.total || 4 }, (_, k) => `<i class="${k < e.numero ? "si" : ""}"></i>`).join("")}</div>
+        <div class="pista"${A(2)} style="font-size:${tam(e.texto, [[40, 84], [70, 72], [110, 62], [999, 54]])}px">${esc(e.texto)}</div>
+        <div class="opciones"${A(3)}>${ops.map((x, k) => `<div class="${e.tipo === "respuesta" ? (x === e.correcta ? "bien" : "mal") : ""}" style="font-size:${fo}px"><b>${"ABC"[k]}</b><span>${esc(x)}</span></div>`).join("")}</div>
+        ${e.tipo === "pregunta" && e.cuenta ? `<div class="reloj" data-a="3" style="width:180px;height:180px"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-opacity=".2" stroke-width="8"/>
+          <circle id="arco" cx="50" cy="50" r="44" fill="none" stroke="var(--acento)" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0"/></svg>
+          <div class="n" id="cuenta" style="font-size:84px">${e.cuenta}</div></div>` : ""}`;
     } else if (e.tipo === "revelacion") {
       cuerpo = `<span class="pill" data-a="1">${esc(e.etiqueta)}</span>
         <div class="titulo" data-a="2" style="font-size:${tam(e.titulo, [[16, 128], [30, 104], [50, 86], [999, 70]])}px">${esc(e.titulo)}</div>
@@ -143,7 +166,7 @@
       el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * 46}px)`;
     }
     if (reloj && reloj.desde) {
-      const resta = Math.max(0, reloj.desde - t), arco = document.getElementById("arco"), n = document.getElementById("cuenta");
+      const ini = Math.max(0, dur - reloj.desde - (Number(window.__tras) || 0)), resta = Math.min(reloj.desde, Math.max(0, reloj.desde - (t - ini))), arco = document.getElementById("arco"), n = document.getElementById("cuenta");
       if (arco) arco.setAttribute("stroke-dashoffset", String(100 - (resta / reloj.desde) * 100));
       if (n) n.textContent = String(Math.ceil(resta));
     }

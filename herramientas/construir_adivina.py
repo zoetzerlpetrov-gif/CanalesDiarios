@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Arma catalogos/adivina.json con películas y canciones conocidas (datos de Wikidata, CC0).
 
-Uso: python3 herramientas/construir_adivina.py peliculas.json canciones.json
+Uso: python3 herramientas/construir_adivina.py peliculas.json reparto.json
+reparto.json sale de descargar_reparto.py: solo actores reales (sin imágenes de archivo ni cameos).
+Las canciones no se usan: el intérprete en Wikidata a menudo es una versión o un invitado.
 Solo entran las que tienen datos suficientes para tres pistas que no revelen el título.
 """
 import json
@@ -25,10 +27,16 @@ def revela(titulo, texto):
     return bool(palabras(titulo) & palabras(texto or ""))
 
 
-def peliculas(datos):
+def peliculas(datos, reparto_limpio=None):
     salida = []
     for x in datos:
+        if reparto_limpio is not None:
+            if x["id"] not in reparto_limpio:
+                continue
+            x = {**x, "reparto": reparto_limpio[x["id"]]}
         t = limpio(x["titulo"])
+        if re.search(r"\d[^\W\d_]|[^\W\d_]\d", t):  # «8mm», «Se7en»: la voz no los lee bien
+            continue
         if not x.get("anio") or not x.get("director") or len(x.get("reparto", [])) < 2 or x["anio"] < 1920:
             continue
         if re.search(r"\d{4}|:|\bparte\b", t, re.I) and len(t) > 40:
@@ -59,13 +67,13 @@ def canciones(datos):
     return salida
 
 
-def main(p_json, c_json):
-    ps = peliculas(json.load(open(p_json, encoding="utf-8")))
-    cs = canciones(json.load(open(c_json, encoding="utf-8")))
+def main(p_json, reparto_json):
+    ps = peliculas(json.load(open(p_json, encoding="utf-8")), json.load(open(reparto_json, encoding="utf-8")))
+    cs = []
     json.dump({"_nota": "Datos de Wikidata (CC0). Generado con herramientas/construir_adivina.py; no editar a mano.",
                "entradas": ps + cs}, open(os.path.join(RAIZ, "catalogos", "adivina.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print(f"{len(ps)} películas · {len(cs)} canciones")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:3])

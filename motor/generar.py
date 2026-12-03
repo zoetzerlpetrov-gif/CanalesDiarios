@@ -58,9 +58,17 @@ def armar_guion(clave, fecha, forzado=None):
             ids = [x["id"] for x in libros]
             b = next(x for x in libros if x["id"] == comun.siguiente(ids, [u for u in usados if u in ids]))
         g = libro.guion(fecha, b)
+    elif clave == "adivina" and (forzado or "").startswith("q|"):
+        por_id = {q["id"]: q for q in adivina.preguntas_vivas()}
+        faltan = [i for i in forzado[2:].split("+") if i not in por_id]
+        if faltan:
+            raise SystemExit(f"No existen las preguntas {faltan}")
+        g = adivina.guion_cultura(fecha, [por_id[i] for i in forzado[2:].split("+")])
+    elif clave == "adivina" and not forzado and adivina.tipo_del_dia(fecha) == "cultura":
+        g = adivina.guion_cultura(fecha, adivina.elegir_preguntas(usados))
     elif clave == "adivina":
         if forzado:
-            e = next((x for t in ("pelicula", "cancion") for x in adivina.disponibles(t) if x["id"] == forzado), None)
+            e = next((x for t in ("pelicula",) for x in adivina.disponibles(t) if x["id"] == forzado), None)
             if not e:
                 raise SystemExit(f"No existe «{forzado}» en el catálogo de Adivina")
         else:

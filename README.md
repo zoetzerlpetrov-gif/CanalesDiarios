@@ -28,7 +28,7 @@ GitHub a veces arranca los flujos programados con retraso, así que el video pue
 |---|---|---|
 | Fuente de la Sabiduría | Versículos de la Reina-Valera 1909 y frases con fuente tomadas de Wikiquote, alternando un día cada tipo | ver `python3 -m pytest -q tests -k diez` |
 | La Hora del Alma | 39 horas × 12 enfoques (amor, trabajo, dinero…) × 8 acciones, más 61 afirmaciones | 3,783 (10.4 años) |
-| Adivina Adivinador | Películas y canciones conocidas con datos de Wikidata (CC0), un día cada tipo | ver `catalogos/adivina.json` |
+| Adivina Adivinador | Un día «adivina la película» (3 pistas, Wikidata CC0, solo actores reales del reparto); al siguiente, 3 preguntas de cultura general con 3 opciones y 5 segundos cada una (`catalogos/trivia.json`, Wikidata + `catalogos/trivia_manual.json`). Las canciones quedaron fuera: en Wikidata el intérprete muchas veces es una versión o un invitado. | ver `catalogos/adivina.json` y `catalogos/trivia.json` |
 | Al Chile, Ni Pica | 22 chiles (solos o en pareja) × 15 bases × método (cruda, tatemada, cocida, frita, picada) | 2,258 (6.2 años) |
 | Delicias de México | 10 formatos × 12 proteínas × 12 verduras, más aguas frescas sin azúcar | 1,433 (3.9 años) |
 | Cada Día Un Libro | Resúmenes escritos por el canal, por lotes que se aprueban | 46 (lote 1); crece por lotes |
