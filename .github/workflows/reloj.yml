@@ -1,0 +1,31 @@
+name: "El Reloj del Alma"
+
+on:
+  schedule:
+    - cron: "37 12 * * *"  # 06:37 en Ciudad de México
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Entrada del catálogo (vacío = la que toca hoy). Ej.: 11:11, 15:15"
+        required: false
+      forzar:
+        description: "Generar aunque ya haya video de hoy"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # el historial se guarda en el repositorio
+
+concurrency:
+  group: historial-reloj
+  cancel-in-progress: false
+
+jobs:
+  short:
+    uses: ./.github/workflows/_short.yml
+    with:
+      canal: reloj
+      secreto: YT_TOKEN_RELOJ
+      id: ${{ inputs.id || '' }}
+      forzar: ${{ inputs.forzar == true }}
+    secrets: inherit

@@ -1,0 +1,50 @@
+{
+  "_nota": "Un canal por clave. «activo»: si el flujo diario lo genera. «secreto»: nombre del secreto de GitHub con su refresh token. Horarios en .github/workflows/<canal>.yml (hora de Ciudad de México en el comentario).",
+  "duracion_max_s": 58,
+  "canales": {
+    "sabiduria": {
+      "activo": true,
+      "nombre": "Fuente de la Sabiduría",
+      "handle": "@fuentedelasabiduria",
+      "secreto": "YT_TOKEN_SABIDURIA",
+      "logo": "logos/sabiduria.jpg",
+      "plantilla": "sabiduria.html",
+      "voz": "kokoro:em_alex",
+      "categoria": "27",
+      "hashtags": ["FraseDelDía", "Reflexión", "Sabiduría", "Motivación"],
+      "acorde": [146.83, 220.0, 293.66, 369.99],
+      "paletas": [
+        {"nombre": "pergamino", "fondo": "#f6f0e4", "fondo2": "#e9dcc2", "tinta": "#2a2218", "gris": "#5f513d", "acento": "#9a6a14"},
+        {"nombre": "noche-dorada", "fondo": "#14120f", "fondo2": "#2a241a", "tinta": "#f5ecd9", "gris": "#c4b69a", "acento": "#d9a84e"},
+        {"nombre": "marfil-turquesa", "fondo": "#f3f5f1", "fondo2": "#dce8e4", "tinta": "#1d2b2c", "gris": "#4c5f5e", "acento": "#1b6f79"},
+        {"nombre": "azul-tinta", "fondo": "#0f1b26", "fondo2": "#1d3346", "tinta": "#eef3f6", "gris": "#a9bccb", "acento": "#e0b562"},
+        {"nombre": "salvia", "fondo": "#eef1e8", "fondo2": "#d9e2cc", "tinta": "#232a1c", "gris": "#535f49", "acento": "#7a5716"},
+        {"nombre": "rosa-palo", "fondo": "#f7eeec", "fondo2": "#ebd9d3", "tinta": "#2e2020", "gris": "#664e4b", "acento": "#97482f"}
+      ]
+    },
+    "reloj": {
+      "activo": true,
+      "nombre": "El Reloj del Alma",
+      "handle": "@elrelojdelalma",
+      "secreto": "YT_TOKEN_RELOJ",
+      "logo": "logos/reloj.jpg",
+      "plantilla": "reloj.html",
+      "voz": "kokoro:ef_dora",
+      "categoria": "22",
+      "hashtags": ["HorasEspejo", "Numerología", "Ángeles", "Espiritualidad"],
+      "acorde": [130.81, 196.0, 261.63, 392.0],
+      "paletas": [
+        {"nombre": "medianoche", "fondo": "#0a0b1a", "fondo2": "#1b1d3d", "tinta": "#f2f0ff", "gris": "#b5b3d6", "acento": "#a594ff"},
+        {"nombre": "aurora", "fondo": "#061a1f", "fondo2": "#0f3a45", "tinta": "#e9fbff", "gris": "#a3cdd6", "acento": "#5fd6c8"},
+        {"nombre": "violeta", "fondo": "#140a1f", "fondo2": "#321a4a", "tinta": "#f7efff", "gris": "#c8b2dc", "acento": "#d38cff"},
+        {"nombre": "carbon-azul", "fondo": "#111418", "fondo2": "#222a35", "tinta": "#f1f4f8", "gris": "#b0bac6", "acento": "#7fb2ff"},
+        {"nombre": "indigo-oro", "fondo": "#0e0f24", "fondo2": "#23265a", "tinta": "#f3f1ff", "gris": "#bdbbe0", "acento": "#f2c76e"},
+        {"nombre": "ciruela", "fondo": "#1a0c16", "fondo2": "#3d1a33", "tinta": "#fff0f8", "gris": "#d8b3c8", "acento": "#ff9ec7"}
+      ]
+    },
+    "adivina": {"activo": false, "nombre": "Adivina Adivinador Mx", "handle": "@AdivinaAdivinadorMx", "secreto": "YT_TOKEN_ADIVINA", "logo": "logos/adivina.jpg"},
+    "libro": {"activo": false, "nombre": "Cada Día Un Libro", "handle": "@cadadiaunlibro", "secreto": "YT_TOKEN_LIBRO", "logo": "logos/libro.jpg"},
+    "delicias": {"activo": false, "nombre": "Delicias de México", "handle": "@deliciasdemexico", "secreto": "YT_TOKEN_DELICIAS", "logo": "logos/delicias.jpg"},
+    "alchile": {"activo": false, "nombre": "Al Chile, Ni Pica", "handle": "@alchilenipica8288", "secreto": "YT_TOKEN_ALCHILE", "logo": "logos/alchile.jpg"}
+  }
+}

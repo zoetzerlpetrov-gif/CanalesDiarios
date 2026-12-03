@@ -1,0 +1,72 @@
+{
+  "_nota": "Catálogo de @elrelojdelalma. Todo se presenta como tradición o creencia popular, nunca como hecho ni como promesa de salud o dinero. Ángeles: lista tradicional de los 72 nombres de la cábala (Shem HaMephorash), cada uno asociado a una franja de 20 minutos empezando a las 00:00; la escritura de los nombres varía entre autores. revisado=false hasta que la persona lo apruebe.",
+  "revisado": false,
+  "horas": [
+    "00:00", "01:01", "01:10", "01:11", "02:02", "02:20", "02:22", "03:03", "03:30", "03:33", "04:04", "04:40", "04:44",
+    "05:05", "05:50", "05:55", "10:01", "10:10", "11:11", "12:12", "12:21", "12:34", "13:13", "13:31", "14:14", "14:41",
+    "15:15", "15:51", "16:16", "17:17", "18:18", "19:19", "20:02", "20:20", "21:12", "21:21", "22:22", "23:23", "23:32"
+  ],
+  "angeles": [
+    "Vehuiah", "Jeliel", "Sitael", "Elemiah", "Mahasiah", "Lelahel", "Achaiah", "Cahetel", "Haziel", "Aladiah",
+    "Lauviah", "Hahaiah", "Iezalel", "Mebahel", "Hariel", "Hekamiah", "Lauviah", "Caliel", "Leuviah", "Pahaliah",
+    "Nelchael", "Ieiaiel", "Melahel", "Haheuiah", "Nith-Haiah", "Haaiah", "Ierathel", "Seheiah", "Reiyel", "Omael",
+    "Lecabel", "Vasariah", "Iehuiah", "Lehahiah", "Chavakhiah", "Menadel", "Aniel", "Haamiah", "Rehael", "Ieiazel",
+    "Hahahel", "Mikael", "Veuliah", "Ielahiah", "Sealiah", "Ariel", "Asaliah", "Mihael", "Vehuel", "Daniel",
+    "Hahasiah", "Imamiah", "Nanael", "Nithael", "Mebahiah", "Poyel", "Nemamiah", "Ieialel", "Harahel", "Mitzrael",
+    "Umabel", "Iahhel", "Anauel", "Mehiel", "Damabiah", "Manakel", "Eiael", "Habuhiah", "Rochel", "Jabamiah",
+    "Haiaiel", "Mumiah"
+  ],
+  "numeros": {
+    "0": {"tema": "el potencial", "detalle": "el punto de partida, donde todo es posible"},
+    "1": {"tema": "los comienzos", "detalle": "la iniciativa y el valor de dar el primer paso"},
+    "2": {"tema": "el equilibrio", "detalle": "la pareja, la cooperación y la paciencia"},
+    "3": {"tema": "la expresión", "detalle": "la creatividad, la comunicación y la alegría"},
+    "4": {"tema": "la estabilidad", "detalle": "el orden, el trabajo constante y las bases firmes"},
+    "5": {"tema": "el cambio", "detalle": "el movimiento, la libertad y las decisiones nuevas"},
+    "6": {"tema": "la armonía", "detalle": "el hogar, la familia y el cuidado de los demás"},
+    "7": {"tema": "la introspección", "detalle": "el estudio, el silencio y la búsqueda interior"},
+    "8": {"tema": "el esfuerzo", "detalle": "los logros, la disciplina y el equilibrio entre dar y recibir"},
+    "9": {"tema": "los cierres", "detalle": "terminar ciclos, soltar y la compasión"},
+    "11": {"tema": "la intuición", "detalle": "uno de los llamados números maestros: escuchar la voz interior"},
+    "22": {"tema": "la construcción", "detalle": "otro número maestro: convertir las ideas en algo real"},
+    "33": {"tema": "la enseñanza", "detalle": "el tercer número maestro: servir y compartir lo aprendido"}
+  },
+  "consejos": {
+    "0": "Haz hoy una lista de lo que quieres empezar este mes.",
+    "1": "Da hoy el primer paso de algo que has pensado mucho.",
+    "2": "Escucha hoy a alguien con calma antes de responder.",
+    "3": "Expresa hoy lo que sientes: escribe, canta o cuéntaselo a alguien.",
+    "4": "Ordena hoy un espacio pequeño: tu mesa, tu bolsa o tu celular.",
+    "5": "Cambia hoy una rutina pequeña y observa qué pasa.",
+    "6": "Dedica hoy un rato a tu familia o a alguien que quieres.",
+    "7": "Regálate hoy diez minutos de silencio.",
+    "8": "Termina hoy una tarea que exige constancia.",
+    "9": "Suelta hoy algo que ya cumplió su ciclo.",
+    "11": "Antes de decidir algo hoy, haz una pausa y escucha tu intuición.",
+    "22": "Convierte hoy una idea en un plan con fecha.",
+    "33": "Enséñale hoy a alguien algo que sabes hacer."
+  },
+  "afirmaciones": [
+    "Hoy elijo empezar con calma.",
+    "Doy un paso a la vez y eso es suficiente.",
+    "Merezco descansar y también avanzar.",
+    "Suelto lo que no depende de mí.",
+    "Agradezco lo que hoy sí tengo.",
+    "Mi constancia vale más que mi prisa.",
+    "Escucho mi intuición sin miedo.",
+    "Hoy hablo con amabilidad, también conmigo.",
+    "Estoy abierto a aprender algo nuevo.",
+    "Cada día es una nueva oportunidad.",
+    "Cuido mi energía y mis palabras.",
+    "Confío en el proceso, aunque no vea el final.",
+    "Lo que siembro hoy, lo cosecho mañana.",
+    "Mi paz no depende de que todo salga perfecto.",
+    "Hoy me permito pedir ayuda.",
+    "Elijo ver lo bueno sin negar lo difícil.",
+    "Soy capaz de empezar de nuevo.",
+    "Mi tiempo es valioso y lo uso con intención.",
+    "Celebro mis avances pequeños.",
+    "Hoy me trato con la paciencia que le tengo a quien quiero."
+  ],
+  "aviso": "Contenido de numerología popular y de la tradición de los 72 ángeles. Es una creencia, no una predicción ni un consejo médico, legal o financiero."
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Fuente de la Sabiduría · plantilla</title>
+<style>
+  /* 1080×1920. Serif clásica para la frase, sans para los datos. La paleta cambia cada día; el logo y el nombre se conservan.
+     Tres disposiciones (variante 0: centrada con comillas; 1: alineada a la izquierda con filete; 2: enmarcada). */
+  :root { --fondo:#f6f0e4; --fondo2:#e9dcc2; --tinta:#2a2218; --gris:#5f513d; --acento:#9a6a14; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--fondo); }
+  body { font-family: "Inter", "DejaVu Sans", sans-serif; color: var(--tinta); }
+  .serif { font-family: "Cormorant Garamond", "DejaVu Serif", serif; }
+  .lienzo { position: absolute; inset: 0; padding: 110px 84px 120px; display: flex; flex-direction: column;
+    background: radial-gradient(80% 50% at 50% 0%, color-mix(in srgb, var(--acento) 18%, transparent), transparent 70%),
+                linear-gradient(170deg, var(--fondo) 0%, var(--fondo2) 100%); }
+  .grano { position: absolute; inset: 0; opacity: .07; pointer-events: none;
+    background-image: radial-gradient(var(--tinta) 1px, transparent 1.2px); background-size: 6px 6px; }
+  .marco { position: absolute; inset: 46px; border: 3px solid color-mix(in srgb, var(--acento) 60%, transparent); border-radius: 8px; pointer-events: none; display: none; }
+  .marco::after { content: ""; position: absolute; inset: 14px; border: 1.5px solid color-mix(in srgb, var(--acento) 45%, transparent); border-radius: 4px; }
+  .v2 .marco { display: block; }
+  .cabeza { position: relative; display: flex; align-items: center; gap: 22px; }
+  .cabeza img { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 4px var(--acento); }
+  .cabeza .nombre { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 54px; line-height: 1; }
+  .cabeza .handle { font-size: 28px; color: var(--gris); margin-top: 6px; letter-spacing: .02em; }
+  .centro { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 44px; }
+  .v0 .centro, .v2 .centro { align-items: center; text-align: center; }
+  .v1 .centro { align-items: flex-start; text-align: left; padding-left: 44px; border-left: 8px solid var(--acento); }
+  .t-portada .centro, .t-cierre .centro { align-items: center !important; text-align: center !important; padding-left: 0 !important; border-left: 0 !important; }
+  .pill { display: inline-block; padding: 14px 32px; border-radius: 999px; background: var(--acento); color: var(--fondo);
+    font-weight: 800; font-size: 34px; letter-spacing: .08em; text-transform: uppercase; }
+  .logo-grande { width: 420px; height: 420px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 10px var(--acento), 0 40px 90px rgba(0,0,0,.25); }
+  .gancho { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 104px; line-height: 1.04; text-wrap: balance; }
+  .sub { font-size: 38px; color: var(--gris); font-weight: 600; }
+  .comilla { font-family: "Cormorant Garamond", serif; font-size: 300px; line-height: .6; color: var(--acento); height: 150px; }
+  .v1 .comilla { align-self: flex-start; }
+  .frase { font-family: "Cormorant Garamond", serif; font-weight: 600; line-height: 1.14; text-wrap: pretty; }
+  .frase span { transition: none; }
+  .quien { font-size: 44px; font-weight: 800; color: var(--acento); letter-spacing: .02em; }
+  .quien::before { content: "— "; }
+  .grande { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 112px; line-height: 1.02; text-wrap: balance; }
+  .dedonde { font-size: 40px; color: var(--gris); font-weight: 600; text-wrap: balance; }
+  .regla { width: 180px; height: 6px; background: var(--acento); border-radius: 3px; }
+  .contexto { font-size: 50px; line-height: 1.36; text-wrap: pretty; max-width: 900px; }
+  .tarjeta { background: color-mix(in srgb, var(--tinta) 7%, transparent); border: 3px solid color-mix(in srgb, var(--acento) 55%, transparent);
+    border-radius: 36px; padding: 60px 56px; display: flex; flex-direction: column; gap: 30px; max-width: 912px; }
+  .estrella { font-size: 90px; color: var(--acento); line-height: 1; }
+  .accion { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 84px; line-height: 1.1; text-wrap: pretty; }
+  .cta { display: flex; gap: 22px; flex-wrap: wrap; justify-content: center; }
+  .cta span { padding: 20px 34px; border-radius: 22px; border: 4px solid var(--acento); font-size: 42px; font-weight: 800; }
+  .pie { position: relative; display: flex; justify-content: center; gap: 16px; }
+  .pie i { width: 18px; height: 18px; border-radius: 50%; background: color-mix(in srgb, var(--tinta) 25%, transparent); }
+  .pie i.si { background: var(--acento); width: 54px; border-radius: 9px; }
+  .fecha { position: absolute; left: 0; right: 0; bottom: 64px; text-align: center; font-size: 26px; color: var(--gris); letter-spacing: .12em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="lienzo" id="lienzo"></div>
+<script>
+  const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+  let dur = 5, animados = [], palabras = [], fuentesListas = false;
+  function cargarFuentes(base) {
+    if (fuentesListas) return; fuentesListas = true;
+    const st = document.createElement("style");
+    st.textContent = `@font-face{font-family:"Cormorant Garamond";src:url("${base}/CormorantGaramond.ttf");font-weight:300 700}
+      @font-face{font-family:"Inter";src:url("${base}/Inter.ttf");font-weight:100 900}`;
+    document.head.appendChild(st);
+  }
+  function tamFrase(t) { const n = t.length; return n <= 50 ? 112 : n <= 90 ? 96 : n <= 140 ? 82 : n <= 200 ? 70 : 60; }
+  window.escena = (e, m, i, n) => {
+    cargarFuentes(m.fuentes);
+    for (const [k, v] of Object.entries(m.paleta || {})) if (/^#[0-9a-f]{6}$/i.test(String(v))) document.documentElement.style.setProperty(`--${k}`, v);
+    dur = e.dur || 5;
+    const v = Number(m.variante || 0) % 3;
+    const f = new Date(m.fecha + "T12:00:00");
+    let cuerpo = "";
+    if (e.tipo === "portada") cuerpo = `<img class="logo-grande" data-a="1" src="${m.logo}"><span class="pill" data-a="2">${esc(e.etiqueta)}</span>
+      <div class="gancho" data-a="3">${esc(e.titulo)}</div><div class="sub" data-a="4">${f.getDate()} de ${MESES[f.getMonth()]}</div>`;
+    else if (e.tipo === "texto") {
+      const pals = esc(e.texto).split(" ");
+      cuerpo = `<div class="comilla" data-a="1">“</div><div class="frase" style="font-size:${tamFrase(e.texto)}px">${pals.map((p) => `<span>${p}</span>`).join(" ")}</div>
+        <div class="quien" data-a="9">${esc(e.quien)}</div>`;
+    } else if (e.tipo === "fuente") cuerpo = `<div class="grande" data-a="1">${esc(e.quien)}</div><div class="dedonde" data-a="2">${esc(e.de_donde)}</div>
+      <div class="regla" data-a="3"></div><div class="contexto" data-a="4">${esc(e.contexto)}</div>`;
+    else if (e.tipo === "aplicacion") cuerpo = `<span class="pill" data-a="1">Para hoy</span><div class="tarjeta" data-a="2"><div class="estrella">✦</div><div class="accion">${esc(e.texto)}</div></div>`;
+    else cuerpo = `<img class="logo-grande" data-a="1" src="${m.logo}" style="width:320px;height:320px"><div class="gancho" data-a="2">${esc(e.titulo)}</div>
+      <div class="cta" data-a="3">${(e.cta || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div><div class="sub" data-a="4">${esc(m.handle)}</div>`;
+    const cabeza = e.tipo === "portada" || e.tipo === "cierre" ? `<div class="cabeza" style="visibility:hidden"><img src="${m.logo}"></div>`
+      : `<div class="cabeza"><img src="${m.logo}"><div><div class="nombre">${esc(m.canal)}</div><div class="handle">${esc(m.handle)}</div></div></div>`;
+    const pie = `<div class="pie">${Array.from({ length: n }, (_, k) => `<i class="${k === i ? "si" : ""}"></i>`).join("")}</div>`;
+    document.getElementById("lienzo").className = `lienzo v${v} t-${e.tipo}`;
+    document.getElementById("lienzo").innerHTML = `<div class="grano"></div><div class="marco"></div>${cabeza}<div class="centro">${cuerpo}</div>${pie}`;
+    animados = [...document.querySelectorAll("[data-a]")];
+    palabras = [...document.querySelectorAll(".frase span")];
+    window.aTiempo(0);
+  };
+  const suave = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3));
+  window.aTiempo = (t) => {
+    for (const el of animados) {
+      const orden = Number(el.dataset.a);
+      const ini = orden === 9 ? Math.min(dur * 0.72, 0.4 + palabras.length * 0.16) : 0.15 + (orden - 1) * 0.28;
+      const k = suave((t - ini) / 0.5);
+      el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * 50}px)`;
+    }
+    // La frase aparece palabra por palabra durante el primer 70 % de la escena (más o menos al ritmo de la voz).
+    const ventana = Math.max(1, dur * 0.7 - 0.4);
+    palabras.forEach((s, k) => { const x = suave((t - 0.4 - (k / Math.max(1, palabras.length)) * ventana) / 0.35); s.style.opacity = 0.12 + 0.88 * x; });
+  };
+</script>
+</body>
+</html>
