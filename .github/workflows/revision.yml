@@ -1,0 +1,103 @@
+name: "Revisión diaria"
+
+# ¿Salieron los 6 Shorts de hoy? Se basa en historial/<canal>.json, que solo se escribe cuando YouTube confirmó la subida.
+#  - 10:23 (CDMX): si falta alguno, vuelve a lanzar el flujo de ese canal (una vez; si ya está en cola o corriendo, lo espera).
+#  - 12:53 (CDMX): revisión final. Si sigue faltando, abre (o actualiza) un aviso con la etiqueta «revision-diaria»
+#    con el error de cada flujo. Si ya están todos, cierra los avisos abiertos.
+# No toca secretos ni cambia la privacidad de ningún video.
+on:
+  schedule:
+    - cron: "23 16 * * *"  # 10:23 en Ciudad de México: reintento
+    - cron: "53 18 * * *"  # 12:53 en Ciudad de México: revisión final y aviso
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "reintento = relanza lo que falte; final = solo revisa y avisa"
+        type: choice
+        options: [reintento, final]
+        default: final
+      fecha:
+        description: "AAAA-MM-DD (vacío = hoy en Ciudad de México)"
+        required: false
+
+permissions:
+  contents: read
+  actions: write   # relanzar el flujo de un canal
+  issues: write    # abrir y cerrar avisos
+
+concurrency:
+  group: revision-diaria
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MODO: ${{ inputs.modo || (github.event.schedule == '23 16 * * *' && 'reintento' || 'final') }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: ¿Qué Shorts faltan hoy?
+        id: estado
+        env:
+          FECHA: ${{ inputs.fecha }}
+        run: python3 motor/revisar_dia.py ${FECHA:+--fecha "$FECHA"}
+
+      - name: Reintentar los que falten
+        if: env.MODO == 'reintento' && steps.estado.outputs.faltan != ''
+        env:
+          FALTAN: ${{ steps.estado.outputs.faltan }}
+        run: |
+          for c in $FALTAN; do
+            activos=$(gh run list --workflow "$c.yml" --limit 5 --json status --jq '[.[] | select(.status != "completed")] | length')
+            if [ "$activos" != "0" ]; then
+              echo "⏳ $c: su flujo sigue en cola o corriendo; no se relanza." | tee -a "$GITHUB_STEP_SUMMARY"
+            else
+              gh workflow run "$c.yml" --ref main
+              echo "🔁 $c: flujo relanzado." | tee -a "$GITHUB_STEP_SUMMARY"
+            fi
+          done
+
+      - name: Aviso si sigue faltando
+        if: env.MODO == 'final' && steps.estado.outputs.faltan != ''
+        env:
+          FALTAN: ${{ steps.estado.outputs.faltan }}
+          FECHA: ${{ steps.estado.outputs.fecha }}
+        run: |
+          gh label create revision-diaria --color B60205 --description "Faltó algún Short del día" 2>/dev/null || true
+          cuerpo="$RUNNER_TEMP/aviso.md"
+          {
+            echo "La revisión de las 12:53 (Ciudad de México) encontró Shorts sin subir el $FECHA: **$FALTAN**."
+            echo
+            echo "Ya hubo un reintento automático a las 10:23. Abajo va el error de la última ejecución de cada canal."
+            echo "La revisión de Claude de las 13:17 lee este aviso, diagnostica y relanza o propone el arreglo en un PR."
+            for c in $FALTAN; do
+              echo; echo "### $c"
+              run=$(gh run list --workflow "$c.yml" --limit 1 --json databaseId,conclusion,status,url,createdAt --jq '.[0]')
+              if [ -z "$run" ] || [ "$run" = "null" ]; then echo "Sin ejecuciones registradas."; continue; fi
+              echo "Última ejecución: $(echo "$run" | jq -r '"\(.status) / \(.conclusion) · \(.createdAt) · \(.url)"')"
+              id=$(echo "$run" | jq -r .databaseId)
+              echo; echo '```'
+              gh run view "$id" --log-failed 2>/dev/null | cut -c1-300 | grep -v -i "token\|secret" | tail -40 || echo "(sin registro de error)"
+              echo '```'
+            done
+          } > "$cuerpo"
+          titulo="Revisión diaria $FECHA: faltan Shorts ($FALTAN)"
+          abierto=$(gh issue list --label revision-diaria --state open --search "$FECHA in:title" --json number --jq '.[0].number')
+          if [ -n "$abierto" ]; then gh issue comment "$abierto" --body-file "$cuerpo"; else gh issue create --title "$titulo" --label revision-diaria --body-file "$cuerpo"; fi
+          echo "::warning::Faltan Shorts del $FECHA: $FALTAN"
+
+      - name: Cerrar avisos si ya están todos
+        if: env.MODO == 'final' && steps.estado.outputs.faltan == ''
+        env:
+          FECHA: ${{ steps.estado.outputs.fecha }}
+        run: |
+          for n in $(gh issue list --label revision-diaria --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "✅ Revisión del $FECHA: los ${{ steps.estado.outputs.total }} Shorts están subidos (privados)."
+          done

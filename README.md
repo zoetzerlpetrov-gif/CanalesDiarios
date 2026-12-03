@@ -78,3 +78,15 @@ python3 -m pytest -q tests
 - **Versículos:** Reina-Valera 1909, de dominio público, con la ortografía actualizada.
 - **Frases célebres:** citas breves con su obra de origen. Las del catálogo automático vienen de es.wikiquote.org (CC BY-SA 4.0), solo de autores fallecidos antes de 1926, y cada descripción enlaza a su página.
 - **Textos de contexto y aplicación:** propios.
+
+## Revisión diaria
+
+`.github/workflows/revision.yml` revisa con `motor/revisar_dia.py` si los Shorts del día quedaron en `historial/` (solo se anotan cuando YouTube confirmó la subida).
+
+| Hora (CDMX) | Qué hace |
+|---|---|
+| 10:23 | Si falta un canal y su flujo no está en cola ni corriendo, lo relanza una vez. |
+| 12:53 | Si sigue faltando, abre un aviso (issue) con la etiqueta `revision-diaria` y el error de cada flujo. Si ya están todos, cierra los avisos abiertos. |
+| 13:17 | Una tarea programada de Claude lee el aviso, diagnostica, relanza lo que sea pasajero y propone en un PR lo que requiera cambiar código. Nada se publica ni se hace público sin ti. |
+
+Para revisar otro día a mano: Actions → «Revisión diaria» → Run workflow → modo `final` y la fecha.
