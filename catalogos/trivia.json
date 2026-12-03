@@ -26,6 +26,18 @@
 "links": 133
 },
 {
+"id": "t-8fec5d59f",
+"tema": "Literatura",
+"pregunta": "¿Cómo se llama el niño de madera que crece su nariz al mentir?",
+"correcta": "Pinocho",
+"opciones": [
+"Hansel",
+"Peter Pan",
+"Pinocho"
+],
+"links": 400
+},
+{
 "id": "t-e12df0518",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Turquía?",
@@ -134,6 +146,18 @@
 "links": 103
 },
 {
+"id": "t-b1af6b516",
+"tema": "Literatura",
+"pregunta": "¿Qué poeta chilena fue la primera persona latinoamericana en ganar el Nobel de Literatura?",
+"correcta": "Gabriela Mistral",
+"opciones": [
+"Isabel Allende",
+"Gabriela Mistral",
+"Pablo Neruda"
+],
+"links": 400
+},
+{
 "id": "t-0639cae12",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Francia?",
@@ -218,6 +242,18 @@
 "links": 98
 },
 {
+"id": "t-ed3f8bf73",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Cien años de soledad»?",
+"correcta": "Gabriel García Márquez",
+"opciones": [
+"Gabriel García Márquez",
+"Mario Vargas Llosa",
+"Julio Cortázar"
+],
+"links": 400
+},
+{
 "id": "t-3b90dcad0",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Estados Unidos?",
@@ -300,6 +336,18 @@
 "Chris Columbus"
 ],
 "links": 94
+},
+{
+"id": "t-f29a58b4c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Romeo y Julieta»?",
+"correcta": "William Shakespeare",
+"opciones": [
+"Charles Dickens",
+"William Shakespeare",
+"Oscar Wilde"
+],
+"links": 400
 },
 {
 "id": "t-08b7b932b",
@@ -410,6 +458,18 @@
 "links": 90
 },
 {
+"id": "t-cba80ade3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ilíada»?",
+"correcta": "Homero",
+"opciones": [
+"Homero",
+"Charles Dickens",
+"Jesús de Nazaret"
+],
+"links": 182
+},
+{
 "id": "t-b45935244",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Japón?",
@@ -506,6 +566,18 @@
 "links": 409
 },
 {
+"id": "t-3576d6b35",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Antiguo Testamento»?",
+"correcta": "Varios autores",
+"opciones": [
+"Visnú Sharma",
+"Bharata Muni",
+"Varios autores"
+],
+"links": 179
+},
+{
 "id": "t-c135870d5",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «El Señor de los Anillos: las dos torres»?",
@@ -590,6 +662,18 @@
 "links": 405
 },
 {
+"id": "t-d0c2763dc",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Génesis»?",
+"correcta": "Moisés",
+"opciones": [
+"Moisés",
+"Pablo de Tarso",
+"Muamar el Gadafi"
+],
+"links": 178
+},
+{
 "id": "t-d5f17e700",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Avengers: Infinity War»?",
@@ -662,6 +746,18 @@
 "links": 85
 },
 {
+"id": "t-ba31b4a86",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «Brokeback Mountain»?",
+"correcta": "Ang Lee",
+"opciones": [
+"Jon Favreau",
+"Peter Weir",
+"Ang Lee"
+],
+"links": 85
+},
+{
 "id": "t-bc220e16e",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de India?",
@@ -674,16 +770,16 @@
 "links": 404
 },
 {
-"id": "t-ba31b4a86",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «Brokeback Mountain»?",
-"correcta": "Ang Lee",
+"id": "t-4a0a133c6",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Majabhárata»?",
+"correcta": "Viasa",
 "opciones": [
-"Jon Favreau",
-"Peter Weir",
-"Ang Lee"
+"Viasa",
+"Tomás de Kempis",
+"Mario Puzo"
 ],
-"links": 85
+"links": 169
 },
 {
 "id": "t-00a962d07",
@@ -756,6 +852,18 @@
 "Londres"
 ],
 "links": 403
+},
+{
+"id": "t-0a11d5fa4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Las mil y una noches»?",
+"correcta": "Varios autores",
+"opciones": [
+"Varios autores",
+"Turoldo",
+"Hitler"
+],
+"links": 161
 },
 {
 "id": "t-302ce92c8",
@@ -866,6 +974,18 @@
 "links": 401
 },
 {
+"id": "t-f464ad3ef",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Odisea»?",
+"correcta": "Homero",
+"opciones": [
+"Fiódor Dostoyevski",
+"Victor Hugo",
+"Homero"
+],
+"links": 160
+},
+{
 "id": "t-71ff05666",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Avengers: Age of Ultron»?",
@@ -962,6 +1082,18 @@
 "links": 81
 },
 {
+"id": "t-c6b343241",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El Principito»?",
+"correcta": "Antoine de Saint-Exupéry",
+"opciones": [
+"Thomas Mann",
+"Antoine de Saint-Exupéry",
+"Esopo"
+],
+"links": 151
+},
+{
 "id": "t-f546900e3",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Harry Potter y las reliquias de la Muerte: parte 2»?",
@@ -1046,6 +1178,18 @@
 "links": 398
 },
 {
+"id": "t-17a15dd2c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El Señor de los Anillos»?",
+"correcta": "J. R. R. Tolkien",
+"opciones": [
+"J. R. R. Tolkien",
+"Albert Camus",
+"Oscar Wilde"
+],
+"links": 150
+},
+{
 "id": "t-969feefdb",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Taxi Driver»?",
@@ -1116,6 +1260,18 @@
 "Londres"
 ],
 "links": 397
+},
+{
+"id": "t-9310ae229",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Don Quijote de la Mancha»?",
+"correcta": "Miguel de Cervantes",
+"opciones": [
+"Friedrich Nietzsche",
+"Miguel de Cervantes",
+"Fiódor Dostoyevski"
+],
+"links": 147
 },
 {
 "id": "t-2e6e64c97",
@@ -1226,6 +1382,18 @@
 "links": 78
 },
 {
+"id": "t-2230f4016",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Manifiesto del Partido Comunista»?",
+"correcta": "Friedrich Engels",
+"opciones": [
+"Julio Verne",
+"Marcel Proust",
+"Friedrich Engels"
+],
+"links": 143
+},
+{
 "id": "t-850599965",
 "tema": "Ciencia",
 "pregunta": "¿Cuántos planetas tiene el sistema solar?",
@@ -1310,6 +1478,18 @@
 "links": 394
 },
 {
+"id": "t-a531fc8b3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Torá»?",
+"correcta": "Moisés",
+"opciones": [
+"Moisés",
+"Julio Verne",
+"Stephen Hawking"
+],
+"links": 143
+},
+{
 "id": "t-393e480cf",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «12 Angry Men»?",
@@ -1392,6 +1572,18 @@
 "Adís Abeba"
 ],
 "links": 392
+},
+{
+"id": "t-4872ccc44",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Apocalipsis»?",
+"correcta": "Juan de Patmos",
+"opciones": [
+"Jesús ben Sirá",
+"Juan de Patmos",
+"Jacopone da Todi"
+],
+"links": 142
 },
 {
 "id": "t-882585b7c",
@@ -1514,6 +1706,18 @@
 "links": 75
 },
 {
+"id": "t-191917612",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ramayana»?",
+"correcta": "Valmiki",
+"opciones": [
+"Snorri Sturluson",
+"Valmiki",
+"Jaled Hosseini"
+],
+"links": 138
+},
+{
 "id": "t-f832ba777",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «El hobbit: un viaje inesperado»?",
@@ -1562,6 +1766,18 @@
 "links": 74
 },
 {
+"id": "t-b4b7670d2",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «Iron Man 2»?",
+"correcta": "Jon Favreau",
+"opciones": [
+"Zack Snyder",
+"Jon Favreau",
+"Ron Howard"
+],
+"links": 74
+},
+{
 "id": "t-873cdc864",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Ucrania?",
@@ -1574,16 +1790,16 @@
 "links": 390
 },
 {
-"id": "t-b4b7670d2",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «Iron Man 2»?",
-"correcta": "Jon Favreau",
+"id": "t-dc4102d46",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «1984»?",
+"correcta": "George Orwell",
 "opciones": [
-"Zack Snyder",
-"Jon Favreau",
-"Ron Howard"
+"George Orwell",
+"J. R. R. Tolkien",
+"Nicolás Maquiavelo"
 ],
-"links": 74
+"links": 138
 },
 {
 "id": "t-c8142f3af",
@@ -1668,6 +1884,18 @@
 "Dólar estadounidense"
 ],
 "links": 336
+},
+{
+"id": "t-26cf8a24f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Hechos de los Apóstoles»?",
+"correcta": "Lucas el Evangelista",
+"opciones": [
+"James Fenimore Cooper",
+"Lucas el Evangelista",
+"Marcos el Evangelista"
+],
+"links": 137
 },
 {
 "id": "t-2b6847f3e",
@@ -1778,6 +2006,18 @@
 "links": 73
 },
 {
+"id": "t-fc69b66b5",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Bhagavad-gītā»?",
+"correcta": "Viasa",
+"opciones": [
+"Patañjali",
+"Viasa",
+"Jostein Gaarder"
+],
+"links": 134
+},
+{
 "id": "t-ae82df882",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Léon»?",
@@ -1860,6 +2100,18 @@
 "William Wyler"
 ],
 "links": 72
+},
+{
+"id": "t-b3c5c02c4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La Divina comedia»?",
+"correcta": "Dante Alighieri",
+"opciones": [
+"León Tolstói",
+"Dante Alighieri",
+"Homero"
+],
+"links": 132
 },
 {
 "id": "t-0d5f7784f",
@@ -2018,6 +2270,18 @@
 "links": 387
 },
 {
+"id": "t-de72b6683",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Alicia en el país de las maravillas»?",
+"correcta": "Lewis Carroll",
+"opciones": [
+"Aleksandr Solzhenitsyn",
+"Lewis Carroll",
+"Octave Mirbeau"
+],
+"links": 124
+},
+{
 "id": "t-8343bace8",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La naranja mecánica»?",
@@ -2100,6 +2364,18 @@
 "Brian De Palma"
 ],
 "links": 72
+},
+{
+"id": "t-0ca1ef8dd",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Rebelión en la granja»?",
+"correcta": "George Orwell",
+"opciones": [
+"Albert Camus",
+"Jane Austen",
+"George Orwell"
+],
+"links": 123
 },
 {
 "id": "t-ea89ad07e",
@@ -2198,6 +2474,18 @@
 "links": 400
 },
 {
+"id": "t-a895de749",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Epístola a los Romanos»?",
+"correcta": "Pablo de Tarso",
+"opciones": [
+"Friedrich Engels",
+"Pablo de Tarso",
+"Moisés"
+],
+"links": 121
+},
+{
 "id": "t-416c14582",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Independence Day»?",
@@ -2294,6 +2582,18 @@
 "links": 71
 },
 {
+"id": "t-86f8be409",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Primera Epístola a los Corintios»?",
+"correcta": "Pablo de Tarso",
+"opciones": [
+"Pablo de Tarso",
+"Albert Camus",
+"Stephen Hawking"
+],
+"links": 120
+},
+{
 "id": "t-a56516b4d",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Capitán América: Civil War»?",
@@ -2364,6 +2664,18 @@
 "Martin Campbell"
 ],
 "links": 71
+},
+{
+"id": "t-8a639a045",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El hobbit»?",
+"correcta": "J. R. R. Tolkien",
+"opciones": [
+"Oscar Wilde",
+"Jane Austen",
+"J. R. R. Tolkien"
+],
+"links": 118
 },
 {
 "id": "t-d279bfc16",
@@ -2450,6 +2762,18 @@
 "links": 70
 },
 {
+"id": "t-a14cf8002",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Sueño en el pabellón rojo»?",
+"correcta": "Cao Xueqin",
+"opciones": [
+"Cao Xueqin",
+"Yann Martel",
+"Néstor el Cronista"
+],
+"links": 117
+},
+{
 "id": "t-95b83a038",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Spider-Man 2»?",
@@ -2534,18 +2858,6 @@
 "links": 70
 },
 {
-"id": "t-39b6d2c0e",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de Irán?",
-"correcta": "Teherán",
-"opciones": [
-"Pekín",
-"Hanói",
-"Teherán"
-],
-"links": 378
-},
-{
 "id": "t-cc735861d",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Spider-Man: lejos de casa»?",
@@ -2558,6 +2870,18 @@
 "links": 70
 },
 {
+"id": "t-39b6d2c0e",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de Irán?",
+"correcta": "Teherán",
+"opciones": [
+"Pekín",
+"Hanói",
+"Teherán"
+],
+"links": 378
+},
+{
 "id": "t-dae07231d",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Spider-Man: No Way Home»?",
@@ -2568,6 +2892,18 @@
 "Jon Watts"
 ],
 "links": 70
+},
+{
+"id": "t-5eff655bb",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Eneida»?",
+"correcta": "Virgilio",
+"opciones": [
+"Victor Hugo",
+"Charles Dickens",
+"Virgilio"
+],
+"links": 116
 },
 {
 "id": "t-16127abfe",
@@ -2678,6 +3014,18 @@
 "links": 69
 },
 {
+"id": "t-8c8672a7f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El relato de Genji»?",
+"correcta": "Murasaki Shikibu",
+"opciones": [
+"Omar Jayam",
+"Murasaki Shikibu",
+"Octave Mirbeau"
+],
+"links": 116
+},
+{
 "id": "t-6fcd7d00e",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Lost in Translation»?",
@@ -2748,6 +3096,18 @@
 "Robert Wise"
 ],
 "links": 68
+},
+{
+"id": "t-be35d9460",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Epístola a los Gálatas»?",
+"correcta": "Pablo de Tarso",
+"opciones": [
+"Pablo de Tarso",
+"Jane Austen",
+"Arthur Conan Doyle"
+],
+"links": 116
 },
 {
 "id": "t-26749f829",
@@ -2846,6 +3206,18 @@
 "links": 68
 },
 {
+"id": "t-7c1ddc7fe",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Proverbios»?",
+"correcta": "Salomón",
+"opciones": [
+"Orhan Pamuk",
+"Walter Scott",
+"Salomón"
+],
+"links": 114
+},
+{
 "id": "t-d0c2f56e6",
 "tema": "Arte",
 "pregunta": "¿Quién pintó «Las Meninas»?",
@@ -2942,6 +3314,18 @@
 "links": 67
 },
 {
+"id": "t-58be95331",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Epístola a los Filipenses»?",
+"correcta": "Pablo de Tarso",
+"opciones": [
+"Julio Verne",
+"Muamar el Gadafi",
+"Pablo de Tarso"
+],
+"links": 113
+},
+{
 "id": "t-35040627f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Fast and the Furious»?",
@@ -3014,6 +3398,18 @@
 "links": 67
 },
 {
+"id": "t-dacb27af7",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Segunda Epístola a los Corintios»?",
+"correcta": "Pablo de Tarso",
+"opciones": [
+"Moisés",
+"Pablo de Tarso",
+"Máximo Gorki"
+],
+"links": 113
+},
+{
 "id": "t-9591f63fa",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Platoon»?",
@@ -3062,18 +3458,6 @@
 "links": 67
 },
 {
-"id": "t-477fafaef",
-"tema": "México",
-"pregunta": "¿En qué año inició la Independencia de México?",
-"correcta": "1810",
-"opciones": [
-"1810",
-"1821",
-"1910"
-],
-"links": 400
-},
-{
 "id": "t-bda2d3e1e",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Saw»?",
@@ -3084,6 +3468,18 @@
 "Vittorio De Sica"
 ],
 "links": 67
+},
+{
+"id": "t-477fafaef",
+"tema": "México",
+"pregunta": "¿En qué año inició la Independencia de México?",
+"correcta": "1810",
+"opciones": [
+"1810",
+"1821",
+"1910"
+],
+"links": 400
 },
 {
 "id": "t-765ed537f",
@@ -3134,6 +3530,18 @@
 "links": 67
 },
 {
+"id": "t-1c791319f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Epístola a Filemón»?",
+"correcta": "Pablo de Tarso",
+"opciones": [
+"Geoffrey Chaucer",
+"Pablo de Tarso",
+"Albert Camus"
+],
+"links": 112
+},
+{
 "id": "t-e5816861f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Guardianes de la Galaxia vol. 2»?",
@@ -3144,18 +3552,6 @@
 "Brian De Palma"
 ],
 "links": 67
-},
-{
-"id": "t-8fec5d59f",
-"tema": "Literatura",
-"pregunta": "¿Cómo se llama el niño de madera que crece su nariz al mentir?",
-"correcta": "Pinocho",
-"opciones": [
-"Hansel",
-"Peter Pan",
-"Pinocho"
-],
-"links": 400
 },
 {
 "id": "t-3150ee8c5",
@@ -3242,6 +3638,18 @@
 "links": 66
 },
 {
+"id": "t-1e52bef50",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Crimen y castigo»?",
+"correcta": "Fiódor Dostoyevski",
+"opciones": [
+"Fiódor Dostoyevski",
+"Miguel de Cervantes",
+"Homero"
+],
+"links": 109
+},
+{
 "id": "t-4f88f7f76",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Terminator 3: la rebelión de las máquinas»?",
@@ -3324,6 +3732,18 @@
 "Dinar argelino"
 ],
 "links": 318
+},
+{
+"id": "t-2179cb0bb",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Rig-veda»?",
+"correcta": "Varios autores",
+"opciones": [
+"Varios autores",
+"James Halliwell-Phillipps",
+"Hitler"
+],
+"links": 109
 },
 {
 "id": "t-965babef6",
@@ -3422,6 +3842,18 @@
 "links": 66
 },
 {
+"id": "t-3846be84c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ana Karénina»?",
+"correcta": "León Tolstói",
+"opciones": [
+"Platón",
+"León Tolstói",
+"Fiódor Dostoyevski"
+],
+"links": 109
+},
+{
 "id": "t-f09f912cb",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Animales fantásticos y dónde encontrarlos»?",
@@ -3458,18 +3890,6 @@
 "links": 66
 },
 {
-"id": "t-382676132",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de Indonesia?",
-"correcta": "Yakarta",
-"opciones": [
-"Seúl",
-"Jerusalén",
-"Yakarta"
-],
-"links": 366
-},
-{
 "id": "t-05da72f7d",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Matrix Revolutions»?",
@@ -3482,6 +3902,18 @@
 "links": 65
 },
 {
+"id": "t-382676132",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de Indonesia?",
+"correcta": "Yakarta",
+"opciones": [
+"Seúl",
+"Jerusalén",
+"Yakarta"
+],
+"links": 366
+},
+{
 "id": "t-0e5a0e33f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La terminal»?",
@@ -3492,6 +3924,18 @@
 "Steven Spielberg"
 ],
 "links": 65
+},
+{
+"id": "t-d1e0d21ef",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La sirenita»?",
+"correcta": "Hans Christian Andersen",
+"opciones": [
+"Edgar Allan Poe",
+"Charles Dickens",
+"Hans Christian Andersen"
+],
+"links": 107
 },
 {
 "id": "t-1066be8ee",
@@ -3602,6 +4046,18 @@
 "links": 65
 },
 {
+"id": "t-13c42789b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Segunda Epístola a los Tesalonicenses»?",
+"correcta": "Pablo de Tarso",
+"opciones": [
+"Friedrich Engels",
+"Jane Austen",
+"Pablo de Tarso"
+],
+"links": 105
+},
+{
 "id": "t-76dda4925",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Batman v Superman: Dawn of Justice»?",
@@ -3698,6 +4154,18 @@
 "links": 65
 },
 {
+"id": "t-3d51e333f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Primera Epístola a los Tesalonicenses»?",
+"correcta": "Pablo de Tarso",
+"opciones": [
+"Muamar el Gadafi",
+"Máximo Gorki",
+"Pablo de Tarso"
+],
+"links": 105
+},
+{
 "id": "t-0bd3ac52e",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «From Russia with Love»?",
@@ -3768,6 +4236,18 @@
 "M. Night Shyamalan"
 ],
 "links": 64
+},
+{
+"id": "t-399d4f5b0",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Mein Kampf»?",
+"correcta": "Hitler",
+"opciones": [
+"Shi Nai'an",
+"Visnú Sharma",
+"Hitler"
+],
+"links": 104
 },
 {
 "id": "t-34837f6b6",
@@ -3878,6 +4358,18 @@
 "links": 52
 },
 {
+"id": "t-625d8cb83",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «República»?",
+"correcta": "Platón",
+"opciones": [
+"Fiódor Dostoyevski",
+"Charles Dickens",
+"Platón"
+],
+"links": 103
+},
+{
 "id": "t-880811ba6",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Aquaman»?",
@@ -3974,6 +4466,18 @@
 "links": 64
 },
 {
+"id": "t-534f656df",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Kama sutra»?",
+"correcta": "Vatsiaiana",
+"opciones": [
+"Christopher Paolini",
+"Wu Cheng'en",
+"Vatsiaiana"
+],
+"links": 101
+},
+{
 "id": "t-c7fbdde12",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «American History X»?",
@@ -4064,6 +4568,18 @@
 "links": 64
 },
 {
+"id": "t-799216e63",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El Príncipe»?",
+"correcta": "Nicolás Maquiavelo",
+"opciones": [
+"Nicolás Maquiavelo",
+"Hans Christian Andersen",
+"Laozi"
+],
+"links": 101
+},
+{
 "id": "t-f109802fd",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Mary Poppins»?",
@@ -4146,6 +4662,18 @@
 "Alfred Hitchcock"
 ],
 "links": 63
+},
+{
+"id": "t-1f8837381",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Orgullo y prejuicio»?",
+"correcta": "Jane Austen",
+"opciones": [
+"Jane Austen",
+"Stephen Hawking",
+"J. R. R. Tolkien"
+],
+"links": 100
 },
 {
 "id": "t-18207e956",
@@ -4256,6 +4784,18 @@
 "links": 63
 },
 {
+"id": "t-bde0974f1",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Robinson Crusoe»?",
+"correcta": "Daniel Defoe",
+"opciones": [
+"Chanakia",
+"Daniel Defoe",
+"William Faulkner"
+],
+"links": 99
+},
+{
 "id": "t-d3c733cc0",
 "tema": "Ciencia",
 "pregunta": "¿Qué elemento químico tiene el símbolo Au?",
@@ -4341,6 +4881,18 @@
 "links": 63
 },
 {
+"id": "t-eb6318548",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los miserables»?",
+"correcta": "Victor Hugo",
+"opciones": [
+"Hans Christian Andersen",
+"León Tolstói",
+"Victor Hugo"
+],
+"links": 98
+},
+{
 "id": "t-8144b702f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Crash»?",
@@ -4389,18 +4941,6 @@
 "links": 63
 },
 {
-"id": "t-83106276d",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de Hungría?",
-"correcta": "Budapest",
-"opciones": [
-"Estocolmo",
-"Budapest",
-"Vilna"
-],
-"links": 359
-},
-{
 "id": "t-911487151",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Kramer vs. Kramer»?",
@@ -4411,6 +4951,18 @@
 "Robert Benton"
 ],
 "links": 63
+},
+{
+"id": "t-83106276d",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de Hungría?",
+"correcta": "Budapest",
+"opciones": [
+"Estocolmo",
+"Budapest",
+"Vilna"
+],
+"links": 359
 },
 {
 "id": "t-b9b1fad52",
@@ -4435,6 +4987,18 @@
 "Thomas McCarthy"
 ],
 "links": 63
+},
+{
+"id": "t-622b1b6af",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Blancanieves»?",
+"correcta": "Hermanos Grimm",
+"opciones": [
+"Hesíodo",
+"Hermanos Grimm",
+"Ayn Rand"
+],
+"links": 97
 },
 {
 "id": "t-d32ff19b5",
@@ -4527,6 +5091,18 @@
 "links": 63
 },
 {
+"id": "t-a63c0bee2",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Guerra y paz»?",
+"correcta": "León Tolstói",
+"opciones": [
+"León Tolstói",
+"Victor Hugo",
+"Friedrich Nietzsche"
+],
+"links": 97
+},
+{
 "id": "t-a3b29d2b7",
 "tema": "Arte",
 "pregunta": "¿Quién pintó «El origen del mundo»?",
@@ -4609,6 +5185,18 @@
 "Blake Edwards"
 ],
 "links": 62
+},
+{
+"id": "t-16fc567ca",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Dào Dé Jing»?",
+"correcta": "Laozi",
+"opciones": [
+"Edgar Allan Poe",
+"Laozi",
+"Franz Kafka"
+],
+"links": 95
 },
 {
 "id": "t-110f6e025",
@@ -4705,6 +5293,18 @@
 "Harold Ramis"
 ],
 "links": 62
+},
+{
+"id": "t-62d57eb98",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El alquimista»?",
+"correcta": "Paulo Coelho",
+"opciones": [
+"Paulo Coelho",
+"Herman Melville",
+"Mary Shelley"
+],
+"links": 92
 },
 {
 "id": "t-54db8cf09",
@@ -4809,6 +5409,18 @@
 "links": 62
 },
 {
+"id": "t-4f0fe3732",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El viejo y el mar»?",
+"correcta": "Ernest Hemingway",
+"opciones": [
+"Ernest Hemingway",
+"James Joyce",
+"Oscar Wilde"
+],
+"links": 91
+},
+{
 "id": "t-5eae13bb7",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The World Is Not Enough»?",
@@ -4903,6 +5515,18 @@
 "Manat azerbaiyano"
 ],
 "links": 304
+},
+{
+"id": "t-5c8abcaf5",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los hermanos Karamazov»?",
+"correcta": "Fiódor Dostoyevski",
+"opciones": [
+"Julio César",
+"Hans Christian Andersen",
+"Fiódor Dostoyevski"
+],
+"links": 91
 },
 {
 "id": "t-8dfdb3592",
@@ -5007,6 +5631,18 @@
 "links": 62
 },
 {
+"id": "t-868f9e3c2",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Moby Dick»?",
+"correcta": "Herman Melville",
+"opciones": [
+"Herman Melville",
+"Stendhal",
+"José Saramago"
+],
+"links": 90
+},
+{
 "id": "t-b27de8de9",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Requiem for a Dream»?",
@@ -5077,6 +5713,18 @@
 "Chan-Wook Park"
 ],
 "links": 62
+},
+{
+"id": "t-4cc235b78",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Frankenstein o El moderno Prometeo»?",
+"correcta": "Mary Shelley",
+"opciones": [
+"Mary Shelley",
+"Stendhal",
+"Joseph Conrad"
+],
+"links": 88
 },
 {
 "id": "t-e924450b2",
@@ -5179,6 +5827,18 @@
 "o",
 "pe, be"
 ]
+},
+{
+"id": "t-e5ea0d324",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los tres mosqueteros»?",
+"correcta": "Alejandro Dumas",
+"opciones": [
+"Esopo",
+"Charles Baudelaire",
+"Alejandro Dumas"
+],
+"links": 88
 },
 {
 "id": "t-13e9b3886",
@@ -5301,6 +5961,18 @@
 "links": 61
 },
 {
+"id": "t-8b16b9c45",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El extranjero»?",
+"correcta": "Albert Camus",
+"opciones": [
+"Albert Camus",
+"George Orwell",
+"Moisés"
+],
+"links": 86
+},
+{
 "id": "t-3c700a7b2",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Doctor Strange en el multiverso de la locura»?",
@@ -5325,18 +5997,6 @@
 "links": 61
 },
 {
-"id": "t-17c12530b",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de República Checa?",
-"correcta": "Praga",
-"opciones": [
-"Praga",
-"Estocolmo",
-"Bucarest"
-],
-"links": 355
-},
-{
 "id": "t-4ce9d581b",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Blade Runner 2049»?",
@@ -5347,6 +6007,18 @@
 "Denis Villeneuve"
 ],
 "links": 61
+},
+{
+"id": "t-17c12530b",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de República Checa?",
+"correcta": "Praga",
+"opciones": [
+"Praga",
+"Estocolmo",
+"Bucarest"
+],
+"links": 355
 },
 {
 "id": "t-8950e9089",
@@ -5383,6 +6055,18 @@
 "Rob Marshall"
 ],
 "links": 61
+},
+{
+"id": "t-99c2762f3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El Guardián entre el Centeno»?",
+"correcta": "J. D. Salinger",
+"opciones": [
+"J. D. Salinger",
+"Mijaíl Shólojov",
+"Dan Brown"
+],
+"links": 86
 },
 {
 "id": "t-8f849c41d",
@@ -5482,6 +6166,18 @@
 "links": 61
 },
 {
+"id": "t-202cc3098",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La isla del tesoro»?",
+"correcta": "Robert Louis Stevenson",
+"opciones": [
+"Robert Louis Stevenson",
+"Erasmo de Róterdam",
+"Lewis Carroll"
+],
+"links": 85
+},
+{
 "id": "t-b6d0fba88",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «De aquí a la eternidad»?",
@@ -5578,6 +6274,18 @@
 "links": 61
 },
 {
+"id": "t-3d5b8d4d0",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los viajes de Gulliver»?",
+"correcta": "Jonathan Swift",
+"opciones": [
+"Nikolái Gógol",
+"Murasaki Shikibu",
+"Jonathan Swift"
+],
+"links": 85
+},
+{
 "id": "t-f8de8d1ff",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Logan»?",
@@ -5668,6 +6376,18 @@
 "links": 60
 },
 {
+"id": "t-406220d1b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El código Da Vinci»?",
+"correcta": "Dan Brown",
+"opciones": [
+"Pedro Calderón de la Barca",
+"Alejandro Dumas hijo",
+"Dan Brown"
+],
+"links": 85
+},
+{
 "id": "t-2408ad5e0",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «There Will Be Blood»?",
@@ -5752,6 +6472,18 @@
 "links": 60
 },
 {
+"id": "t-80a5c4f20",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La metamorfosis»?",
+"correcta": "Franz Kafka",
+"opciones": [
+"Nicolás Maquiavelo",
+"Oscar Wilde",
+"Franz Kafka"
+],
+"links": 85
+},
+{
 "id": "t-55980cb20",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Barry Lyndon»?",
@@ -5834,6 +6566,18 @@
 "Alex Proyas"
 ],
 "links": 60
+},
+{
+"id": "t-5beab8f7e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Las aventuras de Pinocho»?",
+"correcta": "Carlo Collodi",
+"opciones": [
+"Carlo Collodi",
+"Valmiki",
+"Jaled Hosseini"
+],
+"links": 84
 },
 {
 "id": "t-96eb83564",
@@ -5993,6 +6737,18 @@
 "links": 60
 },
 {
+"id": "t-ba87f4338",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El gran Gatsby»?",
+"correcta": "F. Scott Fitzgerald",
+"opciones": [
+"F. Scott Fitzgerald",
+"Kurt Vonnegut",
+"Hesíodo"
+],
+"links": 84
+},
+{
 "id": "t-a7dde8872",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «2 Fast 2 Furious»?",
@@ -6075,6 +6831,18 @@
 "James McTeigue"
 ],
 "links": 60
+},
+{
+"id": "t-e2902a57b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ulises»?",
+"correcta": "James Joyce",
+"opciones": [
+"J. R. R. Tolkien",
+"James Joyce",
+"Laozi"
+],
+"links": 84
 },
 {
 "id": "t-b682ff111",
@@ -6179,6 +6947,18 @@
 "links": 60
 },
 {
+"id": "t-722b83e5c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Charlotte's Web»?",
+"correcta": "E. B. White",
+"opciones": [
+"Vatsiaiana",
+"Fuxi",
+"E. B. White"
+],
+"links": 83
+},
+{
 "id": "t-eebb200d2",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Mejor... imposible»?",
@@ -6263,6 +7043,18 @@
 "links": 47
 },
 {
+"id": "t-fb0321f86",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Oliver Twist»?",
+"correcta": "Charles Dickens",
+"opciones": [
+"Charles Dickens",
+"Fiódor Dostoyevski",
+"Miguel de Cervantes"
+],
+"links": 83
+},
+{
 "id": "t-d32bf0149",
 "tema": "Monedas",
 "pregunta": "¿Cuál es la moneda oficial de Armenia?",
@@ -6299,18 +7091,6 @@
 "links": 59
 },
 {
-"id": "t-c5e0a52d5",
-"tema": "Capitales",
-"pregunta": "Kiev es la capital de… ¿qué país?",
-"correcta": "Ucrania",
-"opciones": [
-"Portugal",
-"Ucrania",
-"Alemania"
-],
-"links": 350
-},
-{
 "id": "t-321eb1cb7",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «It Happened One Night»?",
@@ -6321,6 +7101,18 @@
 "Frank Capra"
 ],
 "links": 59
+},
+{
+"id": "t-c5e0a52d5",
+"tema": "Capitales",
+"pregunta": "Kiev es la capital de… ¿qué país?",
+"correcta": "Ucrania",
+"opciones": [
+"Portugal",
+"Ucrania",
+"Alemania"
+],
+"links": 350
 },
 {
 "id": "t-37991b851",
@@ -6345,6 +7137,18 @@
 "David O. Russell"
 ],
 "links": 59
+},
+{
+"id": "t-835f8c5cd",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El retrato de Dorian Gray»?",
+"correcta": "Oscar Wilde",
+"opciones": [
+"Mao Zedong",
+"Oscar Wilde",
+"Jane Austen"
+],
+"links": 82
 },
 {
 "id": "t-5c137da6a",
@@ -6444,6 +7248,18 @@
 "links": 59
 },
 {
+"id": "t-26ee90ef9",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Así habló Zaratustra»?",
+"correcta": "Friedrich Nietzsche",
+"opciones": [
+"Virgilio",
+"Friedrich Nietzsche",
+"Hans Christian Andersen"
+],
+"links": 80
+},
+{
 "id": "t-8d08f03aa",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Reader»?",
@@ -6538,6 +7354,18 @@
 "Rupia pakistaní"
 ],
 "links": 296
+},
+{
+"id": "t-3ae33211f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «II Samuel»?",
+"correcta": "Natán",
+"opciones": [
+"Daniel Keyes",
+"Natán",
+"E. B. White"
+],
+"links": 80
 },
 {
 "id": "t-c418ebce7",
@@ -6637,6 +7465,18 @@
 "links": 59
 },
 {
+"id": "t-f649df61c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Cumbres Borrascosas»?",
+"correcta": "Emily Brontë",
+"opciones": [
+"Hesíodo",
+"Emily Brontë",
+"Haruki Murakami"
+],
+"links": 80
+},
+{
 "id": "t-e9fbf419a",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Smultronstället»?",
@@ -6721,6 +7561,18 @@
 "links": 58
 },
 {
+"id": "t-90b553b71",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El conde de Montecristo»?",
+"correcta": "Alejandro Dumas",
+"opciones": [
+"Alejandro Dumas",
+"Émile Zola",
+"H. G. Wells"
+],
+"links": 79
+},
+{
 "id": "t-4045f8db6",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Mitchells vs. the Machines»?",
@@ -6803,6 +7655,18 @@
 "Roger Michell"
 ],
 "links": 58
+},
+{
+"id": "t-b974c9442",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El maestro y Margarita»?",
+"correcta": "Mijaíl Bulgákov",
+"opciones": [
+"Kazuo Ishiguro",
+"Mijaíl Bulgákov",
+"Erich Maria Remarque"
+],
+"links": 79
 },
 {
 "id": "t-5eb4c5121",
@@ -6907,6 +7771,18 @@
 "links": 58
 },
 {
+"id": "t-c3980377f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Viaje al Oeste»?",
+"correcta": "Wu Cheng'en",
+"opciones": [
+"Wu Cheng'en",
+"Kenneth Grahame",
+"Apolonio de Rodas"
+],
+"links": 79
+},
+{
 "id": "t-434c8d9e2",
 "tema": "Arte",
 "pregunta": "¿Quién pintó «Lección de anatomía del Dr. Nicolaes Tulp»?",
@@ -6989,6 +7865,18 @@
 "Chris Weitz y Paul Weitz"
 ],
 "links": 58
+},
+{
+"id": "t-d4e9278a8",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La vuelta al mundo en ochenta días»?",
+"correcta": "Julio Verne",
+"opciones": [
+"Baruch Spinoza",
+"Julio Verne",
+"Stephen Hawking"
+],
+"links": 79
 },
 {
 "id": "t-a268df19b",
@@ -7100,6 +7988,18 @@
 "links": 58
 },
 {
+"id": "t-e24730594",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Esperando a Godot»?",
+"correcta": "Samuel Beckett",
+"opciones": [
+"Samuel Beckett",
+"Henryk Sienkiewicz",
+"Claudio Ptolomeo"
+],
+"links": 79
+},
+{
 "id": "t-bad78387f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Patton»?",
@@ -7184,6 +8084,18 @@
 "links": 58
 },
 {
+"id": "t-2776102cf",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «I Ching»?",
+"correcta": "Fuxi",
+"opciones": [
+"Fuxi",
+"Santiago de la Vorágine",
+"Wu Cheng'en"
+],
+"links": 78
+},
+{
 "id": "t-00bc44bdd",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Amarcord»?",
@@ -7192,6 +8104,18 @@
 "Colin Trevorrow",
 "Federico Fellini",
 "George Cukor"
+],
+"links": 57
+},
+{
+"id": "t-07a0ab062",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «Cantando bajo la lluvia»?",
+"correcta": "Gene Kelly y Stanley Donen",
+"opciones": [
+"Gene Kelly y Stanley Donen",
+"William A. Wellman y Harry d'Abbadie d'Arrast",
+"Ethan Coen y Joel Coen"
 ],
 "links": 57
 },
@@ -7206,18 +8130,6 @@
 "Ucrania"
 ],
 "links": 345
-},
-{
-"id": "t-07a0ab062",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «Cantando bajo la lluvia»?",
-"correcta": "Gene Kelly y Stanley Donen",
-"opciones": [
-"Gene Kelly y Stanley Donen",
-"William A. Wellman y Harry d'Abbadie d'Arrast",
-"Ethan Coen y Joel Coen"
-],
-"links": 57
 },
 {
 "id": "t-0c2d25d0a",
@@ -7266,6 +8178,18 @@
 "Mike Rianda"
 ],
 "links": 57
+},
+{
+"id": "t-6e7f25377",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Las metamorfosis»?",
+"correcta": "Ovidio",
+"opciones": [
+"Albert Camus",
+"Pablo de Tarso",
+"Ovidio"
+],
+"links": 78
 },
 {
 "id": "t-6de28ae71",
@@ -7370,6 +8294,18 @@
 "links": 57
 },
 {
+"id": "t-5b8205b8f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Nuestra Señora de París»?",
+"correcta": "Victor Hugo",
+"opciones": [
+"Friedrich Nietzsche",
+"Miguel de Cervantes",
+"Victor Hugo"
+],
+"links": 77
+},
+{
 "id": "t-469e66c45",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Los 400 golpes»?",
@@ -7452,6 +8388,18 @@
 "Barry Sonnenfeld"
 ],
 "links": 57
+},
+{
+"id": "t-7ba56417f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Veinte mil leguas de viaje submarino»?",
+"correcta": "Julio Verne",
+"opciones": [
+"Baruch Spinoza",
+"Julio Verne",
+"Friedrich Engels"
+],
+"links": 77
 },
 {
 "id": "t-789d8dad9",
@@ -7542,6 +8490,18 @@
 "Sydney Pollack"
 ],
 "links": 57
+},
+{
+"id": "t-fd78a35b7",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Lolita»?",
+"correcta": "Vladímir Nabókov",
+"opciones": [
+"Erasmo de Róterdam",
+"Nikolái Gógol",
+"Vladímir Nabókov"
+],
+"links": 77
 },
 {
 "id": "t-8f3dc57f1",
@@ -7652,6 +8612,18 @@
 "links": 57
 },
 {
+"id": "t-359307576",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Drácula»?",
+"correcta": "Bram Stoker",
+"opciones": [
+"Bram Stoker",
+"Apuleyo",
+"Alejandro Dumas hijo"
+],
+"links": 76
+},
+{
 "id": "t-c02a533c9",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Los Pitufos»?",
@@ -7749,6 +8721,18 @@
 "voz": "¿Qué elemento químico tiene el símbolo ce?"
 },
 {
+"id": "t-d34ca3ff9",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Decamerón»?",
+"correcta": "Giovanni Boccaccio",
+"opciones": [
+"Tácito",
+"Giovanni Boccaccio",
+"John Milton"
+],
+"links": 76
+},
+{
 "id": "t-db24af3d1",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Gran Torino»?",
@@ -7819,6 +8803,18 @@
 "Peter Hunt"
 ],
 "links": 57
+},
+{
+"id": "t-b467ab882",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «A Christmas Carol»?",
+"correcta": "Charles Dickens",
+"opciones": [
+"Hans Christian Andersen",
+"Charles Dickens",
+"Fiódor Dostoyevski"
+],
+"links": 75
 },
 {
 "id": "t-7acec1d18",
@@ -7941,6 +8937,18 @@
 "links": 45
 },
 {
+"id": "t-3af04bb92",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Teogonía»?",
+"correcta": "Hesíodo",
+"opciones": [
+"Hesíodo",
+"F. Scott Fitzgerald",
+"Ayn Rand"
+],
+"links": 74
+},
+{
 "id": "t-464ee167f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La momia: la tumba del emperador Dragón»?",
@@ -8043,6 +9051,18 @@
 "links": 56
 },
 {
+"id": "t-522e3ba8a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Paradise Lost»?",
+"correcta": "John Milton",
+"opciones": [
+"Selma Lagerlöf",
+"Vladímir Nabókov",
+"John Milton"
+],
+"links": 74
+},
+{
 "id": "t-5c5e9e7c7",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Casino»?",
@@ -8127,6 +9147,18 @@
 "links": 56
 },
 {
+"id": "t-665111c7f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Cantar de Roldán»?",
+"correcta": "Turoldo",
+"opciones": [
+"Varios autores",
+"Hermas de Roma",
+"Turoldo"
+],
+"links": 74
+},
+{
 "id": "t-6ab0600c2",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «X-Men: primera generación»?",
@@ -8135,6 +9167,18 @@
 "Matthew Vaughn",
 "François Truffaut",
 "Gavin Hood"
+],
+"links": 56
+},
+{
+"id": "t-775685511",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «El nombre de la rosa»?",
+"correcta": "Jean-Jacques Annaud",
+"opciones": [
+"George Roy Hill",
+"Jean-Jacques Annaud",
+"Giuseppe Tornatore"
 ],
 "links": 56
 },
@@ -8149,18 +9193,6 @@
 "Riga"
 ],
 "links": 336
-},
-{
-"id": "t-775685511",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «El nombre de la rosa»?",
-"correcta": "Jean-Jacques Annaud",
-"opciones": [
-"George Roy Hill",
-"Jean-Jacques Annaud",
-"Giuseppe Tornatore"
-],
-"links": 56
 },
 {
 "id": "t-823f8ac4a",
@@ -8227,6 +9259,18 @@
 "efe, e",
 "ele, i"
 ]
+},
+{
+"id": "t-aa226737d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Un mundo feliz»?",
+"correcta": "Aldous Huxley",
+"opciones": [
+"Tácito",
+"Henryk Sienkiewicz",
+"Aldous Huxley"
+],
+"links": 74
 },
 {
 "id": "t-8efc5a181",
@@ -8325,6 +9369,18 @@
 "links": 56
 },
 {
+"id": "t-ad23fe522",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Romance de los Tres Reinos»?",
+"correcta": "Luo Guanzhong",
+"opciones": [
+"Santiago de la Vorágine",
+"Anónimo",
+"Luo Guanzhong"
+],
+"links": 74
+},
+{
 "id": "t-a23b842a5",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Spider-Man: Brand New Day»?",
@@ -8407,6 +9463,18 @@
 "Zack Snyder"
 ],
 "links": 56
+},
+{
+"id": "t-dc7086afa",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Madame Bovary»?",
+"correcta": "Gustave Flaubert",
+"opciones": [
+"Lewis Carroll",
+"Jonathan Swift",
+"Gustave Flaubert"
+],
+"links": 74
 },
 {
 "id": "t-a9e5aea22",
@@ -8499,6 +9567,18 @@
 "links": 56
 },
 {
+"id": "t-b2b073d4d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El cuervo»?",
+"correcta": "Edgar Allan Poe",
+"opciones": [
+"Edgar Allan Poe",
+"J. R. R. Tolkien",
+"Nicolás Maquiavelo"
+],
+"links": 73
+},
+{
 "id": "t-c8088fdae",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Entrevista con el vampiro»?",
@@ -8581,6 +9661,18 @@
 "Larry Charles"
 ],
 "links": 56
+},
+{
+"id": "t-eb6a830d3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El proceso»?",
+"correcta": "Franz Kafka",
+"opciones": [
+"Franz Kafka",
+"Aleksandr Pushkin",
+"Miguel de Cervantes"
+],
+"links": 73
 },
 {
 "id": "t-ba05361b2",
@@ -8697,6 +9789,18 @@
 "links": 55
 },
 {
+"id": "t-5f6779dce",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La cabaña del tío Tom»?",
+"correcta": "Harriet Beecher Stowe",
+"opciones": [
+"Harriet Beecher Stowe",
+"Mijaíl Shólojov",
+"William Golding"
+],
+"links": 71
+},
+{
 "id": "t-2b4fd6311",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Enemy at the Gates»?",
@@ -8779,6 +9883,18 @@
 "Taylor Hackford"
 ],
 "links": 55
+},
+{
+"id": "t-7a21b9ac7",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los cuentos de Canterbury»?",
+"correcta": "Geoffrey Chaucer",
+"opciones": [
+"Muamar el Gadafi",
+"Baruch Spinoza",
+"Geoffrey Chaucer"
+],
+"links": 71
 },
 {
 "id": "t-39d2d4992",
@@ -8875,6 +9991,18 @@
 "James Mangold"
 ],
 "links": 55
+},
+{
+"id": "t-c938b3bb3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Eugenio Oneguin»?",
+"correcta": "Aleksandr Pushkin",
+"opciones": [
+"Nicolás Maquiavelo",
+"Aleksandr Pushkin",
+"Fiódor Dostoyevski"
+],
+"links": 71
 },
 {
 "id": "t-6db4027fe",
@@ -8986,6 +10114,18 @@
 "links": 55
 },
 {
+"id": "t-509c298e1",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El idiota»?",
+"correcta": "Fiódor Dostoyevski",
+"opciones": [
+"Fiódor Dostoyevski",
+"Homero",
+"Virgilio"
+],
+"links": 70
+},
+{
 "id": "t-9bea09ccb",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Saw II»?",
@@ -9070,16 +10210,16 @@
 "links": 55
 },
 {
-"id": "t-13a1ffc11",
-"tema": "Capitales",
-"pregunta": "Viena es la capital de… ¿qué país?",
-"correcta": "Austria",
+"id": "t-90126372b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Jane Eyre»?",
+"correcta": "Charlotte Brontë",
 "opciones": [
-"Bielorrusia",
-"Austria",
-"Portugal"
+"Paulo Coelho",
+"C. S. Lewis",
+"Charlotte Brontë"
 ],
-"links": 332
+"links": 70
 },
 {
 "id": "t-c5c690a3a",
@@ -9092,6 +10232,18 @@
 "Vladímir Menshov"
 ],
 "links": 55
+},
+{
+"id": "t-13a1ffc11",
+"tema": "Capitales",
+"pregunta": "Viena es la capital de… ¿qué país?",
+"correcta": "Austria",
+"opciones": [
+"Bielorrusia",
+"Austria",
+"Portugal"
+],
+"links": 332
 },
 {
 "id": "t-ca17fec72",
@@ -9153,6 +10305,18 @@
 "Jeff Fowler"
 ],
 "links": 55
+},
+{
+"id": "t-1298b3247",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Grandes esperanzas»?",
+"correcta": "Charles Dickens",
+"opciones": [
+"Charles Dickens",
+"Friedrich Nietzsche",
+"Fiódor Dostoyevski"
+],
+"links": 69
 },
 {
 "id": "t-e03bfa54e",
@@ -9237,6 +10401,18 @@
 "Alan Taylor"
 ],
 "links": 54
+},
+{
+"id": "t-829ccf2fb",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «David Copperfield»?",
+"correcta": "Charles Dickens",
+"opciones": [
+"Victor Hugo",
+"Charles Dickens",
+"Fiódor Dostoyevski"
+],
+"links": 68
 },
 {
 "id": "t-0ad477834",
@@ -9347,6 +10523,18 @@
 "links": 54
 },
 {
+"id": "t-cf062e5c3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Matar un ruiseñor»?",
+"correcta": "Harper Lee",
+"opciones": [
+"Harper Lee",
+"George R. R. Martin",
+"D. H. Lawrence"
+],
+"links": 68
+},
+{
 "id": "t-0fe49bdfb",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Moldavia?",
@@ -9437,6 +10625,18 @@
 "links": 54
 },
 {
+"id": "t-2d1db79f7",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El maravilloso mago de Oz»?",
+"correcta": "Lyman Frank Baum",
+"opciones": [
+"Lyman Frank Baum",
+"Richard Bach",
+"Suzanne Collins"
+],
+"links": 67
+},
+{
 "id": "t-925970bd1",
 "tema": "Monedas",
 "pregunta": "¿Cuál es la moneda oficial de Kenia?",
@@ -9497,18 +10697,6 @@
 "links": 54
 },
 {
-"id": "t-9310ae229",
-"tema": "Literatura",
-"pregunta": "¿Quién escribió «Don Quijote de la Mancha»?",
-"correcta": "Miguel de Cervantes",
-"opciones": [
-"Federico García Lorca",
-"Miguel de Cervantes",
-"Lope de Vega"
-],
-"links": 400
-},
-{
 "id": "t-8a8fed7bb",
 "tema": "Comida",
 "pregunta": "¿De qué grano se hace la tortilla tradicional mexicana?",
@@ -9543,6 +10731,18 @@
 "Brad Bird"
 ],
 "links": 54
+},
+{
+"id": "t-4bf72d725",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Fahrenheit 451»?",
+"correcta": "Ray Bradbury",
+"opciones": [
+"Ray Bradbury",
+"Harriet Beecher Stowe",
+"Mijaíl Shólojov"
+],
+"links": 67
 },
 {
 "id": "t-71fe6e682",
@@ -9654,6 +10854,18 @@
 "links": 54
 },
 {
+"id": "t-7f6444792",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Historia de dos ciudades»?",
+"correcta": "Charles Dickens",
+"opciones": [
+"Charles Dickens",
+"Victor Hugo",
+"Franz Kafka"
+],
+"links": 67
+},
+{
 "id": "t-cd5a327d3",
 "tema": "Capitales",
 "pregunta": "Hanói es la capital de… ¿qué país?",
@@ -9738,6 +10950,18 @@
 "links": 54
 },
 {
+"id": "t-d23577db7",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Panchatantra»?",
+"correcta": "Visnú Sharma",
+"opciones": [
+"Visnú Sharma",
+"Shi Nai'an",
+"Santiago de la Vorágine"
+],
+"links": 67
+},
+{
 "id": "t-a343af372",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Una batalla tras otra»?",
@@ -9808,6 +11032,18 @@
 "Chris Columbus"
 ],
 "links": 54
+},
+{
+"id": "t-dc3a2a0df",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Sin novedad en el frente»?",
+"correcta": "Erich Maria Remarque",
+"opciones": [
+"Kurt Vonnegut",
+"Erich Maria Remarque",
+"Hermanos Grimm"
+],
+"links": 67
 },
 {
 "id": "t-ba8bb8281",
@@ -9972,6 +11208,18 @@
 "links": 54
 },
 {
+"id": "t-2900e24a1",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El Silmarillion»?",
+"correcta": "J. R. R. Tolkien",
+"opciones": [
+"Moisés",
+"Edgar Allan Poe",
+"J. R. R. Tolkien"
+],
+"links": 66
+},
+{
 "id": "t-e1c4d2590",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Chipre?",
@@ -10068,16 +11316,16 @@
 "links": 54
 },
 {
-"id": "t-ef1ac62d4",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de Malta?",
-"correcta": "La Valeta",
+"id": "t-a5562b7e2",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Por quién doblan las campanas»?",
+"correcta": "Ernest Hemingway",
 "opciones": [
-"Liubliana",
-"Chisináu",
-"La Valeta"
+"Ovidio",
+"Ernest Hemingway",
+"Edgar Allan Poe"
 ],
-"links": 327
+"links": 66
 },
 {
 "id": "t-f5661bdb0",
@@ -10090,6 +11338,18 @@
 "Juan Antonio Bayona"
 ],
 "links": 54
+},
+{
+"id": "t-ef1ac62d4",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de Malta?",
+"correcta": "La Valeta",
+"opciones": [
+"Liubliana",
+"Chisináu",
+"La Valeta"
+],
+"links": 327
 },
 {
 "id": "t-f6b201b5f",
@@ -10156,6 +11416,18 @@
 "Michel Hazanavicius"
 ],
 "links": 53
+},
+{
+"id": "t-a5d7d954e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Analectas de Confucio»?",
+"correcta": "Anónimo",
+"opciones": [
+"Fernando de Rojas",
+"Shi Nai'an",
+"Anónimo"
+],
+"links": 66
 },
 {
 "id": "t-01a9d690e",
@@ -10240,6 +11512,18 @@
 "Alexander Payne"
 ],
 "links": 53
+},
+{
+"id": "t-19153cfbe",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Las uvas de la ira»?",
+"correcta": "John Steinbeck",
+"opciones": [
+"John Steinbeck",
+"Chanakia",
+"William Faulkner"
+],
+"links": 65
 },
 {
 "id": "t-463c46fc4",
@@ -10338,6 +11622,18 @@
 "links": 42
 },
 {
+"id": "t-8a97949af",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La guerra de los mundos»?",
+"correcta": "H. G. Wells",
+"opciones": [
+"Alejandro Dumas",
+"H. G. Wells",
+"Omar Jayam"
+],
+"links": 65
+},
+{
 "id": "t-309e7f872",
 "tema": "Ciencia",
 "pregunta": "¿Cuál es el símbolo químico del elemento «berilio»?",
@@ -10426,6 +11722,18 @@
 "Franklin Schaffner"
 ],
 "links": 53
+},
+{
+"id": "t-105144127",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los Versos Satánicos»?",
+"correcta": "Salman Rushdie",
+"opciones": [
+"Herman Melville",
+"Haruki Murakami",
+"Salman Rushdie"
+],
+"links": 64
 },
 {
 "id": "t-510fb025b",
@@ -10522,6 +11830,18 @@
 "Mark Steven Johnson"
 ],
 "links": 53
+},
+{
+"id": "t-1faa4b019",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «De bello Gallico»?",
+"correcta": "Julio César",
+"opciones": [
+"Miguel de Cervantes",
+"Friedrich Nietzsche",
+"Julio César"
+],
+"links": 64
 },
 {
 "id": "t-781006eb0",
@@ -10626,6 +11946,18 @@
 "links": 53
 },
 {
+"id": "t-b8f5ae268",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Viaje al centro de la Tierra»?",
+"correcta": "Julio Verne",
+"opciones": [
+"Geoffrey Chaucer",
+"Julio Verne",
+"Stephen Hawking"
+],
+"links": 64
+},
+{
 "id": "t-9f450663b",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Uruguay?",
@@ -10708,6 +12040,18 @@
 "Ethan Coen y Joel Coen"
 ],
 "links": 53
+},
+{
+"id": "t-eb1b82933",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Alegoría de la caverna»?",
+"correcta": "Platón",
+"opciones": [
+"Aristóteles",
+"Homero",
+"Platón"
+],
+"links": 64
 },
 {
 "id": "t-9e473462c",
@@ -10812,6 +12156,18 @@
 ]
 },
 {
+"id": "t-f5c45c19e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Lo que el viento se llevó»?",
+"correcta": "Margaret Mitchell",
+"opciones": [
+"Margaret Mitchell",
+"Philip K. Dick",
+"Alejandro Dumas hijo"
+],
+"links": 64
+},
+{
 "id": "t-821133f35",
 "tema": "Capitales",
 "pregunta": "Bakú es la capital de… ¿qué país?",
@@ -10896,6 +12252,18 @@
 "links": 53
 },
 {
+"id": "t-01ad19006",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La Comunidad del Anillo»?",
+"correcta": "J. R. R. Tolkien",
+"opciones": [
+"Laozi",
+"George Orwell",
+"J. R. R. Tolkien"
+],
+"links": 63
+},
+{
 "id": "t-2b650c4aa",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Montenegro?",
@@ -10968,16 +12336,16 @@
 "links": 53
 },
 {
-"id": "t-abb1969a9",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de Mongolia?",
-"correcta": "Ulán Bator",
+"id": "t-0a7246573",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Almagesto»?",
+"correcta": "Claudio Ptolomeo",
 "opciones": [
-"Damasco",
-"Ulán Bator",
-"Biskek"
+"Aldous Huxley",
+"Borís Pasternak",
+"Claudio Ptolomeo"
 ],
-"links": 323
+"links": 63
 },
 {
 "id": "t-e0d3ba839",
@@ -10990,6 +12358,18 @@
 "Robert Rodriguez"
 ],
 "links": 53
+},
+{
+"id": "t-abb1969a9",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de Mongolia?",
+"correcta": "Ulán Bator",
+"opciones": [
+"Damasco",
+"Ulán Bator",
+"Biskek"
+],
+"links": 323
 },
 {
 "id": "t-113452c2f",
@@ -11106,6 +12486,18 @@
 "links": 321
 },
 {
+"id": "t-92edaa78a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ángeles y demonios»?",
+"correcta": "Dan Brown",
+"opciones": [
+"Pedro Calderón de la Barca",
+"Dan Brown",
+"Arthur Miller"
+],
+"links": 63
+},
+{
 "id": "t-466cb4c25",
 "tema": "Monedas",
 "pregunta": "¿Cuál es la moneda oficial de Camboya?",
@@ -11188,6 +12580,18 @@
 "Suecia"
 ],
 "links": 321
+},
+{
+"id": "t-a1b071798",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El sabueso de los Baskerville»?",
+"correcta": "Arthur Conan Doyle",
+"opciones": [
+"Julio Verne",
+"Muamar el Gadafi",
+"Arthur Conan Doyle"
+],
+"links": 63
 },
 {
 "id": "t-14cf2fb61",
@@ -11292,6 +12696,18 @@
 "links": 52
 },
 {
+"id": "t-033c72406",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La peste»?",
+"correcta": "Albert Camus",
+"opciones": [
+"Ovidio",
+"Albert Camus",
+"Ernest Hemingway"
+],
+"links": 62
+},
+{
 "id": "t-397acab85",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «El árbol de la vida»?",
@@ -11388,6 +12804,18 @@
 "links": 321
 },
 {
+"id": "t-1f7e75963",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Bandidos del pantano»?",
+"correcta": "Shi Nai'an",
+"opciones": [
+"Shi Nai'an",
+"Seudo-Apolodoro",
+"Juan de Patmos"
+],
+"links": 62
+},
+{
 "id": "t-4b1a40198",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Los puentes de Madison»?",
@@ -11458,6 +12886,18 @@
 "Yamena"
 ],
 "links": 320
+},
+{
+"id": "t-9d4926c7e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El señor de las moscas»?",
+"correcta": "William Golding",
+"opciones": [
+"J. D. Salinger",
+"William Golding",
+"Mijaíl Bulgákov"
+],
+"links": 62
 },
 {
 "id": "t-6c557a43b",
@@ -11557,6 +12997,18 @@
 "links": 52
 },
 {
+"id": "t-d8778f653",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Almas muertas»?",
+"correcta": "Nikolái Gógol",
+"opciones": [
+"Vladímir Nabókov",
+"Nikolái Gógol",
+"Selma Lagerlöf"
+],
+"links": 62
+},
+{
 "id": "t-8c15e8245",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La señora Miniver»?",
@@ -11651,6 +13103,18 @@
 "Abu Dhabi"
 ],
 "links": 320
+},
+{
+"id": "t-da71c2d7a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Juego de Tronos»?",
+"correcta": "George R. R. Martin",
+"opciones": [
+"George R. R. Martin",
+"J. D. Salinger",
+"Dan Brown"
+],
+"links": 62
 },
 {
 "id": "t-a04c4c784",
@@ -11755,6 +13219,18 @@
 "links": 319
 },
 {
+"id": "t-03242f550",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «A través del espejo y lo que Alicia encontró allí»?",
+"correcta": "Lewis Carroll",
+"opciones": [
+"Robert Louis Stevenson",
+"Lewis Carroll",
+"Selma Lagerlöf"
+],
+"links": 61
+},
+{
 "id": "t-b187b954a",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Sicario»?",
@@ -11839,6 +13315,18 @@
 "links": 52
 },
 {
+"id": "t-4f6374822",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Papá Goriot»?",
+"correcta": "Honoré de Balzac",
+"opciones": [
+"Alejandro Dumas",
+"Honoré de Balzac",
+"Omar Jayam"
+],
+"links": 61
+},
+{
 "id": "t-c6f95a035",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Conan el Bárbaro»?",
@@ -11911,6 +13399,18 @@
 "links": 400
 },
 {
+"id": "t-d0be2fa92",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «Wall Street»?",
+"correcta": "Oliver Stone",
+"opciones": [
+"Oliver Stone",
+"Rob Cohen",
+"Alan Taylor"
+],
+"links": 52
+},
+{
 "id": "t-21951b12a",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Birmania?",
@@ -11923,16 +13423,16 @@
 "links": 318
 },
 {
-"id": "t-d0be2fa92",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «Wall Street»?",
-"correcta": "Oliver Stone",
+"id": "t-55ce24347",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Cometas en el cielo»?",
+"correcta": "Jaled Hosseini",
 "opciones": [
-"Oliver Stone",
-"Rob Cohen",
-"Alan Taylor"
+"James Fenimore Cooper",
+"Beda",
+"Jaled Hosseini"
 ],
-"links": 52
+"links": 61
 },
 {
 "id": "t-d50ddfd4d",
@@ -12037,6 +13537,18 @@
 "links": 318
 },
 {
+"id": "t-7e5a41328",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Estudio en escarlata»?",
+"correcta": "Arthur Conan Doyle",
+"opciones": [
+"Julio Verne",
+"Arthur Conan Doyle",
+"Marcel Proust"
+],
+"links": 61
+},
+{
 "id": "t-e721f498d",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Sleepless in Seattle»?",
@@ -12119,6 +13631,18 @@
 "David Leitch"
 ],
 "links": 51
+},
+{
+"id": "t-ba7a16c41",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La reina de las nieves»?",
+"correcta": "Hans Christian Andersen",
+"opciones": [
+"Fiódor Dostoyevski",
+"Hans Christian Andersen",
+"Edgar Allan Poe"
+],
+"links": 61
 },
 {
 "id": "t-0a68d6d2c",
@@ -12235,6 +13759,18 @@
 "links": 51
 },
 {
+"id": "t-efbc84a4b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El patito feo»?",
+"correcta": "Hans Christian Andersen",
+"opciones": [
+"Victor Hugo",
+"Fiódor Dostoyevski",
+"Hans Christian Andersen"
+],
+"links": 61
+},
+{
 "id": "t-2708c1d79",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Ring»?",
@@ -12305,6 +13841,18 @@
 "Indonesia"
 ],
 "links": 317
+},
+{
+"id": "t-ff591ae6c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Crepúsculo»?",
+"correcta": "Stephenie Meyer",
+"opciones": [
+"Yevgueni Zamiatin",
+"Stephenie Meyer",
+"Tomás de Kempis"
+],
+"links": 61
 },
 {
 "id": "t-33990848f",
@@ -12415,6 +13963,18 @@
 "links": 51
 },
 {
+"id": "t-0a8287ecd",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El traje nuevo del emperador»?",
+"correcta": "Hans Christian Andersen",
+"opciones": [
+"Nicolás Maquiavelo",
+"Hans Christian Andersen",
+"Fiódor Dostoyevski"
+],
+"links": 60
+},
+{
 "id": "t-4703f6112",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Cruella»?",
@@ -12425,18 +13985,6 @@
 "Craig Gillespie"
 ],
 "links": 51
-},
-{
-"id": "t-372a95e7c",
-"tema": "Monedas",
-"pregunta": "¿Cuál es la moneda oficial de Somalia?",
-"correcta": "Chelín somalí",
-"opciones": [
-"Chelín tanzano",
-"Dólar de Singapur",
-"Chelín somalí"
-],
-"links": 266
 },
 {
 "id": "t-fa8980f4d",
@@ -12455,6 +14003,18 @@
 "pe",
 "efe, e"
 ]
+},
+{
+"id": "t-372a95e7c",
+"tema": "Monedas",
+"pregunta": "¿Cuál es la moneda oficial de Somalia?",
+"correcta": "Chelín somalí",
+"opciones": [
+"Chelín tanzano",
+"Dólar de Singapur",
+"Chelín somalí"
+],
+"links": 266
 },
 {
 "id": "t-4b2d31e4a",
@@ -12515,6 +14075,18 @@
 "Chloé Zhao"
 ],
 "links": 51
+},
+{
+"id": "t-2f0bbefd8",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El extraño caso del doctor Jekyll y el señor Hyde.»?",
+"correcta": "Robert Louis Stevenson",
+"opciones": [
+"Iván Turguénev",
+"Robert Louis Stevenson",
+"Selma Lagerlöf"
+],
+"links": 60
 },
 {
 "id": "t-573f976b0",
@@ -12587,6 +14159,18 @@
 "República Checa"
 ],
 "links": 316
+},
+{
+"id": "t-d855948f6",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Siddhartha»?",
+"correcta": "Hermann Hesse",
+"opciones": [
+"Émile Zola",
+"H. G. Wells",
+"Hermann Hesse"
+],
+"links": 60
 },
 {
 "id": "t-78a4e51a2",
@@ -12684,6 +14268,18 @@
 "Zack Snyder"
 ],
 "links": 51
+},
+{
+"id": "t-130106e58",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Edda prosaica»?",
+"correcta": "Snorri Sturluson",
+"opciones": [
+"Patañjali",
+"Snorri Sturluson",
+"Mario Puzo"
+],
+"links": 59
 },
 {
 "id": "t-00feae4e5",
@@ -12794,6 +14390,18 @@
 "links": 300
 },
 {
+"id": "t-5a9f64f62",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Bienaventuranza»?",
+"correcta": "Jesús de Nazaret",
+"opciones": [
+"Confucio",
+"Jesús de Nazaret",
+"Dante Alighieri"
+],
+"links": 59
+},
+{
 "id": "t-c3af59a6f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La gran apuesta»?",
@@ -12842,6 +14450,18 @@
 "links": 51
 },
 {
+"id": "t-d200f947b",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «Alvin y las ardillas 3»?",
+"correcta": "Mike Mitchell",
+"opciones": [
+"Joseph Kosinski",
+"Lasse Hallström",
+"Mike Mitchell"
+],
+"links": 51
+},
+{
 "id": "t-e363fb28b",
 "tema": "Capitales",
 "pregunta": "Seúl es la capital de… ¿qué país?",
@@ -12854,16 +14474,16 @@
 "links": 316
 },
 {
-"id": "t-d200f947b",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «Alvin y las ardillas 3»?",
-"correcta": "Mike Mitchell",
+"id": "t-91214898e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «De ratones y hombres»?",
+"correcta": "John Steinbeck",
 "opciones": [
-"Joseph Kosinski",
-"Lasse Hallström",
-"Mike Mitchell"
+"Henry David Thoreau",
+"Jack London",
+"John Steinbeck"
 ],
-"links": 51
+"links": 59
 },
 {
 "id": "t-d25df7637",
@@ -12980,6 +14600,18 @@
 "links": 51
 },
 {
+"id": "t-973799f9f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Breve historia del tiempo»?",
+"correcta": "Stephen Hawking",
+"opciones": [
+"Pablo de Tarso",
+"Muamar el Gadafi",
+"Stephen Hawking"
+],
+"links": 59
+},
+{
 "id": "t-efc9a0e83",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Highlander»?",
@@ -13062,6 +14694,18 @@
 "Andrés Muschietti"
 ],
 "links": 50
+},
+{
+"id": "t-b812dd0c3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «En busca del tiempo perdido»?",
+"correcta": "Marcel Proust",
+"opciones": [
+"Marcel Proust",
+"Julio Verne",
+"Friedrich Engels"
+],
+"links": 59
 },
 {
 "id": "t-032c130ea",
@@ -13147,6 +14791,18 @@
 "Todd Phillips"
 ],
 "links": 50
+},
+{
+"id": "t-48758c674",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La vida es sueño»?",
+"correcta": "Pedro Calderón de la Barca",
+"opciones": [
+"Apuleyo",
+"Stanisław Lem",
+"Pedro Calderón de la Barca"
+],
+"links": 58
 },
 {
 "id": "t-0e3fee2d1",
@@ -13245,6 +14901,18 @@
 "links": 400
 },
 {
+"id": "t-23559ab1e",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «Frankenstein»?",
+"correcta": "James Whale",
+"opciones": [
+"Coralie Fargeat",
+"James Whale",
+"Nicolas Winding Refn"
+],
+"links": 50
+},
+{
 "id": "t-50616d627",
 "tema": "Curiosidades",
 "pregunta": "¿Cuántas horas tiene una semana?",
@@ -13257,16 +14925,16 @@
 "links": 400
 },
 {
-"id": "t-23559ab1e",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «Frankenstein»?",
-"correcta": "James Whale",
+"id": "t-52b588c4a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El corazón de las tinieblas»?",
+"correcta": "Joseph Conrad",
 "opciones": [
-"Coralie Fargeat",
-"James Whale",
-"Nicolas Winding Refn"
+"Mary Shelley",
+"Haruki Murakami",
+"Joseph Conrad"
 ],
-"links": 50
+"links": 58
 },
 {
 "id": "t-2ce31ceb7",
@@ -13351,6 +15019,18 @@
 "Chetumal"
 ],
 "links": 300
+},
+{
+"id": "t-77d2723ec",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Archipiélago Gulag»?",
+"correcta": "Aleksandr Solzhenitsyn",
+"opciones": [
+"Murasaki Shikibu",
+"Aleksandr Solzhenitsyn",
+"Gustave Flaubert"
+],
+"links": 58
 },
 {
 "id": "t-b441df9b2",
@@ -13455,6 +15135,18 @@
 "links": 50
 },
 {
+"id": "t-e1c0d0cb3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El lobo estepario»?",
+"correcta": "Hermann Hesse",
+"opciones": [
+"Octave Mirbeau",
+"Hermann Hesse",
+"Plutarco"
+],
+"links": 58
+},
+{
 "id": "t-4e96e3589",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Cold Mountain»?",
@@ -13551,6 +15243,18 @@
 "links": 50
 },
 {
+"id": "t-e3c94d6b4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Las dos torres»?",
+"correcta": "J. R. R. Tolkien",
+"opciones": [
+"George Orwell",
+"Edgar Allan Poe",
+"J. R. R. Tolkien"
+],
+"links": 58
+},
+{
 "id": "t-670b8b4a4",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Home Alone 3»?",
@@ -13634,6 +15338,18 @@
 "Robert Z. Leonard"
 ],
 "links": 50
+},
+{
+"id": "t-f4421461e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Jataka»?",
+"correcta": "Varios autores",
+"opciones": [
+"James Halliwell-Phillipps",
+"Varios autores",
+"Hermas de Roma"
+],
+"links": 58
 },
 {
 "id": "t-77a25767a",
@@ -13732,6 +15448,18 @@
 "links": 50
 },
 {
+"id": "t-5c4777b55",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Adiós a las armas»?",
+"correcta": "Ernest Hemingway",
+"opciones": [
+"Ernest Hemingway",
+"George Orwell",
+"J. R. R. Tolkien"
+],
+"links": 57
+},
+{
 "id": "t-a74071286",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «El último rey de Escocia»?",
@@ -13780,18 +15508,6 @@
 "links": 50
 },
 {
-"id": "t-0abc3dbaa",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de Mali?",
-"correcta": "Bamako",
-"opciones": [
-"Porto Novo",
-"Bamako",
-"Yamena"
-],
-"links": 312
-},
-{
 "id": "t-bd875e8b2",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Transporter»?",
@@ -13802,6 +15518,18 @@
 "Louis Leterrier y Corey Yuen"
 ],
 "links": 50
+},
+{
+"id": "t-0abc3dbaa",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de Mali?",
+"correcta": "Bamako",
+"opciones": [
+"Porto Novo",
+"Bamako",
+"Yamena"
+],
+"links": 312
 },
 {
 "id": "t-bf2a4e582",
@@ -13832,6 +15560,18 @@
 "hache",
 "a, ele"
 ]
+},
+{
+"id": "t-67f0a5844",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «The Lion, the Witch and the Wardrobe»?",
+"correcta": "C. S. Lewis",
+"opciones": [
+"C. S. Lewis",
+"Charlotte Brontë",
+"Tito Livio"
+],
+"links": 57
 },
 {
 "id": "t-c3119e45b",
@@ -13954,6 +15694,18 @@
 "links": 400
 },
 {
+"id": "t-d488e7b3c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La máquina del tiempo»?",
+"correcta": "H. G. Wells",
+"opciones": [
+"H. G. Wells",
+"Thomas Mann",
+"Virginia Woolf"
+],
+"links": 57
+},
+{
 "id": "t-678f72fd8",
 "tema": "Deportes",
 "pregunta": "¿Cuántos jugadores tiene un equipo de basquetbol en la cancha?",
@@ -14048,6 +15800,18 @@
 "Richard Donner"
 ],
 "links": 50
+},
+{
+"id": "t-41a26e239",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Sense and Sensibility»?",
+"correcta": "Jane Austen",
+"opciones": [
+"Albert Camus",
+"Jane Austen",
+"Pablo de Tarso"
+],
+"links": 56
 },
 {
 "id": "t-e30ac8801",
@@ -14164,6 +15928,18 @@
 "links": 49
 },
 {
+"id": "t-7b77647e4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Bhagavata-purana»?",
+"correcta": "Viasa",
+"opciones": [
+"Viasa",
+"Patañjali",
+"Beda"
+],
+"links": 56
+},
+{
 "id": "t-07f5f080e",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La edad de la inocencia»?",
@@ -14234,6 +16010,18 @@
 "Shawn Levy"
 ],
 "links": 49
+},
+{
+"id": "t-d2f8e08e8",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El doctor Zhivago»?",
+"correcta": "Borís Pasternak",
+"opciones": [
+"John Steinbeck",
+"Borís Pasternak",
+"Tácito"
+],
+"links": 56
 },
 {
 "id": "t-0ed6fd017",
@@ -14333,6 +16121,18 @@
 "links": 49
 },
 {
+"id": "t-25349cd05",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los tres cerditos»?",
+"correcta": "James Halliwell-Phillipps",
+"opciones": [
+"Scriptores Historiae Augustae",
+"James Halliwell-Phillipps",
+"Juan de Patmos"
+],
+"links": 55
+},
+{
 "id": "t-73607a8aa",
 "tema": "Monedas",
 "pregunta": "¿Cuál es la moneda oficial de Chad?",
@@ -14429,6 +16229,18 @@
 "links": 38
 },
 {
+"id": "t-4f4159497",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los juegos del hambre»?",
+"correcta": "Suzanne Collins",
+"opciones": [
+"Suzanne Collins",
+"H. Rider Haggard",
+"Godofredo de Monmouth"
+],
+"links": 55
+},
+{
 "id": "t-3675f43e1",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Exodus: Gods and Kings»?",
@@ -14511,6 +16323,18 @@
 "Tepic"
 ],
 "links": 300
+},
+{
+"id": "t-c82125b3e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El buen soldado Švejk»?",
+"correcta": "Jaroslav Hašek",
+"opciones": [
+"Jaroslav Hašek",
+"James Fenimore Cooper",
+"Margaret Mitchell"
+],
+"links": 55
 },
 {
 "id": "t-48d1d242e",
@@ -14622,6 +16446,18 @@
 "links": 49
 },
 {
+"id": "t-d4eab8b18",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ética nicomáquea»?",
+"correcta": "Aristóteles",
+"opciones": [
+"Aristóteles",
+"Jesús de Nazaret",
+"Friedrich Nietzsche"
+],
+"links": 55
+},
+{
 "id": "t-586cbc1f1",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Quiet Man»?",
@@ -14694,6 +16530,18 @@
 "links": 49
 },
 {
+"id": "t-11a9d4ae4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La llamada de la selva»?",
+"correcta": "Jack London",
+"opciones": [
+"Jack London",
+"Chanakia",
+"John Steinbeck"
+],
+"links": 54
+},
+{
 "id": "t-6dc1e8645",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Ready Player One»?",
@@ -14742,18 +16590,6 @@
 "links": 38
 },
 {
-"id": "t-e8581be9d",
-"tema": "Capitales",
-"pregunta": "Bagdad es la capital de… ¿qué país?",
-"correcta": "Irak",
-"opciones": [
-"Armenia",
-"Pakistán",
-"Irak"
-],
-"links": 310
-},
-{
 "id": "t-74b6bc481",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La favorita»?",
@@ -14764,6 +16600,18 @@
 "Giórgos Lánthimos"
 ],
 "links": 49
+},
+{
+"id": "t-e8581be9d",
+"tema": "Capitales",
+"pregunta": "Bagdad es la capital de… ¿qué país?",
+"correcta": "Irak",
+"opciones": [
+"Armenia",
+"Pakistán",
+"Irak"
+],
+"links": 310
 },
 {
 "id": "t-5a6f175d7",
@@ -14794,6 +16642,18 @@
 "Wes Craven"
 ],
 "links": 49
+},
+{
+"id": "t-1cbfcbe05",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La pequeña cerillera»?",
+"correcta": "Hans Christian Andersen",
+"opciones": [
+"Charles Dickens",
+"Hans Christian Andersen",
+"Miguel de Cervantes"
+],
+"links": 54
 },
 {
 "id": "t-78a9d0d9b",
@@ -14892,6 +16752,18 @@
 "links": 49
 },
 {
+"id": "t-6236e2c78",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los endemoniados»?",
+"correcta": "Fiódor Dostoyevski",
+"opciones": [
+"Fiódor Dostoyevski",
+"Dante Alighieri",
+"León Tolstói"
+],
+"links": 54
+},
+{
 "id": "t-8fd8f08a0",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Grapes of Wrath»?",
@@ -14962,6 +16834,18 @@
 "Frank Darabont"
 ],
 "links": 49
+},
+{
+"id": "t-6c4f117e9",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Clásico de poesía»?",
+"correcta": "Varios autores",
+"opciones": [
+"Hitler",
+"Lanling Xiaoxiao Sheng",
+"Varios autores"
+],
+"links": 54
 },
 {
 "id": "t-ada775bd6",
@@ -15064,6 +16948,18 @@
 "Toluca de Lerdo"
 ],
 "links": 300
+},
+{
+"id": "t-5178e7dd2",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Artha-shastra»?",
+"correcta": "Chanakia",
+"opciones": [
+"Giovanni Boccaccio",
+"Chanakia",
+"Henry David Thoreau"
+],
+"links": 53
 },
 {
 "id": "t-bdff6223a",
@@ -15174,6 +17070,18 @@
 "links": 49
 },
 {
+"id": "t-91ad0b205",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Solaris»?",
+"correcta": "Stanisław Lem",
+"opciones": [
+"Stanisław Lem",
+"D. H. Lawrence",
+"Jack Kerouac"
+],
+"links": 53
+},
+{
 "id": "t-cb6cbe749",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «A Cinderella Story»?",
@@ -15259,6 +17167,18 @@
 "links": 49
 },
 {
+"id": "t-9e2bd10fd",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La isla misteriosa»?",
+"correcta": "Julio Verne",
+"opciones": [
+"Marcel Proust",
+"Julio Verne",
+"Geoffrey Chaucer"
+],
+"links": 53
+},
+{
 "id": "t-e15eb50d0",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Bridge to Terabithia»?",
@@ -15329,6 +17249,18 @@
 "Guy Hamilton"
 ],
 "links": 49
+},
+{
+"id": "t-d9639a7b5",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Trampa-22»?",
+"correcta": "Joseph Heller",
+"opciones": [
+"Joseph Heller",
+"Apolonio de Rodas",
+"Bankim Chandra Chattopadhyay"
+],
+"links": 53
 },
 {
 "id": "t-ea80bbe31",
@@ -15439,6 +17371,18 @@
 "links": 49
 },
 {
+"id": "t-eb796e7fd",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El mundo de Sofía»?",
+"correcta": "Jostein Gaarder",
+"opciones": [
+"Anthony Burgess",
+"Malik ibn Anas",
+"Jostein Gaarder"
+],
+"links": 53
+},
+{
 "id": "t-fac87aa46",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Pobres criaturas»?",
@@ -15529,6 +17473,18 @@
 "links": 48
 },
 {
+"id": "t-f2eb337ab",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Elogio de la locura»?",
+"correcta": "Erasmo de Róterdam",
+"opciones": [
+"Erasmo de Róterdam",
+"Vladímir Nabókov",
+"John Steinbeck"
+],
+"links": 53
+},
+{
 "id": "t-0cba715a4",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Misión imposible: sentencia final»?",
@@ -15613,6 +17569,18 @@
 "links": 300
 },
 {
+"id": "t-28488093c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Mujercitas»?",
+"correcta": "Louisa May Alcott",
+"opciones": [
+"Louisa May Alcott",
+"D. H. Lawrence",
+"Kazuo Ishiguro"
+],
+"links": 52
+},
+{
 "id": "t-18a91008b",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La gran belleza»?",
@@ -15661,18 +17629,6 @@
 "links": 48
 },
 {
-"id": "t-8958022e9",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de Benín?",
-"correcta": "Porto Novo",
-"opciones": [
-"Lomé",
-"Porto Novo",
-"Asmara"
-],
-"links": 308
-},
-{
 "id": "t-2a4af1448",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Walk the Line»?",
@@ -15683,6 +17639,18 @@
 "Lewis Gilbert"
 ],
 "links": 48
+},
+{
+"id": "t-8958022e9",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de Benín?",
+"correcta": "Porto Novo",
+"opciones": [
+"Lomé",
+"Porto Novo",
+"Asmara"
+],
+"links": 308
 },
 {
 "id": "t-93e845644",
@@ -15725,6 +17693,18 @@
 "Andrew Stanton"
 ],
 "links": 48
+},
+{
+"id": "t-2e5e51d9f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La naranja mecánica»?",
+"correcta": "Anthony Burgess",
+"opciones": [
+"Anthony Burgess",
+"Lyman Frank Baum",
+"Stephenie Meyer"
+],
+"links": 52
 },
 {
 "id": "t-317f634cd",
@@ -15811,6 +17791,18 @@
 "links": 48
 },
 {
+"id": "t-469acc58f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Eragon»?",
+"correcta": "Christopher Paolini",
+"opciones": [
+"Christopher Paolini",
+"Bankim Chandra Chattopadhyay",
+"Gastón Leroux"
+],
+"links": 52
+},
+{
 "id": "t-4609b281b",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Red de mentiras»?",
@@ -15883,18 +17875,6 @@
 "links": 48
 },
 {
-"id": "t-b1af6b516",
-"tema": "Literatura",
-"pregunta": "¿Qué poeta chilena fue la primera persona latinoamericana en ganar el Nobel de Literatura?",
-"correcta": "Gabriela Mistral",
-"opciones": [
-"Isabel Allende",
-"Gabriela Mistral",
-"Pablo Neruda"
-],
-"links": 400
-},
-{
 "id": "t-5fad2c1b4",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La isla»?",
@@ -15905,6 +17885,18 @@
 "Michael Bay"
 ],
 "links": 48
+},
+{
+"id": "t-4f23bd988",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El último mohicano»?",
+"correcta": "James Fenimore Cooper",
+"opciones": [
+"Beda",
+"Mario Puzo",
+"James Fenimore Cooper"
+],
+"links": 52
 },
 {
 "id": "t-6d7669c57",
@@ -16045,6 +18037,18 @@
 "links": 48
 },
 {
+"id": "t-5340ab898",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El retorno del Rey»?",
+"correcta": "J. R. R. Tolkien",
+"opciones": [
+"J. R. R. Tolkien",
+"Albert Camus",
+"Edgar Allan Poe"
+],
+"links": 52
+},
+{
 "id": "t-64d65802e",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Hitch»?",
@@ -16127,6 +18131,18 @@
 "Rembrandt"
 ],
 "links": 37
+},
+{
+"id": "t-54aaeb65c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Heidi»?",
+"correcta": "Johanna Spyri",
+"opciones": [
+"H. Rider Haggard",
+"Ana Comneno",
+"Johanna Spyri"
+],
+"links": 52
 },
 {
 "id": "t-766446318",
@@ -16238,6 +18254,18 @@
 "links": 48
 },
 {
+"id": "t-7cb6636cf",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El padrino»?",
+"correcta": "Mario Puzo",
+"opciones": [
+"John Bunyan",
+"Mario Puzo",
+"Patañjali"
+],
+"links": 52
+},
+{
 "id": "t-b3fa8af1e",
 "tema": "México",
 "pregunta": "¿Cuál es la capital del estado de Coahuila de Zaragoza?",
@@ -16322,6 +18350,18 @@
 "links": 48
 },
 {
+"id": "t-afaf0fa57",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Las flores del mal»?",
+"correcta": "Charles Baudelaire",
+"opciones": [
+"Charles Baudelaire",
+"Marcel Proust",
+"Muamar el Gadafi"
+],
+"links": 52
+},
+{
 "id": "t-a446a5142",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Hidden Figures»?",
@@ -16392,6 +18432,18 @@
 "Steven Soderbergh"
 ],
 "links": 48
+},
+{
+"id": "t-c4cdda5bb",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Rojo y negro»?",
+"correcta": "Stendhal",
+"opciones": [
+"Orhan Pamuk",
+"Claudio Ptolomeo",
+"Stendhal"
+],
+"links": 52
 },
 {
 "id": "t-0f56ac6fb",
@@ -16515,6 +18567,18 @@
 "links": 48
 },
 {
+"id": "t-e8caca99a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Las aventuras de Sherlock Holmes»?",
+"correcta": "Arthur Conan Doyle",
+"opciones": [
+"Julio Verne",
+"Máximo Gorki",
+"Arthur Conan Doyle"
+],
+"links": 52
+},
+{
 "id": "t-b88c42cac",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Superman II»?",
@@ -16587,6 +18651,18 @@
 "links": 48
 },
 {
+"id": "t-0a76cca86",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Critón»?",
+"correcta": "Platón",
+"opciones": [
+"León Tolstói",
+"Platón",
+"Miguel de Cervantes"
+],
+"links": 51
+},
+{
 "id": "t-c99d6467d",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Siempre a tu lado, Hachiko»?",
@@ -16609,18 +18685,6 @@
 "Alexander Payne"
 ],
 "links": 48
-},
-{
-"id": "t-76e8270ee",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de Togo?",
-"correcta": "Lomé",
-"opciones": [
-"Banjul",
-"Kigali",
-"Lomé"
-],
-"links": 302
 },
 {
 "id": "t-42e47608a",
@@ -16653,6 +18717,18 @@
 "links": 48
 },
 {
+"id": "t-76e8270ee",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de Togo?",
+"correcta": "Lomé",
+"opciones": [
+"Banjul",
+"Kigali",
+"Lomé"
+],
+"links": 302
+},
+{
 "id": "t-dc11e8fe3",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Snow White & the Huntsman»?",
@@ -16675,6 +18751,18 @@
 "Michael Gracey"
 ],
 "links": 48
+},
+{
+"id": "t-1f7e382de",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Luna nueva»?",
+"correcta": "Stephenie Meyer",
+"opciones": [
+"Stephenie Meyer",
+"Valmiki",
+"Tomás de Kempis"
+],
+"links": 51
 },
 {
 "id": "t-e15d1edc8",
@@ -16771,6 +18859,18 @@
 "Kevin Reynolds"
 ],
 "links": 48
+},
+{
+"id": "t-67b390ec9",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ivanhoe»?",
+"correcta": "Walter Scott",
+"opciones": [
+"Samuel Beckett",
+"Walter Scott",
+"Paulo Coelho"
+],
+"links": 51
 },
 {
 "id": "t-d29968385",
@@ -16887,6 +18987,18 @@
 ]
 },
 {
+"id": "t-783233991",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Fiesta»?",
+"correcta": "Ernest Hemingway",
+"opciones": [
+"Nicolás Maquiavelo",
+"Ernest Hemingway",
+"Oscar Wilde"
+],
+"links": 51
+},
+{
 "id": "t-ef9428526",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «A Fish Called Wanda»?",
@@ -16957,6 +19069,18 @@
 "Rupert Sanders"
 ],
 "links": 48
+},
+{
+"id": "t-b44637f1d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Trabajos y días»?",
+"correcta": "Hesíodo",
+"opciones": [
+"F. Scott Fitzgerald",
+"Hesíodo",
+"Salman Rushdie"
+],
+"links": 51
 },
 {
 "id": "t-fb98c2b30",
@@ -17053,6 +19177,18 @@
 "Brian De Palma"
 ],
 "links": 47
+},
+{
+"id": "t-c0fce32ca",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Meditaciones»?",
+"correcta": "Marco Aurelio",
+"opciones": [
+"Marco Aurelio",
+"H. G. Wells",
+"Muamar el Gadafi"
+],
+"links": 51
 },
 {
 "id": "t-07063c952",
@@ -17152,6 +19288,18 @@
 "links": 47
 },
 {
+"id": "t-c5f4a950e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ana de las tejas verdes»?",
+"correcta": "Lucy Maud Montgomery",
+"opciones": [
+"Lucy Maud Montgomery",
+"Joseph Heller",
+"Johanna Spyri"
+],
+"links": 51
+},
+{
 "id": "t-1606b6bac",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Princess Bride»?",
@@ -17222,6 +19370,18 @@
 "Paul King"
 ],
 "links": 47
+},
+{
+"id": "t-e8a2aa5e9",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Libro Rojo de Mao»?",
+"correcta": "Mao Zedong",
+"opciones": [
+"Mao Zedong",
+"Agustín de Hipona",
+"Franz Kafka"
+],
+"links": 51
 },
 {
 "id": "t-1dbae3867",
@@ -17338,6 +19498,18 @@
 "links": 47
 },
 {
+"id": "t-20966d4f2",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Memorias del subsuelo»?",
+"correcta": "Fiódor Dostoyevski",
+"opciones": [
+"Fiódor Dostoyevski",
+"Friedrich Nietzsche",
+"Homero"
+],
+"links": 50
+},
+{
 "id": "t-dbe58d9f7",
 "tema": "México",
 "pregunta": "¿Cuál es la capital del estado de Jalisco?",
@@ -17420,6 +19592,18 @@
 "Michael Curtiz y William Keighley"
 ],
 "links": 47
+},
+{
+"id": "t-2ac144be0",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Barba Azul»?",
+"correcta": "Charles Perrault",
+"opciones": [
+"D. H. Lawrence",
+"Charles Perrault",
+"Harper Lee"
+],
+"links": 50
 },
 {
 "id": "t-44b4a9af1",
@@ -17506,6 +19690,18 @@
 "links": 47
 },
 {
+"id": "t-bc2793614",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Suda»?",
+"correcta": "Varios autores",
+"opciones": [
+"Seudo-Apolodoro",
+"Bharata Muni",
+"Varios autores"
+],
+"links": 50
+},
+{
 "id": "t-edd64f627",
 "tema": "Monedas",
 "pregunta": "¿Cuál es la moneda oficial de Uganda?",
@@ -17555,18 +19751,6 @@
 "voz": "¿Qué elemento químico tiene el símbolo ese, i?"
 },
 {
-"id": "t-7e3228178",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de Turkmenistán?",
-"correcta": "Asjabad",
-"opciones": [
-"Malé",
-"Bandar Seri Begawan",
-"Asjabad"
-],
-"links": 299
-},
-{
 "id": "t-581c6ddaa",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Grease»?",
@@ -17577,6 +19761,18 @@
 "Serguéi Bondarchuk"
 ],
 "links": 47
+},
+{
+"id": "t-7e3228178",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de Turkmenistán?",
+"correcta": "Asjabad",
+"opciones": [
+"Malé",
+"Bandar Seri Begawan",
+"Asjabad"
+],
+"links": 299
 },
 {
 "id": "t-59476901f",
@@ -17613,6 +19809,18 @@
 "Buster Keaton y Clyde Bruckman"
 ],
 "links": 47
+},
+{
+"id": "t-d3889f9f0",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Bajo la misma estrella»?",
+"correcta": "John Green",
+"opciones": [
+"John Green",
+"Philip Reeve",
+"Godofredo de Monmouth"
+],
+"links": 50
 },
 {
 "id": "t-64d93da63",
@@ -17685,6 +19893,18 @@
 "Greg Mottola"
 ],
 "links": 47
+},
+{
+"id": "t-e054952c9",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El caballero en la piel de tigre»?",
+"correcta": "Shota Rustaveli",
+"opciones": [
+"Lucas el Evangelista",
+"Beda",
+"Shota Rustaveli"
+],
+"links": 50
 },
 {
 "id": "t-6fd320d0c",
@@ -17801,6 +20021,18 @@
 "links": 251
 },
 {
+"id": "t-ef0815b1e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Yoga sutra»?",
+"correcta": "Patañjali",
+"opciones": [
+"John Bunyan",
+"Patañjali",
+"Valmiki"
+],
+"links": 50
+},
+{
 "id": "t-78b12caac",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Equalizer»?",
@@ -17883,6 +20115,18 @@
 "Brian Helgeland"
 ],
 "links": 47
+},
+{
+"id": "t-107ffddb2",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El símbolo perdido»?",
+"correcta": "Dan Brown",
+"opciones": [
+"Charles Perrault",
+"Dan Brown",
+"Margaret Atwood"
+],
+"links": 49
 },
 {
 "id": "t-ab6c9941f",
@@ -18017,6 +20261,18 @@
 "links": 47
 },
 {
+"id": "t-511defb23",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Amanecer»?",
+"correcta": "Stephenie Meyer",
+"opciones": [
+"Tomás de Kempis",
+"Stephenie Meyer",
+"Yevgueni Zamiatin"
+],
+"links": 49
+},
+{
 "id": "t-94dd0fd1d",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La pantera rosa»?",
@@ -18131,6 +20387,18 @@
 "links": 47
 },
 {
+"id": "t-5a91839ac",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El príncipe Caspian»?",
+"correcta": "C. S. Lewis",
+"opciones": [
+"Herman Melville",
+"C. S. Lewis",
+"Emily Brontë"
+],
+"links": 49
+},
+{
 "id": "t-b4e74f87a",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Blair Witch Project»?",
@@ -18213,6 +20481,18 @@
 "Nia DaCosta"
 ],
 "links": 47
+},
+{
+"id": "t-762fb4cb7",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Layla y Majnún»?",
+"correcta": "Nezami Ganjavi",
+"opciones": [
+"Mario Puzo",
+"Nezami Ganjavi",
+"Shota Rustaveli"
+],
+"links": 49
 },
 {
 "id": "t-c12c13f06",
@@ -18298,6 +20578,18 @@
 "William Wyler"
 ],
 "links": 47
+},
+{
+"id": "t-9b85c277d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Martin Eden»?",
+"correcta": "Jack London",
+"opciones": [
+"Daniel Defoe",
+"Giovanni Boccaccio",
+"Jack London"
+],
+"links": 49
 },
 {
 "id": "t-c5dec0bf6",
@@ -18396,6 +20688,18 @@
 "links": 47
 },
 {
+"id": "t-9d2c20df7",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El jugador»?",
+"correcta": "Fiódor Dostoyevski",
+"opciones": [
+"Victor Hugo",
+"Charles Dickens",
+"Fiódor Dostoyevski"
+],
+"links": 49
+},
+{
 "id": "t-f1876bb86",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Notorious»?",
@@ -18480,6 +20784,18 @@
 "links": 36
 },
 {
+"id": "t-a49399a94",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El corazón delator»?",
+"correcta": "Edgar Allan Poe",
+"opciones": [
+"Agustín de Hipona",
+"Edgar Allan Poe",
+"James Joyce"
+],
+"links": 49
+},
+{
 "id": "t-e051f763a",
 "tema": "México",
 "pregunta": "¿Cuál es la capital del estado de Yucatán?",
@@ -18522,18 +20838,6 @@
 ]
 },
 {
-"id": "t-d30a76cba",
-"tema": "Capitales",
-"pregunta": "Manila es la capital de… ¿qué país?",
-"correcta": "Filipinas",
-"opciones": [
-"Bangladés",
-"Filipinas",
-"Siria"
-],
-"links": 295
-},
-{
 "id": "t-ff42dc904",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Hook»?",
@@ -18544,6 +20848,18 @@
 "Francis Ford Coppola"
 ],
 "links": 47
+},
+{
+"id": "t-d30a76cba",
+"tema": "Capitales",
+"pregunta": "Manila es la capital de… ¿qué país?",
+"correcta": "Filipinas",
+"opciones": [
+"Bangladés",
+"Filipinas",
+"Siria"
+],
+"links": 295
 },
 {
 "id": "t-00a52ae77",
@@ -18580,6 +20896,18 @@
 "Delbert Mann"
 ],
 "links": 46
+},
+{
+"id": "t-d7c6cce09",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Emma»?",
+"correcta": "Jane Austen",
+"opciones": [
+"Jane Austen",
+"Laozi",
+"Albert Camus"
+],
+"links": 49
 },
 {
 "id": "t-066d0de79",
@@ -18702,6 +21030,18 @@
 "links": 46
 },
 {
+"id": "t-ecc97303d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Eclipse»?",
+"correcta": "Stephenie Meyer",
+"opciones": [
+"Stephenie Meyer",
+"Richard Bach",
+"Malik ibn Anas"
+],
+"links": 49
+},
+{
 "id": "t-0f0120580",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Oliver»?",
@@ -18792,6 +21132,18 @@
 "links": 46
 },
 {
+"id": "t-01adea4ab",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Al este del Edén»?",
+"correcta": "John Steinbeck",
+"opciones": [
+"Giovanni Boccaccio",
+"Erasmo de Róterdam",
+"John Steinbeck"
+],
+"links": 48
+},
+{
 "id": "t-1fe3652c6",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «El triunfo de la voluntad»?",
@@ -18874,6 +21226,18 @@
 "Sean Baker"
 ],
 "links": 46
+},
+{
+"id": "t-124d401e4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La ciudad de Dios»?",
+"correcta": "Agustín de Hipona",
+"opciones": [
+"Aleksandr Pushkin",
+"Franz Kafka",
+"Agustín de Hipona"
+],
+"links": 48
 },
 {
 "id": "t-30cdea15e",
@@ -18972,6 +21336,18 @@
 "links": 46
 },
 {
+"id": "t-130ff3f82",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Anábasis»?",
+"correcta": "Jenofonte de Atenas",
+"opciones": [
+"Lucrecio",
+"Jenofonte de Atenas",
+"F. Scott Fitzgerald"
+],
+"links": 48
+},
+{
 "id": "t-7f7b777ad",
 "tema": "Ciencia",
 "pregunta": "¿Qué elemento químico tiene el símbolo K?",
@@ -19057,16 +21433,16 @@
 "links": 46
 },
 {
-"id": "t-e7ea29d60",
-"tema": "México",
-"pregunta": "¿Cuál es la capital del estado de Nuevo León?",
-"correcta": "Monterrey",
+"id": "t-1db9f96bd",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Vidas paralelas»?",
+"correcta": "Plutarco",
 "opciones": [
-"Monterrey",
-"Saltillo",
-"Pachuca de Soto"
+"Plutarco",
+"Murasaki Shikibu",
+"Omar Jayam"
 ],
-"links": 300
+"links": 48
 },
 {
 "id": "t-46f55f5ba",
@@ -19079,6 +21455,18 @@
 "Chad Stahelski"
 ],
 "links": 46
+},
+{
+"id": "t-e7ea29d60",
+"tema": "México",
+"pregunta": "¿Cuál es la capital del estado de Nuevo León?",
+"correcta": "Monterrey",
+"opciones": [
+"Monterrey",
+"Saltillo",
+"Pachuca de Soto"
+],
+"links": 300
 },
 {
 "id": "t-890eed805",
@@ -19151,6 +21539,18 @@
 "Somoni tayiko"
 ],
 "links": 248
+},
+{
+"id": "t-525499f22",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La vida de Pi»?",
+"correcta": "Yann Martel",
+"opciones": [
+"John Green",
+"Yann Martel",
+"Christopher Paolini"
+],
+"links": 48
 },
 {
 "id": "t-52c9c2713",
@@ -19267,6 +21667,18 @@
 "links": 46
 },
 {
+"id": "t-56e232ff3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Cincuenta sombras de Grey»?",
+"correcta": "E. L. James",
+"opciones": [
+"Luo Guanzhong",
+"Wu Cheng'en",
+"E. L. James"
+],
+"links": 48
+},
+{
 "id": "t-6fee7f45f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Man on Fire»?",
@@ -19337,6 +21749,18 @@
 "Carlos Saldanha"
 ],
 "links": 46
+},
+{
+"id": "t-5b926af9a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Viaje al fin de la noche»?",
+"correcta": "Louis-Ferdinand Céline",
+"opciones": [
+"Louis-Ferdinand Céline",
+"James Fenimore Cooper",
+"Marcos el Evangelista"
+],
+"links": 48
 },
 {
 "id": "t-7a1b0e3d6",
@@ -19436,6 +21860,18 @@
 "voz": "¿Qué elemento químico tiene el símbolo u?"
 },
 {
+"id": "t-61772cd19",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los Buddenbrook»?",
+"correcta": "Thomas Mann",
+"opciones": [
+"Plutarco",
+"Thomas Mann",
+"Émile Zola"
+],
+"links": 48
+},
+{
 "id": "t-7f8b77536",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Elysium»?",
@@ -19444,6 +21880,18 @@
 "John Schlesinger",
 "Andréi Tarkovski",
 "Neill Blomkamp"
+],
+"links": 46
+},
+{
+"id": "t-82248ba8c",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «Barton Fink»?",
+"correcta": "Joel Coen y Ethan Coen",
+"opciones": [
+"Fernando Meirelles y Kátia Lund",
+"Danny Boyle y Loveleen Tandan",
+"Joel Coen y Ethan Coen"
 ],
 "links": 46
 },
@@ -19458,18 +21906,6 @@
 "Eslovenia"
 ],
 "links": 292
-},
-{
-"id": "t-82248ba8c",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «Barton Fink»?",
-"correcta": "Joel Coen y Ethan Coen",
-"opciones": [
-"Fernando Meirelles y Kátia Lund",
-"Danny Boyle y Loveleen Tandan",
-"Joel Coen y Ethan Coen"
-],
-"links": 46
 },
 {
 "id": "t-83a4f1752",
@@ -19544,6 +21980,18 @@
 "links": 46
 },
 {
+"id": "t-6fb96e6a2",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El asno de oro»?",
+"correcta": "Apuleyo",
+"opciones": [
+"Apuleyo",
+"Philip K. Dick",
+"William Makepeace Thackeray"
+],
+"links": 48
+},
+{
 "id": "t-8f30c12d9",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Baisers volés»?",
@@ -19614,6 +22062,18 @@
 "Sam Raimi"
 ],
 "links": 46
+},
+{
+"id": "t-98d728f76",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Historia Augusta»?",
+"correcta": "Scriptores Historiae Augustae",
+"opciones": [
+"Juan de Patmos",
+"James Halliwell-Phillipps",
+"Scriptores Historiae Augustae"
+],
+"links": 48
 },
 {
 "id": "t-96ac6ce2d",
@@ -19725,6 +22185,18 @@
 "links": 46
 },
 {
+"id": "t-b1d39ef0c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Colmillo blanco»?",
+"correcta": "Jack London",
+"opciones": [
+"Borís Pasternak",
+"Jack London",
+"Giovanni Boccaccio"
+],
+"links": 48
+},
+{
 "id": "t-a05f82cfd",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Night at the Museum: Secret of the Tomb»?",
@@ -19807,6 +22279,18 @@
 "Tim Robbins"
 ],
 "links": 46
+},
+{
+"id": "t-f2b7c9f7a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El inspector general»?",
+"correcta": "Nikolái Gógol",
+"opciones": [
+"Nikolái Gógol",
+"Jonathan Swift",
+"Lewis Carroll"
+],
+"links": 48
 },
 {
 "id": "t-b5210f2d9",
@@ -19911,6 +22395,18 @@
 ]
 },
 {
+"id": "t-0557e314e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Pobres gentes»?",
+"correcta": "Fiódor Dostoyevski",
+"opciones": [
+"Miguel de Cervantes",
+"Julio César",
+"Fiódor Dostoyevski"
+],
+"links": 47
+},
+{
 "id": "t-c02d845b5",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Warcraft»?",
@@ -20007,6 +22503,18 @@
 "links": 46
 },
 {
+"id": "t-23f56b4bf",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La dama de las camelias»?",
+"correcta": "Alejandro Dumas hijo",
+"opciones": [
+"Stanisław Lem",
+"Alejandro Dumas hijo",
+"Harper Lee"
+],
+"links": 47
+},
+{
 "id": "t-c94aed463",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Legally Blonde»?",
@@ -20089,6 +22597,18 @@
 "Alex Kurtzman"
 ],
 "links": 46
+},
+{
+"id": "t-277dd387a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Libro verde»?",
+"correcta": "Muamar el Gadafi",
+"opciones": [
+"Muamar el Gadafi",
+"Moisés",
+"Baruch Spinoza"
+],
+"links": 47
 },
 {
 "id": "t-d1d15d55c",
@@ -20188,6 +22708,18 @@
 "links": 34
 },
 {
+"id": "t-2bc40b6f6",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los hijos del capitán Grant»?",
+"correcta": "Julio Verne",
+"opciones": [
+"Baruch Spinoza",
+"Julio Verne",
+"Muamar el Gadafi"
+],
+"links": 47
+},
+{
 "id": "t-e78907e7b",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Air Force One»?",
@@ -20282,6 +22814,18 @@
 "Stephen Daldry"
 ],
 "links": 46
+},
+{
+"id": "t-3233a5b2b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Matadero cinco»?",
+"correcta": "Kurt Vonnegut",
+"opciones": [
+"Kurt Vonnegut",
+"Hermanos Grimm",
+"F. Scott Fitzgerald"
+],
+"links": 47
 },
 {
 "id": "t-f32b4c66e",
@@ -20386,16 +22930,16 @@
 "links": 46
 },
 {
-"id": "t-f1bcb9217",
-"tema": "Capitales",
-"pregunta": "La Valeta es la capital de… ¿qué país?",
-"correcta": "Malta",
+"id": "t-3de6b0ff8",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Stabat mater»?",
+"correcta": "Jacopone da Todi",
 "opciones": [
-"Malta",
-"Chipre",
-"Kosovo"
+"Shi Nai'an",
+"Jacopone da Todi",
+"Ari Thorgilsson"
 ],
-"links": 287
+"links": 47
 },
 {
 "id": "t-f9b6aa815",
@@ -20408,6 +22952,18 @@
 "David F. Sandberg"
 ],
 "links": 46
+},
+{
+"id": "t-f1bcb9217",
+"tema": "Capitales",
+"pregunta": "La Valeta es la capital de… ¿qué país?",
+"correcta": "Malta",
+"opciones": [
+"Malta",
+"Chipre",
+"Kosovo"
+],
+"links": 287
 },
 {
 "id": "t-fd114ce9b",
@@ -20456,6 +23012,18 @@
 "Sam Raimi"
 ],
 "links": 45
+},
+{
+"id": "t-418c018ec",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Noches blancas»?",
+"correcta": "Fiódor Dostoyevski",
+"opciones": [
+"Fiódor Dostoyevski",
+"Hans Christian Andersen",
+"Miguel de Cervantes"
+],
+"links": 47
 },
 {
 "id": "t-01ec7423f",
@@ -20566,6 +23134,18 @@
 "links": 45
 },
 {
+"id": "t-6c5d5958e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El manantial»?",
+"correcta": "Ayn Rand",
+"opciones": [
+"Tito Livio",
+"Haruki Murakami",
+"Ayn Rand"
+],
+"links": 47
+},
+{
 "id": "t-72c57c305",
 "tema": "Capitales",
 "pregunta": "Acra es la capital de… ¿qué país?",
@@ -20656,6 +23236,18 @@
 "links": 45
 },
 {
+"id": "t-7305e50d3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Padres e hijos»?",
+"correcta": "Iván Turguénev",
+"opciones": [
+"Selma Lagerlöf",
+"Iván Turguénev",
+"Robert Louis Stevenson"
+],
+"links": 47
+},
+{
 "id": "t-1d0be076c",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Mauricio?",
@@ -20738,6 +23330,18 @@
 "Kuacha malauí"
 ],
 "links": 243
+},
+{
+"id": "t-7a29cd8b8",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El signo de los cuatro»?",
+"correcta": "Arthur Conan Doyle",
+"opciones": [
+"Arthur Conan Doyle",
+"Baruch Spinoza",
+"Honoré de Balzac"
+],
+"links": 47
 },
 {
 "id": "t-355bf8abb",
@@ -20849,6 +23453,18 @@
 "links": 45
 },
 {
+"id": "t-95fd2ba72",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El mito de Sísifo»?",
+"correcta": "Albert Camus",
+"opciones": [
+"Friedrich Engels",
+"George Orwell",
+"Albert Camus"
+],
+"links": 47
+},
+{
 "id": "t-7a68c7385",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Guinea Ecuatorial?",
@@ -20933,6 +23549,18 @@
 "links": 45
 },
 {
+"id": "t-9cdc78c7e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Geórgicas»?",
+"correcta": "Virgilio",
+"opciones": [
+"Agustín de Hipona",
+"Virgilio",
+"Nicolás Maquiavelo"
+],
+"links": 47
+},
+{
 "id": "t-8565bc2a3",
 "tema": "Capitales",
 "pregunta": "Luanda es la capital de… ¿qué país?",
@@ -21015,6 +23643,18 @@
 "Bernardo Bertolucci"
 ],
 "links": 45
+},
+{
+"id": "t-abb25c445",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «En el camino»?",
+"correcta": "Jack Kerouac",
+"opciones": [
+"Jack Kerouac",
+"Shota Rustaveli",
+"Margaret Mitchell"
+],
+"links": 47
 },
 {
 "id": "t-584e15227",
@@ -21119,6 +23759,18 @@
 "links": 45
 },
 {
+"id": "t-acc4c0b92",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El castillo»?",
+"correcta": "Franz Kafka",
+"opciones": [
+"Franz Kafka",
+"Edgar Allan Poe",
+"Miguel de Cervantes"
+],
+"links": 47
+},
+{
 "id": "t-edc08e02f",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Kosovo?",
@@ -21201,6 +23853,18 @@
 "Jean-Marc Vallée"
 ],
 "links": 45
+},
+{
+"id": "t-b06e3848f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Pulgarcita»?",
+"correcta": "Hans Christian Andersen",
+"opciones": [
+"Virgilio",
+"Hans Christian Andersen",
+"Fiódor Dostoyevski"
+],
+"links": 47
 },
 {
 "id": "t-409cb57bf",
@@ -21300,16 +23964,16 @@
 "links": 45
 },
 {
-"id": "t-bc2e45314",
-"tema": "Capitales",
-"pregunta": "¿Cuál es la capital de Nicaragua?",
-"correcta": "Managua",
+"id": "t-b47f1e8c5",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La rebelión de Atlas»?",
+"correcta": "Ayn Rand",
 "opciones": [
-"San Salvador",
-"Managua",
-"Tegucigalpa"
+"Erich Maria Remarque",
+"Ayn Rand",
+"Herman Melville"
 ],
-"links": 284
+"links": 47
 },
 {
 "id": "t-921bcf6b8",
@@ -21322,6 +23986,18 @@
 "David Leitch"
 ],
 "links": 45
+},
+{
+"id": "t-bc2e45314",
+"tema": "Capitales",
+"pregunta": "¿Cuál es la capital de Nicaragua?",
+"correcta": "Managua",
+"opciones": [
+"San Salvador",
+"Managua",
+"Tegucigalpa"
+],
+"links": 284
 },
 {
 "id": "t-00c402d6b",
@@ -21396,6 +24072,18 @@
 "links": 45
 },
 {
+"id": "t-cc89d395d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Hijos de la medianoche»?",
+"correcta": "Salman Rushdie",
+"opciones": [
+"Salman Rushdie",
+"Emily Brontë",
+"Jenofonte de Atenas"
+],
+"links": 47
+},
+{
 "id": "t-22d60a4cd",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Sudán del Sur?",
@@ -21466,6 +24154,18 @@
 "Harry Bradbeer"
 ],
 "links": 45
+},
+{
+"id": "t-000eb9f77",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El cuento de la criada»?",
+"correcta": "Margaret Atwood",
+"opciones": [
+"Margaret Atwood",
+"Harper Lee",
+"Pedro Calderón de la Barca"
+],
+"links": 46
 },
 {
 "id": "t-44e18b393",
@@ -21582,6 +24282,18 @@
 "links": 45
 },
 {
+"id": "t-071c348e7",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ab Urbe condita libri»?",
+"correcta": "Tito Livio",
+"opciones": [
+"Haruki Murakami",
+"Hermanos Grimm",
+"Tito Livio"
+],
+"links": 46
+},
+{
 "id": "t-c40392694",
 "tema": "Capitales",
 "pregunta": "¿Cuál es la capital de Jamaica?",
@@ -21664,6 +24376,18 @@
 "Roberto Rossellini"
 ],
 "links": 45
+},
+{
+"id": "t-24c355385",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La muerte en Venecia»?",
+"correcta": "Thomas Mann",
+"opciones": [
+"Antoine de Saint-Exupéry",
+"Thomas Mann",
+"Émile Zola"
+],
+"links": 46
 },
 {
 "id": "t-e5a26fb0e",
@@ -21768,6 +24492,18 @@
 "links": 283
 },
 {
+"id": "t-2a16a54d3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Enciclopedia Yǒnglè»?",
+"correcta": "Varios autores",
+"opciones": [
+"Varios autores",
+"Seudo-Apolodoro",
+"Scriptores Historiae Augustae"
+],
+"links": 46
+},
+{
 "id": "t-f9a4bc18f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Wild Wild West»?",
@@ -21862,6 +24598,18 @@
 "Santo Domingo"
 ],
 "links": 282
+},
+{
+"id": "t-48b0cf822",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Tokio blues»?",
+"correcta": "Haruki Murakami",
+"opciones": [
+"Joseph Conrad",
+"Herman Melville",
+"Haruki Murakami"
+],
+"links": 46
 },
 {
 "id": "t-0f3ddbc38",
@@ -22008,6 +24756,18 @@
 "links": 282
 },
 {
+"id": "t-6a97016bb",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Walden»?",
+"correcta": "Henry David Thoreau",
+"opciones": [
+"Henry David Thoreau",
+"Iván Turguénev",
+"Borís Pasternak"
+],
+"links": 46
+},
+{
 "id": "t-0f1e0dd69",
 "tema": "Ciencia",
 "pregunta": "¿Cuál es el símbolo químico del elemento «germanio»?",
@@ -22098,6 +24858,18 @@
 "links": 281
 },
 {
+"id": "t-7e295a6dc",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Demian»?",
+"correcta": "Hermann Hesse",
+"opciones": [
+"Thomas Mann",
+"Isaac Asimov",
+"Hermann Hesse"
+],
+"links": 46
+},
+{
 "id": "t-33023994a",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Transporter 2»?",
@@ -22180,6 +24952,18 @@
 "Mongolia"
 ],
 "links": 281
+},
+{
+"id": "t-853804e4c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Persuasión»?",
+"correcta": "Jane Austen",
+"opciones": [
+"Stephen Hawking",
+"Jane Austen",
+"Pablo de Tarso"
+],
+"links": 46
 },
 {
 "id": "t-3c23fc0b3",
@@ -22272,6 +25056,18 @@
 "links": 44
 },
 {
+"id": "t-4790053c0",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «En la línea de fuego»?",
+"correcta": "Wolfgang Petersen",
+"opciones": [
+"Wolfgang Petersen",
+"Ryan Coogler",
+"Todd Phillips"
+],
+"links": 44
+},
+{
 "id": "t-ccfc66259",
 "tema": "Capitales",
 "pregunta": "Antananarivo es la capital de… ¿qué país?",
@@ -22284,16 +25080,16 @@
 "links": 281
 },
 {
-"id": "t-4790053c0",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «En la línea de fuego»?",
-"correcta": "Wolfgang Petersen",
+"id": "t-94a35698f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Retrato del artista adolescente»?",
+"correcta": "James Joyce",
 "opciones": [
-"Wolfgang Petersen",
-"Ryan Coogler",
-"Todd Phillips"
+"James Joyce",
+"Oscar Wilde",
+"Agustín de Hipona"
 ],
-"links": 44
+"links": 46
 },
 {
 "id": "t-4c69c5689",
@@ -22318,18 +25114,6 @@
 "Sam Peckinpah"
 ],
 "links": 44
-},
-{
-"id": "t-ed3f8bf73",
-"tema": "Literatura",
-"pregunta": "¿Quién escribió «Cien años de soledad»?",
-"correcta": "Gabriel García Márquez",
-"opciones": [
-"Gabriel García Márquez",
-"Mario Vargas Llosa",
-"Julio Cortázar"
-],
-"links": 400
 },
 {
 "id": "t-ad75f5ec8",
@@ -22402,6 +25186,18 @@
 "Peso uruguayo"
 ],
 "links": 240
+},
+{
+"id": "t-9fc2b3501",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El amante de Lady Chatterley»?",
+"correcta": "D. H. Lawrence",
+"opciones": [
+"Louisa May Alcott",
+"Tennessee Williams",
+"D. H. Lawrence"
+],
+"links": 46
 },
 {
 "id": "t-58e7a077b",
@@ -22492,6 +25288,18 @@
 "o",
 "ce, ese"
 ]
+},
+{
+"id": "t-a31018ed4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El fantasma de la ópera»?",
+"correcta": "Gastón Leroux",
+"opciones": [
+"E. L. James",
+"Gastón Leroux",
+"Fuxi"
+],
+"links": 46
 },
 {
 "id": "t-5e028953e",
@@ -22590,6 +25398,18 @@
 "links": 44
 },
 {
+"id": "t-d1332d2c1",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La montaña mágica»?",
+"correcta": "Thomas Mann",
+"opciones": [
+"Omar Jayam",
+"Émile Zola",
+"Thomas Mann"
+],
+"links": 46
+},
+{
 "id": "t-94d33d7ac",
 "tema": "Arte",
 "pregunta": "¿Quién pintó «El sueño»?",
@@ -22684,6 +25504,18 @@
 "Angola"
 ],
 "links": 279
+},
+{
+"id": "t-d2ba1bf02",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Inferno»?",
+"correcta": "Dan Brown",
+"opciones": [
+"Charles Perrault",
+"Alejandro Dumas hijo",
+"Dan Brown"
+],
+"links": 46
 },
 {
 "id": "t-6f198329c",
@@ -22788,6 +25620,18 @@
 "links": 44
 },
 {
+"id": "t-f26cd462d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El progreso del peregrino»?",
+"correcta": "John Bunyan",
+"opciones": [
+"Carlo Collodi",
+"Mario Puzo",
+"John Bunyan"
+],
+"links": 46
+},
+{
 "id": "t-7e9ed8298",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La máquina del tiempo»?",
@@ -22858,6 +25702,18 @@
 "Juan José Campanella"
 ],
 "links": 44
+},
+{
+"id": "t-f7faf750a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El sobrino del mago»?",
+"correcta": "C. S. Lewis",
+"opciones": [
+"Jenofonte de Atenas",
+"C. S. Lewis",
+"Haruki Murakami"
+],
+"links": 46
 },
 {
 "id": "t-93b329894",
@@ -22974,6 +25830,18 @@
 ]
 },
 {
+"id": "t-16a9c6f4b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Juan Salvador Gaviota»?",
+"correcta": "Richard Bach",
+"opciones": [
+"Anthony Burgess",
+"Richard Bach",
+"Dr. Seuss"
+],
+"links": 45
+},
+{
 "id": "t-a06e145be",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «National Treasure»?",
@@ -23070,6 +25938,18 @@
 "links": 44
 },
 {
+"id": "t-1996deb2d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «De la Tierra a la Luna»?",
+"correcta": "Julio Verne",
+"opciones": [
+"Pablo de Tarso",
+"Arthur Conan Doyle",
+"Julio Verne"
+],
+"links": 45
+},
+{
 "id": "t-ba1b7a783",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Predators»?",
@@ -23154,6 +26034,18 @@
 "links": 44
 },
 {
+"id": "t-1fbeb0bfa",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Vande Mataram»?",
+"correcta": "Bankim Chandra Chattopadhyay",
+"opciones": [
+"Bankim Chandra Chattopadhyay",
+"Kenneth Grahame",
+"Néstor el Cronista"
+],
+"links": 45
+},
+{
 "id": "t-c5b7c034a",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «East of Eden»?",
@@ -23232,6 +26124,18 @@
 "links": 44
 },
 {
+"id": "t-cfe6ebc0b",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «Freddy vs. Jason»?",
+"correcta": "Ronny Yu",
+"opciones": [
+"Simon Curtis",
+"Mike Figgis",
+"Ronny Yu"
+],
+"links": 44
+},
+{
 "id": "t-a4b8c18b2",
 "tema": "Capitales",
 "pregunta": "Quito es la capital de… ¿qué país?",
@@ -23244,16 +26148,16 @@
 "links": 277
 },
 {
-"id": "t-cfe6ebc0b",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «Freddy vs. Jason»?",
-"correcta": "Ronny Yu",
+"id": "t-353b0e44d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Choque de reyes»?",
+"correcta": "George R. R. Martin",
 "opciones": [
-"Simon Curtis",
-"Mike Figgis",
-"Ronny Yu"
+"Nathaniel Hawthorne",
+"Margaret Atwood",
+"George R. R. Martin"
 ],
-"links": 44
+"links": 45
 },
 {
 "id": "t-d4ed7f442",
@@ -23352,6 +26256,18 @@
 "links": 44
 },
 {
+"id": "t-559ac2d1f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Confesiones»?",
+"correcta": "Agustín de Hipona",
+"opciones": [
+"Agustín de Hipona",
+"Edgar Allan Poe",
+"Franz Kafka"
+],
+"links": 45
+},
+{
 "id": "t-e4a1aaba8",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «La gran juerga»?",
@@ -23442,6 +26358,18 @@
 "links": 44
 },
 {
+"id": "t-59955047f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El viento en los sauces»?",
+"correcta": "Kenneth Grahame",
+"opciones": [
+"Kenneth Grahame",
+"Bankim Chandra Chattopadhyay",
+"E. B. White"
+],
+"links": 45
+},
+{
 "id": "t-ea8b18f02",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Aniquilación»?",
@@ -23524,6 +26452,18 @@
 "Danny Boyle"
 ],
 "links": 44
+},
+{
+"id": "t-5f2ed9a68",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El gato negro»?",
+"correcta": "Edgar Allan Poe",
+"opciones": [
+"Edgar Allan Poe",
+"Hans Christian Andersen",
+"Mao Zedong"
+],
+"links": 45
 },
 {
 "id": "t-fa79683c1",
@@ -23620,6 +26560,18 @@
 "Ingmar Bergman"
 ],
 "links": 43
+},
+{
+"id": "t-61ec3736f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Dublineses»?",
+"correcta": "James Joyce",
+"opciones": [
+"James Joyce",
+"Agustín de Hipona",
+"Ernest Hemingway"
+],
+"links": 45
 },
 {
 "id": "t-048f00adf",
@@ -23724,6 +26676,18 @@
 "links": 43
 },
 {
+"id": "t-6ca2402b1",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El gato en el sombrero»?",
+"correcta": "Dr. Seuss",
+"opciones": [
+"Dr. Seuss",
+"Anthony Burgess",
+"Viasa"
+],
+"links": 45
+},
+{
 "id": "t-0b672ef1b",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Wonka»?",
@@ -23806,6 +26770,18 @@
 "Gérard Krawczyk"
 ],
 "links": 43
+},
+{
+"id": "t-7f5a3886f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Muerte de un viajante»?",
+"correcta": "Arthur Miller",
+"opciones": [
+"Arthur Miller",
+"William Golding",
+"Harper Lee"
+],
+"links": 45
 },
 {
 "id": "t-1a280f0ff",
@@ -23908,6 +26884,18 @@
 "Russell Mulcahy"
 ],
 "links": 43
+},
+{
+"id": "t-8bd5b26b8",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Historia Regum Britanniae»?",
+"correcta": "Godofredo de Monmouth",
+"opciones": [
+"Godofredo de Monmouth",
+"Yann Martel",
+"Philip Reeve"
+],
+"links": 45
 },
 {
 "id": "t-2c940205b",
@@ -24030,6 +27018,18 @@
 "links": 236
 },
 {
+"id": "t-9ec05b563",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La letra escarlata»?",
+"correcta": "Nathaniel Hawthorne",
+"opciones": [
+"Nathaniel Hawthorne",
+"Louisa May Alcott",
+"J. D. Salinger"
+],
+"links": 45
+},
+{
 "id": "t-3773d695a",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Los dos papas»?",
@@ -24102,6 +27102,18 @@
 "links": 43
 },
 {
+"id": "t-a0b5a4d4d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La conspiración»?",
+"correcta": "Dan Brown",
+"opciones": [
+"Dan Brown",
+"Bram Stoker",
+"Pedro Calderón de la Barca"
+],
+"links": 45
+},
+{
 "id": "t-40c349cf9",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Lara Croft Tomb Raider: la cuna de la vida»?",
@@ -24168,18 +27180,6 @@
 "links": 43
 },
 {
-"id": "t-7c019f124",
-"tema": "Capitales",
-"pregunta": "La Habana es la capital de… ¿qué país?",
-"correcta": "Cuba",
-"opciones": [
-"El Salvador",
-"Cuba",
-"Costa Rica"
-],
-"links": 272
-},
-{
 "id": "t-477d6a6d7",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Way of the Dragon»?",
@@ -24192,6 +27192,18 @@
 "links": 43
 },
 {
+"id": "t-7c019f124",
+"tema": "Capitales",
+"pregunta": "La Habana es la capital de… ¿qué país?",
+"correcta": "Cuba",
+"opciones": [
+"El Salvador",
+"Cuba",
+"Costa Rica"
+],
+"links": 272
+},
+{
 "id": "t-4b1e98dd1",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Los paraguas de Cherburgo»?",
@@ -24202,6 +27214,18 @@
 "Cody Cameron"
 ],
 "links": 43
+},
+{
+"id": "t-a51ad7dfd",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Mil soles espléndidos»?",
+"correcta": "Jaled Hosseini",
+"opciones": [
+"Beda",
+"Jaled Hosseini",
+"Saparmyrat Nyýazow"
+],
+"links": 45
 },
 {
 "id": "t-4e325cdb7",
@@ -24312,6 +27336,18 @@
 "links": 32
 },
 {
+"id": "t-b6b28c7a3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Historia ecclesiastica gentis Anglorum»?",
+"correcta": "Beda",
+"opciones": [
+"Saparmyrat Nyýazow",
+"Beda",
+"Jaled Hosseini"
+],
+"links": 45
+},
+{
 "id": "t-51716f1f6",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Soñadores»?",
@@ -24395,6 +27431,18 @@
 "Phillip Noyce"
 ],
 "links": 43
+},
+{
+"id": "t-c0dd02b65",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Quo Vadis?»?",
+"correcta": "Henryk Sienkiewicz",
+"opciones": [
+"Walter Scott",
+"Henryk Sienkiewicz",
+"Mary Shelley"
+],
+"links": 45
 },
 {
 "id": "t-5f442af15",
@@ -24481,6 +27529,18 @@
 "links": 43
 },
 {
+"id": "t-f25b5a4db",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El maravilloso viaje de Nils Holgersson»?",
+"correcta": "Selma Lagerlöf",
+"opciones": [
+"Selma Lagerlöf",
+"Aleksandr Solzhenitsyn",
+"Robert Louis Stevenson"
+],
+"links": 45
+},
+{
 "id": "t-6fc675ceb",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Ghost in the Shell»?",
@@ -24563,6 +27623,18 @@
 "Steven Spielberg"
 ],
 "links": 43
+},
+{
+"id": "t-0379b8324",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La historia interminable»?",
+"correcta": "Michael Ende",
+"opciones": [
+"Suzanne Collins",
+"Yevgueni Zamiatin",
+"Michael Ende"
+],
+"links": 44
 },
 {
 "id": "t-789617bd5",
@@ -24667,6 +27739,18 @@
 "links": 43
 },
 {
+"id": "t-13787b6a4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Eutifrón»?",
+"correcta": "Platón",
+"opciones": [
+"Fiódor Dostoyevski",
+"Jesús de Nazaret",
+"Platón"
+],
+"links": 44
+},
+{
 "id": "t-88137d4ad",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Mist»?",
@@ -24749,6 +27833,18 @@
 "Roland Emmerich"
 ],
 "links": 43
+},
+{
+"id": "t-13b725b85",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Resurrección»?",
+"correcta": "León Tolstói",
+"opciones": [
+"León Tolstói",
+"Miguel de Cervantes",
+"Charles Dickens"
+],
+"links": 44
 },
 {
 "id": "t-8ed50370c",
@@ -24860,6 +27956,18 @@
 "links": 43
 },
 {
+"id": "t-22fd9e3db",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Al faro»?",
+"correcta": "Virginia Woolf",
+"opciones": [
+"Virginia Woolf",
+"Ana Frank",
+"Charles Baudelaire"
+],
+"links": 44
+},
+{
 "id": "t-a442db82e",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Héroe»?",
@@ -24942,6 +28050,18 @@
 "Ang Lee"
 ],
 "links": 43
+},
+{
+"id": "t-241017383",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Orlando furioso»?",
+"correcta": "Ludovico Ariosto",
+"opciones": [
+"Shota Rustaveli",
+"Mario Puzo",
+"Ludovico Ariosto"
+],
+"links": 44
 },
 {
 "id": "t-e5feb6628",
@@ -25028,6 +28148,18 @@
 "links": 43
 },
 {
+"id": "t-32388b96b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Anales de primavera y otoño»?",
+"correcta": "Confucio",
+"opciones": [
+"Friedrich Nietzsche",
+"Jesús de Nazaret",
+"Confucio"
+],
+"links": 44
+},
+{
 "id": "t-700959d1f",
 "tema": "Ciencia",
 "pregunta": "¿Qué elemento químico tiene el símbolo I?",
@@ -25089,18 +28221,6 @@
 "links": 43
 },
 {
-"id": "t-046ddbc5c",
-"tema": "Capitales",
-"pregunta": "Manama es la capital de… ¿qué país?",
-"correcta": "Baréin",
-"opciones": [
-"República de China",
-"Baréin",
-"Jordania"
-],
-"links": 267
-},
-{
 "id": "t-c5e4e5b27",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Joyeux Noël»?",
@@ -25113,6 +28233,18 @@
 "links": 43
 },
 {
+"id": "t-046ddbc5c",
+"tema": "Capitales",
+"pregunta": "Manama es la capital de… ¿qué país?",
+"correcta": "Baréin",
+"opciones": [
+"República de China",
+"Baréin",
+"Jordania"
+],
+"links": 267
+},
+{
 "id": "t-c65dbf2b2",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Ghostbusters: Afterlife»?",
@@ -25123,6 +28255,18 @@
 "Jake Kasdan"
 ],
 "links": 43
+},
+{
+"id": "t-3aa4c6913",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Alexíada»?",
+"correcta": "Ana Comneno",
+"opciones": [
+"Patrick Süskind",
+"Ana Comneno",
+"Lucy Maud Montgomery"
+],
+"links": 44
 },
 {
 "id": "t-c6be0c87c",
@@ -25207,6 +28351,18 @@
 "David Leitch"
 ],
 "links": 43
+},
+{
+"id": "t-442a4713f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Heimskringla»?",
+"correcta": "Snorri Sturluson",
+"opciones": [
+"Viasa",
+"Snorri Sturluson",
+"Valmiki"
+],
+"links": 44
 },
 {
 "id": "t-d5b076fa6",
@@ -25306,6 +28462,18 @@
 "links": 43
 },
 {
+"id": "t-574d7eab4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Mansfield Park»?",
+"correcta": "Jane Austen",
+"opciones": [
+"Jane Austen",
+"Friedrich Engels",
+"Albert Camus"
+],
+"links": 44
+},
+{
 "id": "t-dfa5afe11",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «1408»?",
@@ -25400,6 +28568,18 @@
 "David Cronenberg"
 ],
 "links": 43
+},
+{
+"id": "t-650d94410",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Kafka en la orilla»?",
+"correcta": "Haruki Murakami",
+"opciones": [
+"Paulo Coelho",
+"Herman Melville",
+"Haruki Murakami"
+],
+"links": 44
 },
 {
 "id": "t-f04681b9b",
@@ -25499,6 +28679,18 @@
 "links": 42
 },
 {
+"id": "t-7927b794d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Máquinas mortales»?",
+"correcta": "Philip Reeve",
+"opciones": [
+"Apolonio de Rodas",
+"Philip Reeve",
+"Joseph Heller"
+],
+"links": 44
+},
+{
 "id": "t-04c29db2c",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Hell or High Water»?",
@@ -25583,6 +28775,18 @@
 "links": 227
 },
 {
+"id": "t-7d4649520",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Infierno»?",
+"correcta": "Dante Alighieri",
+"opciones": [
+"León Tolstói",
+"Dante Alighieri",
+"Friedrich Nietzsche"
+],
+"links": 44
+},
+{
 "id": "t-0b07c3c50",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Child's Play»?",
@@ -25665,6 +28869,18 @@
 "Paul Feig"
 ],
 "links": 42
+},
+{
+"id": "t-a1a839360",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ruhnama»?",
+"correcta": "Saparmyrat Nyýazow",
+"opciones": [
+"Saparmyrat Nyýazow",
+"Ludovico Ariosto",
+"Mario Puzo"
+],
+"links": 44
 },
 {
 "id": "t-133fb794f",
@@ -25764,6 +28980,18 @@
 "links": 42
 },
 {
+"id": "t-b6bf3a05b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El hombre invisible»?",
+"correcta": "H. G. Wells",
+"opciones": [
+"Antoine de Saint-Exupéry",
+"Émile Zola",
+"H. G. Wells"
+],
+"links": 44
+},
+{
 "id": "t-1b192d1c2",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Free Guy»?",
@@ -25846,6 +29074,18 @@
 "Seth Gordon"
 ],
 "links": 42
+},
+{
+"id": "t-bcd74abef",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Yo, Robot»?",
+"correcta": "Isaac Asimov",
+"opciones": [
+"Esopo",
+"Isaac Asimov",
+"Octave Mirbeau"
+],
+"links": 44
 },
 {
 "id": "t-2187dfc12",
@@ -26005,6 +29245,18 @@
 "voz": "¿Qué elemento químico tiene el símbolo pe, te?"
 },
 {
+"id": "t-be68f128f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Nosotros»?",
+"correcta": "Yevgueni Zamiatin",
+"opciones": [
+"Martin Niemöller",
+"Yevgueni Zamiatin",
+"Ana Comneno"
+],
+"links": 44
+},
+{
 "id": "t-2c2c86610",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Serpico»?",
@@ -26041,18 +29293,6 @@
 "links": 42
 },
 {
-"id": "t-4781ee49f",
-"tema": "Capitales",
-"pregunta": "Bangui es la capital de… ¿qué país?",
-"correcta": "República Centroafricana",
-"opciones": [
-"Mozambique",
-"República Centroafricana",
-"Yibuti"
-],
-"links": 262
-},
-{
 "id": "t-31b232067",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «El aprendiz de brujo»?",
@@ -26063,6 +29303,18 @@
 "Jon Turteltaub"
 ],
 "links": 42
+},
+{
+"id": "t-4781ee49f",
+"tema": "Capitales",
+"pregunta": "Bangui es la capital de… ¿qué país?",
+"correcta": "República Centroafricana",
+"opciones": [
+"Mozambique",
+"República Centroafricana",
+"Yibuti"
+],
+"links": 262
 },
 {
 "id": "t-3242eb71e",
@@ -26087,6 +29339,18 @@
 "Bryan Singer"
 ],
 "links": 42
+},
+{
+"id": "t-c1f9a31db",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La leyenda dorada»?",
+"correcta": "Santiago de la Vorágine",
+"opciones": [
+"Fuxi",
+"Santiago de la Vorágine",
+"E. B. White"
+],
+"links": 44
 },
 {
 "id": "t-363e49a54",
@@ -26173,6 +29437,18 @@
 "links": 42
 },
 {
+"id": "t-d230af5f1",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Corazón de perro»?",
+"correcta": "Mijaíl Bulgákov",
+"opciones": [
+"Harriet Beecher Stowe",
+"Mijaíl Bulgákov",
+"Nathaniel Hawthorne"
+],
+"links": 44
+},
+{
 "id": "t-45ca9d80e",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Mad Max: más allá de la cúpula del trueno»?",
@@ -26256,6 +29532,18 @@
 "Abbas Kiarostami"
 ],
 "links": 42
+},
+{
+"id": "t-d68b0f08d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La feria de las vanidades»?",
+"correcta": "William Makepeace Thackeray",
+"opciones": [
+"William Makepeace Thackeray",
+"Marcos el Evangelista",
+"Apuleyo"
+],
+"links": 44
 },
 {
 "id": "t-537a23be9",
@@ -26352,6 +29640,18 @@
 "Jay Roach"
 ],
 "links": 42
+},
+{
+"id": "t-e512ba841",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El ruido y la furia»?",
+"correcta": "William Faulkner",
+"opciones": [
+"Vladímir Nabókov",
+"William Faulkner",
+"Borís Pasternak"
+],
+"links": 44
 },
 {
 "id": "t-657062547",
@@ -26451,6 +29751,18 @@
 "links": 42
 },
 {
+"id": "t-f0afba083",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Historia de la decadencia y caída del Imperio romano»?",
+"correcta": "Edward Gibbon",
+"opciones": [
+"Margaret Mitchell",
+"Apuleyo",
+"Edward Gibbon"
+],
+"links": 44
+},
+{
 "id": "t-6883c0b85",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Rocky Horror Picture Show»?",
@@ -26533,6 +29845,18 @@
 "Anne Fletcher"
 ],
 "links": 42
+},
+{
+"id": "t-fc80bb6c5",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La hija del capitán»?",
+"correcta": "Aleksandr Pushkin",
+"opciones": [
+"Nicolás Maquiavelo",
+"Edgar Allan Poe",
+"Aleksandr Pushkin"
+],
+"links": 44
 },
 {
 "id": "t-76de79010",
@@ -26643,14 +29967,26 @@
 "links": 42
 },
 {
+"id": "t-01449ba16",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Germinal»?",
+"correcta": "Émile Zola",
+"opciones": [
+"Murasaki Shikibu",
+"Plutarco",
+"Émile Zola"
+],
+"links": 43
+},
+{
 "id": "t-5c1ac2043",
 "tema": "Arte",
 "pregunta": "¿Quién pintó «El triunfo de la muerte»?",
 "correcta": "Pieter Brueghel el Viejo",
 "opciones": [
-"Pierre-Auguste Renoir",
 "Pieter Brueghel el Viejo",
-"Jan van Eyck"
+"Jan van Eyck",
+"Georges Seurat"
 ],
 "links": 31
 },
@@ -26752,6 +30088,18 @@
 "links": 42
 },
 {
+"id": "t-0600b86c7",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «The Horse and His Boy»?",
+"correcta": "C. S. Lewis",
+"opciones": [
+"Mary Shelley",
+"Joseph Conrad",
+"C. S. Lewis"
+],
+"links": 43
+},
+{
 "id": "t-9effe3748",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Calígula»?",
@@ -26822,6 +30170,18 @@
 "Denis Villeneuve"
 ],
 "links": 42
+},
+{
+"id": "t-06fa8e483",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Sir Gawain y el Caballero Verde»?",
+"correcta": "Poeta Pearl",
+"opciones": [
+"Jesús ben Sirá",
+"Poeta Pearl",
+"Juan de Patmos"
+],
+"links": 43
 },
 {
 "id": "t-af5a5bdd7",
@@ -26921,6 +30281,18 @@
 "links": 42
 },
 {
+"id": "t-0b0670eb1",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Tarás Bulba»?",
+"correcta": "Nikolái Gógol",
+"opciones": [
+"Lewis Carroll",
+"Nikolái Gógol",
+"Isaac Asimov"
+],
+"links": 43
+},
+{
 "id": "t-f45de4fb9",
 "tema": "Monedas",
 "pregunta": "¿Cuál es la moneda oficial de Jamaica?",
@@ -26957,18 +30329,6 @@
 "links": 42
 },
 {
-"id": "t-0cd2aedce",
-"tema": "Capitales",
-"pregunta": "Mascate es la capital de… ¿qué país?",
-"correcta": "Omán",
-"opciones": [
-"Kuwait",
-"Omán",
-"Tayikistán"
-],
-"links": 258
-},
-{
 "id": "t-d1ea63819",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Romeo y Julieta»?",
@@ -26979,6 +30339,18 @@
 "Roar Uthaug"
 ],
 "links": 42
+},
+{
+"id": "t-0cd2aedce",
+"tema": "Capitales",
+"pregunta": "Mascate es la capital de… ¿qué país?",
+"correcta": "Omán",
+"opciones": [
+"Kuwait",
+"Omán",
+"Tayikistán"
+],
+"links": 258
 },
 {
 "id": "t-9056757c4",
@@ -27015,6 +30387,18 @@
 "Roland Joffé"
 ],
 "links": 42
+},
+{
+"id": "t-1a82418ee",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La fortaleza digital»?",
+"correcta": "Dan Brown",
+"opciones": [
+"Alejandro Dumas hijo",
+"Dan Brown",
+"D. H. Lawrence"
+],
+"links": 43
 },
 {
 "id": "t-dd73a999a",
@@ -27099,6 +30483,18 @@
 "John Singleton"
 ],
 "links": 42
+},
+{
+"id": "t-2ddf1b0b5",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ensayo sobre la ceguera»?",
+"correcta": "José Saramago",
+"opciones": [
+"Salomón",
+"José Saramago",
+"Herman Melville"
+],
+"links": 43
 },
 {
 "id": "t-ee14e5d4b",
@@ -27210,6 +30606,18 @@
 "links": 222
 },
 {
+"id": "t-3f5433508",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ética»?",
+"correcta": "Baruch Spinoza",
+"opciones": [
+"Baruch Spinoza",
+"Muamar el Gadafi",
+"Alejandro Dumas"
+],
+"links": 43
+},
+{
 "id": "t-fdc4b59e9",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «K-Pax»?",
@@ -27280,6 +30688,18 @@
 "George Lucas"
 ],
 "links": 41
+},
+{
+"id": "t-40a15020f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los crímenes de la calle Morgue»?",
+"correcta": "Edgar Allan Poe",
+"opciones": [
+"Nicolás Maquiavelo",
+"Edgar Allan Poe",
+"George Orwell"
+],
+"links": 43
 },
 {
 "id": "t-06a890ac4",
@@ -27391,6 +30811,18 @@
 "links": 41
 },
 {
+"id": "t-6aa744971",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «De la naturaleza de las cosas»?",
+"correcta": "Lucrecio",
+"opciones": [
+"Lucrecio",
+"Hesíodo",
+"Ray Bradbury"
+],
+"links": 43
+},
+{
 "id": "t-12ba71739",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Tortugas Ninja»?",
@@ -27475,6 +30907,18 @@
 "links": 41
 },
 {
+"id": "t-81cf3000c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «¿Sueñan los androides con ovejas eléctricas?»?",
+"correcta": "Philip K. Dick",
+"opciones": [
+"Stanisław Lem",
+"Philip K. Dick",
+"Ludovico Ariosto"
+],
+"links": 43
+},
+{
 "id": "t-235c84a4f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Doom»?",
@@ -27545,6 +30989,18 @@
 "Lone Scherfig"
 ],
 "links": 41
+},
+{
+"id": "t-8d2b7052a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Más allá del bien y del mal»?",
+"correcta": "Friedrich Nietzsche",
+"opciones": [
+"Hans Christian Andersen",
+"Franz Kafka",
+"Friedrich Nietzsche"
+],
+"links": 43
 },
 {
 "id": "t-2cff039ea",
@@ -27668,6 +31124,18 @@
 "links": 41
 },
 {
+"id": "t-9841163f3",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Cinco semanas en globo»?",
+"correcta": "Julio Verne",
+"opciones": [
+"Muamar el Gadafi",
+"Julio Verne",
+"Máximo Gorki"
+],
+"links": 43
+},
+{
 "id": "t-36a0ec1bf",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «El ejército de las tinieblas»?",
@@ -27750,6 +31218,18 @@
 "Clint Eastwood"
 ],
 "links": 41
+},
+{
+"id": "t-9a084e0e0",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Imitación de Cristo»?",
+"correcta": "Tomás de Kempis",
+"opciones": [
+"Tomás de Kempis",
+"Lyman Frank Baum",
+"Valmiki"
+],
+"links": 43
 },
 {
 "id": "t-47d81f786",
@@ -27837,6 +31317,18 @@
 "links": 41
 },
 {
+"id": "t-bcd06f82a",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «En llamas»?",
+"correcta": "Suzanne Collins",
+"opciones": [
+"Johanna Spyri",
+"Godofredo de Monmouth",
+"Suzanne Collins"
+],
+"links": 43
+},
+{
 "id": "t-4fee6dd4d",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «A Bronx Tale»?",
@@ -27873,18 +31365,6 @@
 "links": 400
 },
 {
-"id": "t-d7bd10041",
-"tema": "Capitales",
-"pregunta": "Monrovia es la capital de… ¿qué país?",
-"correcta": "Liberia",
-"opciones": [
-"Liberia",
-"Comoras",
-"Guinea Ecuatorial"
-],
-"links": 252
-},
-{
 "id": "t-5598f2b4f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Glass»?",
@@ -27895,6 +31375,18 @@
 "Richard Attenborough"
 ],
 "links": 41
+},
+{
+"id": "t-d7bd10041",
+"tema": "Capitales",
+"pregunta": "Monrovia es la capital de… ¿qué país?",
+"correcta": "Liberia",
+"opciones": [
+"Liberia",
+"Comoras",
+"Guinea Ecuatorial"
+],
+"links": 252
 },
 {
 "id": "t-5697d89c9",
@@ -27931,6 +31423,18 @@
 "Wash Westmoreland y Richard Glatzer"
 ],
 "links": 41
+},
+{
+"id": "t-be45ec141",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Escándalo en Bohemia»?",
+"correcta": "Arthur Conan Doyle",
+"opciones": [
+"Marcel Proust",
+"Charles Baudelaire",
+"Arthur Conan Doyle"
+],
+"links": 43
 },
 {
 "id": "t-627cfd740",
@@ -28029,6 +31533,18 @@
 "links": 41
 },
 {
+"id": "t-cb54273da",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Landnámabók»?",
+"correcta": "Ari Thorgilsson",
+"opciones": [
+"Ari Thorgilsson",
+"Visnú Sharma",
+"Luo Guanzhong"
+],
+"links": 43
+},
+{
 "id": "t-c1cd57f9b",
 "tema": "Ciencia",
 "pregunta": "¿Qué elemento químico tiene el símbolo Fr?",
@@ -28112,6 +31628,18 @@
 "Chloé Zhao"
 ],
 "links": 41
+},
+{
+"id": "t-011765d28",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El hombre en el castillo»?",
+"correcta": "Philip K. Dick",
+"opciones": [
+"Jack Kerouac",
+"William Makepeace Thackeray",
+"Philip K. Dick"
+],
+"links": 42
 },
 {
 "id": "t-752424ce4",
@@ -28208,6 +31736,18 @@
 "Yeon Sang-ho"
 ],
 "links": 41
+},
+{
+"id": "t-12db730cf",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El Don apacible»?",
+"correcta": "Mijaíl Shólojov",
+"opciones": [
+"Kurt Vonnegut",
+"Lucrecio",
+"Mijaíl Shólojov"
+],
+"links": 42
 },
 {
 "id": "t-85d9bdf06",
@@ -28319,6 +31859,18 @@
 "links": 30
 },
 {
+"id": "t-1ed8f611d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La silla de plata»?",
+"correcta": "C. S. Lewis",
+"opciones": [
+"Herman Melville",
+"C. S. Lewis",
+"Haruki Murakami"
+],
+"links": 42
+},
+{
 "id": "t-8d03be28b",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Miss Peregrine's Home for Peculiar Children»?",
@@ -28389,6 +31941,18 @@
 "James Franco"
 ],
 "links": 41
+},
+{
+"id": "t-3625362bb",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La princesa y el guisante»?",
+"correcta": "Hans Christian Andersen",
+"opciones": [
+"Hans Christian Andersen",
+"Victor Hugo",
+"Aleksandr Pushkin"
+],
+"links": 42
 },
 {
 "id": "t-9663a97e3",
@@ -28488,6 +32052,18 @@
 "links": 41
 },
 {
+"id": "t-563d9a7d5",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Rubaiyat»?",
+"correcta": "Omar Jayam",
+"opciones": [
+"Ana Frank",
+"Murasaki Shikibu",
+"Omar Jayam"
+],
+"links": 42
+},
+{
 "id": "t-1d260f2af",
 "tema": "Monedas",
 "pregunta": "¿Cuál es la moneda oficial de Santo Tomé y Príncipe?",
@@ -28572,6 +32148,18 @@
 "links": 41
 },
 {
+"id": "t-8b3eb819f",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El capote»?",
+"correcta": "Nikolái Gógol",
+"opciones": [
+"Robert Louis Stevenson",
+"Selma Lagerlöf",
+"Nikolái Gógol"
+],
+"links": 42
+},
+{
 "id": "t-ad3dc8e2e",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Firm»?",
@@ -28644,18 +32232,6 @@
 "links": 41
 },
 {
-"id": "t-f29a58b4c",
-"tema": "Literatura",
-"pregunta": "¿Quién escribió «Romeo y Julieta»?",
-"correcta": "William Shakespeare",
-"opciones": [
-"Charles Dickens",
-"William Shakespeare",
-"Oscar Wilde"
-],
-"links": 400
-},
-{
 "id": "t-b04e1f88b",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Ninotchka»?",
@@ -28678,6 +32254,18 @@
 "Kiwi"
 ],
 "links": 400
+},
+{
+"id": "t-ab5436ae4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La señora Dalloway»?",
+"correcta": "Virginia Woolf",
+"opciones": [
+"Virginia Woolf",
+"Omar Jayam",
+"Geoffrey Chaucer"
+],
+"links": 42
 },
 {
 "id": "t-b1867a705",
@@ -28801,6 +32389,18 @@
 "links": 41
 },
 {
+"id": "t-affe85ffc",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El perfume»?",
+"correcta": "Patrick Süskind",
+"opciones": [
+"John Green",
+"Patrick Süskind",
+"Cao Xueqin"
+],
+"links": 42
+},
+{
 "id": "t-c28339ce4",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Disaster Artist»?",
@@ -28809,6 +32409,18 @@
 "Damián Szifron",
 "James Franco",
 "Dean DeBlois"
+],
+"links": 41
+},
+{
+"id": "t-c560d9c81",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «22 Jump Street»?",
+"correcta": "Phil Lord y Christopher Miller",
+"opciones": [
+"Phil Lord y Christopher Miller",
+"Malcolm D. Lee y Spike Brandt",
+"Glenn Ficarra y John Requa"
 ],
 "links": 41
 },
@@ -28823,18 +32435,6 @@
 "Mauricio"
 ],
 "links": 245
-},
-{
-"id": "t-c560d9c81",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «22 Jump Street»?",
-"correcta": "Phil Lord y Christopher Miller",
-"opciones": [
-"Phil Lord y Christopher Miller",
-"Malcolm D. Lee y Spike Brandt",
-"Glenn Ficarra y John Requa"
-],
-"links": 41
 },
 {
 "id": "t-c7b0881d6",
@@ -28871,6 +32471,18 @@
 "Walter Hill"
 ],
 "links": 41
+},
+{
+"id": "t-c09c1965b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La travesía del Viajero del Alba»?",
+"correcta": "C. S. Lewis",
+"opciones": [
+"C. S. Lewis",
+"Jenofonte de Atenas",
+"Tito Livio"
+],
+"links": 42
 },
 {
 "id": "t-d6e2935b4",
@@ -28956,6 +32568,18 @@
 ],
 "links": 34,
 "voz": "¿Qué elemento químico tiene el símbolo ese, ce?"
+},
+{
+"id": "t-f9473edd6",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Recuerdos de la casa de los muertos»?",
+"correcta": "Fiódor Dostoyevski",
+"opciones": [
+"Fiódor Dostoyevski",
+"Aleksandr Pushkin",
+"Miguel de Cervantes"
+],
+"links": 42
 },
 {
 "id": "t-dccc4f576",
@@ -29066,6 +32690,18 @@
 "links": 41
 },
 {
+"id": "t-08cccb8bc",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Un tranvía llamado Deseo»?",
+"correcta": "Tennessee Williams",
+"opciones": [
+"Edward Gibbon",
+"Tennessee Williams",
+"Jack Kerouac"
+],
+"links": 41
+},
+{
 "id": "t-e890593fc",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Druk»?",
@@ -29138,6 +32774,18 @@
 "links": 41
 },
 {
+"id": "t-476e93d21",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La madre»?",
+"correcta": "Máximo Gorki",
+"opciones": [
+"Marco Aurelio",
+"Charles Baudelaire",
+"Máximo Gorki"
+],
+"links": 41
+},
+{
 "id": "t-f0aafef84",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Zombieland: Double Tap»?",
@@ -29199,18 +32847,6 @@
 "links": 400
 },
 {
-"id": "t-c62929a18",
-"tema": "Curiosidades",
-"pregunta": "¿Cuántos colores tiene el arcoíris tradicional?",
-"correcta": "Siete",
-"opciones": [
-"Seis",
-"Cinco",
-"Siete"
-],
-"links": 400
-},
-{
 "id": "t-f2b616934",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «The Man Who Shot Liberty Valance»?",
@@ -29221,6 +32857,18 @@
 "John Ford"
 ],
 "links": 41
+},
+{
+"id": "t-c62929a18",
+"tema": "Curiosidades",
+"pregunta": "¿Cuántos colores tiene el arcoíris tradicional?",
+"correcta": "Siete",
+"opciones": [
+"Seis",
+"Cinco",
+"Siete"
+],
+"links": 400
 },
 {
 "id": "t-f2ee55ca6",
@@ -29243,6 +32891,18 @@
 "Harold Ramis",
 "Tony Scott",
 "David Lynch"
+],
+"links": 41
+},
+{
+"id": "t-4afd0d50e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Al Muwatta»?",
+"correcta": "Malik ibn Anas",
+"opciones": [
+"Cormac McCarthy",
+"Yevgueni Zamiatin",
+"Malik ibn Anas"
 ],
 "links": 41
 },
@@ -29367,6 +33027,18 @@
 "links": 41
 },
 {
+"id": "t-4e21d0efb",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Danza de dragones»?",
+"correcta": "George R. R. Martin",
+"opciones": [
+"Charles Perrault",
+"Kazuo Ishiguro",
+"George R. R. Martin"
+],
+"links": 41
+},
+{
 "id": "t-0029d952f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Papá está en viaje de negocios»?",
@@ -29450,6 +33122,18 @@
 "Gabriel Axel"
 ],
 "links": 40
+},
+{
+"id": "t-58a909547",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La Celestina»?",
+"correcta": "Fernando de Rojas",
+"opciones": [
+"Ari Thorgilsson",
+"Fernando de Rojas",
+"Santiago de la Vorágine"
+],
+"links": 41
 },
 {
 "id": "t-0f432b886",
@@ -29536,6 +33220,18 @@
 "links": 40
 },
 {
+"id": "t-5d334ae99",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Tormenta de espadas»?",
+"correcta": "George R. R. Martin",
+"opciones": [
+"Charles Perrault",
+"Louisa May Alcott",
+"George R. R. Martin"
+],
+"links": 41
+},
+{
 "id": "t-16280b43e",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «RocknRolla»?",
@@ -29618,6 +33314,18 @@
 "Sam Mendes"
 ],
 "links": 40
+},
+{
+"id": "t-9a8d232c6",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Jabberwocky»?",
+"correcta": "Lewis Carroll",
+"opciones": [
+"Jonathan Swift",
+"Isaac Asimov",
+"Lewis Carroll"
+],
+"links": 41
 },
 {
 "id": "t-1c7d6e2e1",
@@ -29717,6 +33425,18 @@
 "links": 40
 },
 {
+"id": "t-a43089393",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «El ladrón del rayo»?",
+"correcta": "Rick Riordan",
+"opciones": [
+"Christopher Paolini",
+"Rick Riordan",
+"Wu Cheng'en"
+],
+"links": 41
+},
+{
 "id": "t-24cc87741",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Evil Dead II»?",
@@ -29725,6 +33445,18 @@
 "Ang Lee",
 "Martin Scorsese",
 "Sam Raimi"
+],
+"links": 40
+},
+{
+"id": "t-2737027ba",
+"tema": "Cine",
+"pregunta": "¿Quién dirigió la película «Spy Game»?",
+"correcta": "Tony Scott",
+"opciones": [
+"Chris Weitz",
+"Tony Scott",
+"Francis Lawrence"
 ],
 "links": 40
 },
@@ -29739,18 +33471,6 @@
 "Basseterre"
 ],
 "links": 239
-},
-{
-"id": "t-2737027ba",
-"tema": "Cine",
-"pregunta": "¿Quién dirigió la película «Spy Game»?",
-"correcta": "Tony Scott",
-"opciones": [
-"Chris Weitz",
-"Tony Scott",
-"Francis Lawrence"
-],
-"links": 40
 },
 {
 "id": "t-28cec5750",
@@ -29799,6 +33519,18 @@
 "J Blakeson"
 ],
 "links": 40
+},
+{
+"id": "t-b24679109",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «1Q84»?",
+"correcta": "Haruki Murakami",
+"opciones": [
+"Paulo Coelho",
+"Tito Livio",
+"Haruki Murakami"
+],
+"links": 41
 },
 {
 "id": "t-2e2a4e515",
@@ -29958,6 +33690,18 @@
 "links": 40
 },
 {
+"id": "t-d43bf4f61",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Natia-shastra»?",
+"correcta": "Bharata Muni",
+"opciones": [
+"Jesús ben Sirá",
+"Shi Nai'an",
+"Bharata Muni"
+],
+"links": 41
+},
+{
 "id": "t-3527fe039",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Real Steel»?",
@@ -30036,10 +33780,22 @@
 "correcta": "Pierre-Auguste Renoir",
 "opciones": [
 "René Magritte",
-"Pierre-Auguste Renoir",
-"Pieter Brueghel el Viejo"
+"Tiziano",
+"Pierre-Auguste Renoir"
 ],
 "links": 30
+},
+{
+"id": "t-d76c6ba8e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Germania»?",
+"correcta": "Tácito",
+"opciones": [
+"Tácito",
+"Jack London",
+"Henry David Thoreau"
+],
+"links": 41
 },
 {
 "id": "t-3db15f663",
@@ -30136,6 +33892,18 @@
 "Howard Hawks y Paul Helmick"
 ],
 "links": 40
+},
+{
+"id": "t-e59b2ff18",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Finnegans Wake»?",
+"correcta": "James Joyce",
+"opciones": [
+"James Joyce",
+"Moisés",
+"Agustín de Hipona"
+],
+"links": 41
 },
 {
 "id": "t-9af2044a0",
@@ -30235,6 +34003,18 @@
 "links": 40
 },
 {
+"id": "t-ee2de8260",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Ecce homo. Cómo se llega a ser lo que se es»?",
+"correcta": "Friedrich Nietzsche",
+"opciones": [
+"Fiódor Dostoyevski",
+"Friedrich Nietzsche",
+"Virgilio"
+],
+"links": 41
+},
+{
 "id": "t-5449eb28c",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Pierrot el loco»?",
@@ -30303,6 +34083,18 @@
 "Peter Hyams",
 "Dean Parisot",
 "Eli Roth"
+],
+"links": 40
+},
+{
+"id": "t-0154f29ac",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Primero vinieron ...»?",
+"correcta": "Martin Niemöller",
+"opciones": [
+"Dr. Seuss",
+"Malik ibn Anas",
+"Martin Niemöller"
 ],
 "links": 40
 },
@@ -30428,6 +34220,18 @@
 "links": 40
 },
 {
+"id": "t-08e8608e4",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La liga de los pelirrojos»?",
+"correcta": "Arthur Conan Doyle",
+"opciones": [
+"Arthur Conan Doyle",
+"Máximo Gorki",
+"Baruch Spinoza"
+],
+"links": 40
+},
+{
 "id": "t-7441c334a",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Elizabethtown»?",
@@ -30512,6 +34316,18 @@
 "links": 40
 },
 {
+"id": "t-1095fef84",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Flores para Algernon»?",
+"correcta": "Daniel Keyes",
+"opciones": [
+"Santiago de la Vorágine",
+"Daniel Keyes",
+"Gastón Leroux"
+],
+"links": 40
+},
+{
 "id": "t-7c7f4fa6f",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Viridiana»?",
@@ -30580,6 +34396,18 @@
 "Roger Kumble",
 "David R. Ellis",
 "Jason Moore"
+],
+"links": 40
+},
+{
+"id": "t-15fc0371b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Las minas del rey Salomón»?",
+"correcta": "H. Rider Haggard",
+"opciones": [
+"Michael Ende",
+"Godofredo de Monmouth",
+"H. Rider Haggard"
 ],
 "links": 40
 },
@@ -30693,6 +34521,18 @@
 "links": 40
 },
 {
+"id": "t-255bf5a7b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Los papeles póstumos del Club Pickwick»?",
+"correcta": "Charles Dickens",
+"opciones": [
+"Virgilio",
+"Charles Dickens",
+"Franz Kafka"
+],
+"links": 40
+},
+{
 "id": "t-aa7c74932",
 "tema": "Arte",
 "pregunta": "¿Quién pintó «La muerte de Sardanápalo»?",
@@ -30705,18 +34545,6 @@
 "links": 30
 },
 {
-"id": "t-a9aa04607",
-"tema": "Capitales",
-"pregunta": "Apia es la capital de… ¿qué país?",
-"correcta": "Samoa",
-"opciones": [
-"Estados Federados de Micronesia",
-"Samoa",
-"Australia"
-],
-"links": 224
-},
-{
 "id": "t-86a990863",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «New York, New York»?",
@@ -30727,6 +34555,18 @@
 "Martin Scorsese"
 ],
 "links": 40
+},
+{
+"id": "t-a9aa04607",
+"tema": "Capitales",
+"pregunta": "Apia es la capital de… ¿qué país?",
+"correcta": "Samoa",
+"opciones": [
+"Estados Federados de Micronesia",
+"Samoa",
+"Australia"
+],
+"links": 224
 },
 {
 "id": "t-886c73ef3",
@@ -30773,6 +34613,18 @@
 "Frank Borzage",
 "Hal Needham",
 "Jonathan Kaplan"
+],
+"links": 40
+},
+{
+"id": "t-38edab7d9",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Biblioteca mitológica»?",
+"correcta": "Seudo-Apolodoro",
+"opciones": [
+"Turoldo",
+"Anónimo",
+"Seudo-Apolodoro"
 ],
 "links": 40
 },
@@ -30858,6 +34710,18 @@
 "Paul King",
 "Robert Altman",
 "Brad Peyton"
+],
+"links": 40
+},
+{
+"id": "t-3b026ec6c",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Argonáuticas»?",
+"correcta": "Apolonio de Rodas",
+"opciones": [
+"Wu Cheng'en",
+"Apolonio de Rodas",
+"Godofredo de Monmouth"
 ],
 "links": 40
 },
@@ -30954,6 +34818,18 @@
 "Bo Welch",
 "Gil Kenan",
 "Yōjirō Takita"
+],
+"links": 40
+},
+{
+"id": "t-44a8f4874",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La gaya ciencia»?",
+"correcta": "Friedrich Nietzsche",
+"opciones": [
+"Hans Christian Andersen",
+"Homero",
+"Friedrich Nietzsche"
 ],
 "links": 40
 },
@@ -31067,6 +34943,18 @@
 "voz": "¿Qué elemento químico tiene el símbolo i, erre?"
 },
 {
+"id": "t-74462aff9",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Festín de cuervos»?",
+"correcta": "George R. R. Martin",
+"opciones": [
+"William Golding",
+"George R. R. Martin",
+"Kazuo Ishiguro"
+],
+"links": 40
+},
+{
 "id": "t-b5888f559",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Philomena»?",
@@ -31135,6 +35023,18 @@
 "Ruggero Deodato",
 "Carl Theodor Dreyer",
 "Federico Álvarez"
+],
+"links": 40
+},
+{
+"id": "t-7ab6f3b85",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La zorra y las uvas»?",
+"correcta": "Esopo",
+"opciones": [
+"Esopo",
+"Hermann Hesse",
+"Virginia Woolf"
 ],
 "links": 40
 },
@@ -31235,6 +35135,18 @@
 "links": 40
 },
 {
+"id": "t-7d134945b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Diario de una camarera»?",
+"correcta": "Octave Mirbeau",
+"opciones": [
+"Hermann Hesse",
+"Octave Mirbeau",
+"Thomas Mann"
+],
+"links": 40
+},
+{
 "id": "t-f44e932c4",
 "tema": "Capitales",
 "pregunta": "Puerto España es la capital de… ¿qué país?",
@@ -31320,6 +35232,18 @@
 "links": 40
 },
 {
+"id": "t-882cb467d",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La última batalla»?",
+"correcta": "C. S. Lewis",
+"opciones": [
+"C. S. Lewis",
+"Salman Rushdie",
+"Tito Livio"
+],
+"links": 40
+},
+{
 "id": "t-cf0e8b037",
 "tema": "Cine",
 "pregunta": "¿Quién dirigió la película «Los niños del Brasil»?",
@@ -31400,6 +35324,18 @@
 "Frank Borzage",
 "Kevin Donovan",
 "Luc Jacquet"
+],
+"links": 40
+},
+{
+"id": "t-a765a452b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Me llamo Rojo»?",
+"correcta": "Orhan Pamuk",
+"opciones": [
+"Orhan Pamuk",
+"Claudio Ptolomeo",
+"Stendhal"
 ],
 "links": 40
 },
@@ -31513,6 +35449,18 @@
 "links": 40
 },
 {
+"id": "t-ad8359187",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «La carretera»?",
+"correcta": "Cormac McCarthy",
+"opciones": [
+"Lyman Frank Baum",
+"Lucy Maud Montgomery",
+"Cormac McCarthy"
+],
+"links": 40
+},
+{
 "id": "t-327bb5779",
 "tema": "Capitales",
 "pregunta": "Kingstown es la capital de… ¿qué país?",
@@ -31597,16 +35545,16 @@
 "links": 40
 },
 {
-"id": "t-e6669f20e",
-"tema": "Capitales",
-"pregunta": "Majuro es la capital de… ¿qué país?",
-"correcta": "Islas Marshall",
+"id": "t-b585d1ea5",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Lo que queda del día»?",
+"correcta": "Kazuo Ishiguro",
 "opciones": [
-"Nueva Zelanda",
-"Tonga",
-"Islas Marshall"
+"Nathaniel Hawthorne",
+"Kazuo Ishiguro",
+"Arthur Miller"
 ],
-"links": 198
+"links": 40
 },
 {
 "id": "t-ea1b24e30",
@@ -31619,6 +35567,18 @@
 "David Slade"
 ],
 "links": 40
+},
+{
+"id": "t-e6669f20e",
+"tema": "Capitales",
+"pregunta": "Majuro es la capital de… ¿qué país?",
+"correcta": "Islas Marshall",
+"opciones": [
+"Nueva Zelanda",
+"Tonga",
+"Islas Marshall"
+],
+"links": 198
 },
 {
 "id": "t-ea478be4a",
@@ -31689,6 +35649,18 @@
 "Juan Antonio Bayona",
 "Alexander Payne",
 "Werner Herzog"
+],
+"links": 40
+},
+{
+"id": "t-ed3221e8b",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Lord Jim»?",
+"correcta": "Joseph Conrad",
+"opciones": [
+"José Saramago",
+"Mary Shelley",
+"Joseph Conrad"
 ],
 "links": 40
 },
@@ -31786,6 +35758,18 @@
 "Bo Welch",
 "Dexter Fletcher",
 "Dean Devlin"
+],
+"links": 40
+},
+{
+"id": "t-f88b5025e",
+"tema": "Literatura",
+"pregunta": "¿Quién escribió «Jin Ping Mei»?",
+"correcta": "Lanling Xiaoxiao Sheng",
+"opciones": [
+"Jesús ben Sirá",
+"Hitler",
+"Lanling Xiaoxiao Sheng"
 ],
 "links": 40
 },
