@@ -173,12 +173,16 @@ ISLAS = set()  # se llena en de_lugares: islas fuera (territorios como Guam conf
 
 
 def de_lugares(filas, paises, cont_de):
-    ISLAS.update(f["x"] for f in filas if f.get("c") == "Q23442")
+    # Islas, cordilleras, desiertos, ríos y lagos fuera: suelen cruzar fronteras aunque Wikidata anote un solo país
+    # («Cordillera del Cáucaso» → Rusia) o ser territorios (Guam).
+    ISLAS.update(f["x"] for f in filas if f.get("c") in {"Q23442", "Q46831", "Q8514", "Q4022", "Q23397"})
     ls = [x for x in agrupa(filas, "pl") if len(x["pl"]) == 1]
     salida = []
     for x in ls:
         p = next(iter(x["pl"]))
         t = may(limpio(x["nombre"]))
+        if re.search(r"concentración|exterminio|masacre|genocidio|memorial", t, re.I):  # no van en un juego
+            continue
         if x["x"] in ISLAS or p not in paises or revela(t, p) or revela(p, t):
             continue
         pool = [n for n in paises if cont_de.get(n) == cont_de.get(p)] or paises
