@@ -6,6 +6,7 @@ proteína × verdura, y cada tantos días un agua fresca sin azúcar añadida. N
 import hashlib
 
 from comun import aprobaciones, dia, leer_json, numeros_para_voz
+from dibujos import COCINA, uno
 
 CATALOGO = "catalogos/delicias.json"
 
@@ -75,13 +76,16 @@ def guion(fecha, id_, cat=None):
     voz = numeros_para_voz
     ing_vista = [i.replace("1.5 litros", "1½ litros") for i in ingredientes]
     ing_voz = [i.replace("1.5 litros", "litro y medio") for i in ingredientes]
+    dib_ing = [uno(i, COCINA, "leaf") for i in ingredientes]
+    portada = list(dict.fromkeys(dib_ing[:3] + ["chef-hat", "bowl-spoon"]))[:3]
+    dib_pasos = [uno(p, COCINA, "chef-hat") for p in pasos]
     escenas = [
-        {"tipo": "portada", "etiqueta": etiqueta, "titulo": nombre, "sub": f"Rinde {rinde}",
+        {"tipo": "portada", "etiqueta": etiqueta, "titulo": nombre, "sub": f"Rinde {rinde}", "dibujos": portada,
          "voz": voz(f"Hoy preparamos {nombre[:1].lower() + nombre[1:]}. ‖ Rinde {rinde.replace('1.5 litros', 'litro y medio')}.")},
-        {"tipo": "lista", "titulo": "Ingredientes", "items": ing_vista, "voz": voz("Necesitas: " + ", ".join(ing_voz[:-1]) + " y " + ing_voz[-1] + "."), "respiro": 0.8},
-        {"tipo": "pasos", "titulo": "Preparación", "inicio": 1, "items": pasos[:2], "voz": voz(" ‖ ".join(pasos[:2]))},
-        {"tipo": "pasos", "titulo": "Preparación", "inicio": 3, "items": pasos[2:], "voz": voz(" ‖ ".join(pasos[2:]))},
-        {"tipo": "texto", "etiqueta": "Tip", "texto": consejo, "voz": voz(f"Un tip: {consejo}")},
+        {"tipo": "lista", "titulo": "Ingredientes", "items": ing_vista, "dibujos": dib_ing, "voz": voz("Necesitas: " + ", ".join(ing_voz[:-1]) + " y " + ing_voz[-1] + "."), "respiro": 0.8},
+        {"tipo": "pasos", "titulo": "Preparación", "inicio": 1, "items": pasos[:2], "dibujos": dib_pasos[:2], "voz": voz(" ‖ ".join(pasos[:2]))},
+        {"tipo": "pasos", "titulo": "Preparación", "inicio": 3, "items": pasos[2:], "dibujos": dib_pasos[2:], "voz": voz(" ‖ ".join(pasos[2:]))},
+        {"tipo": "texto", "etiqueta": "Tip", "texto": consejo, "dibujo": "bulb", "voz": voz(f"Un tip: {consejo}")},
         {"tipo": "cierre", "titulo": "¿Lo vas a preparar?", "cta": ["💬 Cuéntanos cómo te quedó", "🔔 Suscríbete"],
          "voz": "Si lo preparas, cuéntanos cómo te quedó. Mañana, otra receta.", "respiro": 1.2},
     ]

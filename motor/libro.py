@@ -3,6 +3,7 @@
 Los resúmenes están escritos a mano en catalogos/libro.json y se aprueban en la Mesa de aprobación.
 """
 from comun import aprobaciones, dia, leer_json, numeros_para_voz
+from dibujos import GENERO, LIBRO, iconos, uno
 
 CATALOGO = "catalogos/libro.json"
 GANCHOS = ["Este libro en menos de un minuto", "Si solo vas a leer un resumen hoy, que sea este", "Un libro que vale la pena conocer"]
@@ -15,6 +16,15 @@ def disponibles(cat=None):
     return [b for b in vivos if dec.get(b["id"]) == "aprobado"] + [b for b in vivos if dec.get(b["id"]) != "aprobado"]
 
 
+def dibujos_ideas(ideas):
+    """Un boceto distinto por idea: el que sugiera su texto o, si no hay, uno genérico que no se repita."""
+    salida = []
+    for i in ideas:
+        opciones = iconos(i, LIBRO, 6) + ["bulb", "star", "feather", "heart", "compass"]
+        salida.append(next(x for x in opciones if x not in salida))
+    return salida
+
+
 def fecha_de(b):
     return b.get("fecha") or str(b["anio"]), b.get("fecha_voz") or numeros_para_voz(str(b["anio"]))
 
@@ -24,11 +34,16 @@ def guion(fecha, b):
     f_txt, f_voz = fecha_de(b)
     gancho = GANCHOS[d.toordinal() % len(GANCHOS)]
     de = "de autor anónimo" if b["autor"] == "Anónimo" else f"de {b['autor']}"
+    hallados = iconos(b["resumen"], LIBRO, 6)
+    portada = hallados[:3]
+    if len(portada) < 3:
+        portada += [i for i in [uno(b["genero"], GENERO, "book"), "books", "feather"] if i not in portada][:3 - len(portada)]
+    resumen = hallados[3:6] or portada
     escenas = [
-        {"tipo": "portada", "etiqueta": "Libro del día", "titulo": b["titulo"], "sub": f"{b['autor']} · {f_txt}",
+        {"tipo": "portada", "etiqueta": "Libro del día", "titulo": b["titulo"], "sub": f"{b['autor']} · {f_txt}", "dibujos": portada,
          "voz": numeros_para_voz(f"{gancho}: ‖ {b['titulo']}, {de}.")},
-        {"tipo": "texto", "etiqueta": "De qué trata", "texto": b["resumen"], "voz": numeros_para_voz(b["resumen"]), "respiro": 0.8},
-        {"tipo": "lista", "titulo": "3 ideas para llevarte", "items": b["ideas"],
+        {"tipo": "texto", "etiqueta": "De qué trata", "texto": b["resumen"], "dibujos": resumen, "voz": numeros_para_voz(b["resumen"]), "respiro": 0.8},
+        {"tipo": "lista", "titulo": "3 ideas para llevarte", "items": b["ideas"], "dibujos": dibujos_ideas(b["ideas"]),
          "voz": numeros_para_voz("Tres ideas para llevarte: ‖ " + " ‖ ".join(b["ideas"])), "respiro": 0.8},
         {"tipo": "ficha", "titulo": "Ficha", "datos": [["Autor", b["autor"]], ["Publicado", f_txt], ["País", b["pais"]], ["Género", b["genero"]]],
          "voz": (f"Es de {f_voz}." if b.get("fecha_voz") else f"Se publicó en {f_voz}.") + (f" Origen: {b['pais']}." if b["pais"] else "")},

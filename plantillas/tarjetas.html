@@ -74,16 +74,33 @@
   .opciones div.bien b { background: var(--fondo); color: var(--acento); }
   .t-pregunta .centro, .t-respuesta .centro { align-items: center; text-align: center; justify-content: center !important; padding-top: 0 !important; gap: 40px !important; }
   .t-pregunta .pill, .t-respuesta .pill { align-self: center; }
+  /* Bocetos: íconos de línea (plantillas/iconos.js) que se dibujan trazo a trazo con textura de lápiz. */
+  svg.boceto { fill: none; stroke: var(--acento); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; filter: url(#lapiz); overflow: visible; }
+  .dibujos { display: flex; gap: 60px; justify-content: center; }
+  .dibujos svg.boceto { width: 190px; height: 190px; }
+  .t-portada.con-dib .logo-grande { width: 280px; height: 280px; }
+  ul.lista li.con-dib { align-items: center; }
+  ul.lista li.con-dib::before { display: none; }
+  ul.lista li.con-dib svg.boceto { flex: none; width: 1.8em; height: 1.8em; }
+  ol.pasos li.con-dib { grid-template-columns: 96px 1fr 120px; }
+  ol.pasos li.con-dib svg.boceto { width: 120px; height: 120px; }
+  .tarjeta svg.boceto.arriba { width: 150px; height: 150px; align-self: center; }
   .pie { position: relative; display: flex; justify-content: center; gap: 16px; }
   .pie i { width: 18px; height: 18px; border-radius: 50%; background: color-mix(in srgb, var(--tinta) 25%, transparent); }
   .pie i.si { background: var(--acento); width: 54px; border-radius: 9px; }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lapiz" x="-10%" y="-10%" width="120%" height="120%">
+  <feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="0.55"/></filter></svg>
 <div class="lienzo" id="lienzo"></div>
+<script src="iconos.js"></script>
 <script>
   const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-  let dur = 5, animados = [], fuentesListas = false, reloj = null;
+  let dur = 5, animados = [], fuentesListas = false, reloj = null, bocetos = [];
+  const ICONOS_ = () => window.ICONOS || {};
+  // Un boceto: data-a = momento en que aparece (igual que el resto); se dibuja trazo a trazo en ~1 s.
+  const boceto = (nombre, a, clase = "") => ICONOS_()[nombre] ? `<svg class="boceto ${clase}" data-b="${a}" viewBox="0 0 24 24">${ICONOS_()[nombre]}</svg>` : "";
   function cargarFuentes(base) {
     if (fuentesListas) return; fuentesListas = true;
     const st = document.createElement("style");
@@ -105,17 +122,23 @@
       const nivel = e.nivel ? `<div class="nivel" data-a="4">${[1, 2, 3, 4, 5].map((k) => `<span class="${k <= e.nivel ? "si" : ""}">🌶️</span>`).join("")}</div>` : "";
       cuerpo = `<img class="logo-grande" data-a="1" src="${m.logo}"><span class="pill" data-a="2">${esc(e.etiqueta)}</span>
         <div class="titulo" data-a="3" style="font-size:${tam(e.titulo, [[24, 120], [40, 100], [60, 84], [90, 70], [999, 58]])}px">${esc(e.titulo)}</div>
-        ${e.sub ? `<div class="sub" data-a="4">${esc(e.sub)}</div>` : ""}${nivel}`;
+        ${e.sub ? `<div class="sub" data-a="4">${esc(e.sub)}</div>` : ""}${nivel}
+        ${(e.dibujos || []).length ? `<div class="dibujos">${e.dibujos.slice(0, 3).map((d, k) => boceto(d, 5 + k)).join("")}</div>` : ""}`;
     } else if (e.tipo === "lista") {
       const fs = items.length > 6 ? 40 : 46;
-      cuerpo = `<h2 data-a="1">${esc(e.titulo)}</h2><ul class="lista">${items.map((x, k) => `<li data-a="${k + 2}" style="font-size:${fs}px">${esc(x)}</li>`).join("")}</ul>`;
+      const pares = (e.items || []).map((x, k) => [x, (e.dibujos || [])[k]]).filter(([x]) => x != null && String(x).trim() !== "");
+      cuerpo = `<h2 data-a="1">${esc(e.titulo)}</h2><ul class="lista">${pares.map(([x, d], k) => { const b = d ? boceto(d, k + 2) : "";
+        return `<li data-a="${k + 2}" class="${b ? "con-dib" : ""}" style="font-size:${fs}px">${b}<span>${esc(x)}</span></li>`; }).join("")}</ul>`;
     } else if (e.tipo === "pasos") {
       const largo = items.join("").length, fs = largo > 330 ? 38 : largo > 240 ? 42 : 46;
-      cuerpo = `<h2 data-a="1">${esc(e.titulo)}</h2><ol class="pasos">${items.map((x, k) => `<li data-a="${k + 2}" style="font-size:${fs}px"><b>${(e.inicio || 1) + k}</b><span>${esc(x)}</span></li>`).join("")}</ol>`;
+      const pares = (e.items || []).map((x, k) => [x, (e.dibujos || [])[k]]).filter(([x]) => x != null && String(x).trim() !== "");
+      cuerpo = `<h2 data-a="1">${esc(e.titulo)}</h2><ol class="pasos">${pares.map(([x, d], k) => { const b = d ? boceto(d, k + 2) : "";
+        return `<li data-a="${k + 2}" class="${b ? "con-dib" : ""}" style="font-size:${fs}px"><b>${(e.inicio || 1) + k}</b><span>${esc(x)}</span>${b}</li>`; }).join("")}</ol>`;
     } else if (e.tipo === "texto") {
-      cuerpo = `${e.etiqueta ? `<span class="pill" data-a="1">${esc(e.etiqueta)}</span>` : ""}<div class="tarjeta" data-a="2">
+      cuerpo = `${e.etiqueta ? `<span class="pill" data-a="1">${esc(e.etiqueta)}</span>` : ""}<div class="tarjeta" data-a="2">${e.dibujo ? boceto(e.dibujo, 2, "arriba") : ""}
         <div class="grande" style="font-size:${tam(e.texto, [[60, 76], [120, 64], [200, 54], [999, 46]])}px">${esc(e.texto)}</div>
-        ${e.pie ? `<div class="pie-t">${esc(e.pie)}</div>` : ""}</div>`;
+        ${e.pie ? `<div class="pie-t">${esc(e.pie)}</div>` : ""}</div>
+        ${(e.dibujos || []).length ? `<div class="dibujos">${e.dibujos.slice(0, 3).map((d, k) => boceto(d, 3 + k)).join("")}</div>` : ""}`;
     } else if (e.tipo === "pista") {
       reloj = { desde: e.cuenta || 0 };
       cuerpo = `<span class="pill" data-a="1">${esc(e.etiqueta)}</span>
@@ -152,9 +175,12 @@
       : `<div class="cabeza"><img src="${m.logo}"><div><div class="nombre">${esc(m.canal)}</div><div class="handle">${esc(m.handle)}</div></div></div>`;
     const pie = `<div class="pie">${Array.from({ length: n }, (_, k) => `<i class="${k === i ? "si" : ""}"></i>`).join("")}</div>`;
     const lz = document.getElementById("lienzo");
-    lz.className = `lienzo v${v} e-${estilo} t-${e.tipo}`;
+    lz.className = `lienzo v${v} e-${estilo} t-${e.tipo}${(e.dibujos || []).some(Boolean) ? " con-dib" : ""}`;
     lz.innerHTML = `<div class="adorno"></div>${cabeza}<div class="centro">${cuerpo}</div>${pie}`;
     animados = [...document.querySelectorAll("[data-a]")];
+    bocetos = [...document.querySelectorAll("svg.boceto")].map((el) => ({ a: Number(el.dataset.b) || 1,
+      trazos: [...el.querySelectorAll("path, circle, line, rect, polyline, polygon, ellipse")].map((t) => {
+        const L = Math.max(1, t.getTotalLength()); t.style.strokeDasharray = `${L} ${L}`; return { t, L }; }) }));
     window.aTiempo(0);
   };
   const suave = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3));
@@ -164,6 +190,11 @@
       const ini = 0.15 + (Number(el.dataset.a) - 1) * paso;
       const k = suave((t - ini) / 0.45);
       el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * 46}px)`;
+    }
+    for (const b of bocetos) {               // cada trazo empieza un poco después del anterior: parece dibujado a mano
+      const ini = 0.15 + (b.a - 1) * paso, n = b.trazos.length;
+      b.trazos.forEach(({ t: tr, L }, j) => { const k = suave((t - ini - (j / n) * 0.7) / Math.max(0.25, 1.1 / n));
+        tr.style.strokeDashoffset = String(L * (1 - k)); });
     }
     if (reloj && reloj.desde) {
       const ini = Math.max(0, dur - reloj.desde - (Number(window.__tras) || 0)), resta = Math.min(reloj.desde, Math.max(0, reloj.desde - (t - ini))), arco = document.getElementById("arco"), n = document.getElementById("cuenta");
