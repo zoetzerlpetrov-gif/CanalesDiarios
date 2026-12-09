@@ -35,6 +35,15 @@ GitHub a veces arranca los flujos programados con retraso, así que el video pue
 
 Las pruebas `test_*_diez_años_sin_repetir` fallan si un cambio deja a un canal con menos de 3,653 días.
 
+## Bocetos animados
+
+Libro, Delicias y Al Chile muestran íconos de línea que se dibujan trazo a trazo, con una textura ligera de lápiz:
+en la portada, junto a cada ingrediente, en cada paso y en las ideas del libro.
+
+- Los íconos son de [Tabler Icons](https://tabler.io/icons) (licencia MIT, `plantillas/LICENCIA-tabler-icons.txt`) y están en `plantillas/iconos.js`.
+- `motor/dibujos.py` elige el ícono con reglas fijas de palabras clave (por ejemplo «licúa» → licuadora, «chile» → chile). No se usa IA.
+- Para agregar íconos: añade la regla en `motor/dibujos.py` y vuelve a correr `herramientas/construir_iconos.py` con la carpeta `icons/outline` del paquete `@tabler/icons`.
+
 ## Aprobar el contenido
 
 1. Abre la página **Mesa de aprobación** (enlace en la conversación con Claude). Aprueba con **A**, rechaza con **R**, salta con **→**.

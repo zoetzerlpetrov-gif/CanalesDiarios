@@ -6,6 +6,7 @@ Cada receta se arma con reglas fijas a partir de catalogos/alchile.json: uno o d
 import hashlib
 
 from comun import aprobaciones, dia, leer_json, numeros_para_voz
+from dibujos import COCINA, uno
 
 CATALOGO = "catalogos/alchile.json"
 PICOR = ["", "suave", "bajo", "medio", "alto", "muy alto"]
@@ -90,17 +91,20 @@ def guion(fecha, id_, cat=None):
     acompana = base["acompana"][k % len(base["acompana"])]
     sabor = chiles[0]["sabor"] if len(chiles) == 1 else f"el {chiles[0]['nombre']} da un sabor {chiles[0]['sabor']} y el {chiles[1]['nombre']}, {chiles[1]['sabor']}"
     mitad = (len(pasos) + 1) // 2
+    dib_ing = [uno(i, COCINA, "leaf") for i in ingredientes]
+    dib_pasos = [uno(p, COCINA, "bowl-spoon") for p in pasos]
+    portada = ["pepper", uno(" ".join(base["ingredientes"]), COCINA, "leaf"), "flame" if "flame" in dib_pasos else "blender"]
     voz = numeros_para_voz
     escenas = [
-        {"tipo": "portada", "etiqueta": "Salsa del día", "titulo": nombre, "sub": f"Picor {picor} de 5 · {PICOR[picor]}", "nivel": picor,
+        {"tipo": "portada", "etiqueta": "Salsa del día", "titulo": nombre, "sub": f"Picor {picor} de 5 · {PICOR[picor]}", "nivel": picor, "dibujos": portada,
          "voz": voz(f"Hoy hacemos {nombre[:1].lower() + nombre[1:]}. ‖ Picor {PICOR[picor]}: " + (f"un sabor {sabor}." if len(chiles) == 1 else f"{sabor}."))},
-        {"tipo": "lista", "titulo": "Necesitas", "items": ingredientes,
+        {"tipo": "lista", "titulo": "Necesitas", "items": ingredientes, "dibujos": dib_ing,
          "voz": voz("Necesitas: " + ", ".join(i for i in ingredientes if i != "sal al gusto") + " y sal al gusto."), "respiro": 0.8},
-        {"tipo": "pasos", "titulo": "Preparación", "inicio": 1, "items": pasos[:mitad],
+        {"tipo": "pasos", "titulo": "Preparación", "inicio": 1, "items": pasos[:mitad], "dibujos": dib_pasos[:mitad],
          "voz": voz(" ‖ ".join(pasos[:mitad])), "respiro": 0.6},
-        {"tipo": "pasos", "titulo": "Preparación", "inicio": mitad + 1, "items": pasos[mitad:],
+        {"tipo": "pasos", "titulo": "Preparación", "inicio": mitad + 1, "items": pasos[mitad:], "dibujos": dib_pasos[mitad:],
          "voz": voz(" ‖ ".join(pasos[mitad:])), "respiro": 0.6},
-        {"tipo": "texto", "etiqueta": "Tip", "texto": consejo, "pie": f"Va muy bien con {acompana}",
+        {"tipo": "texto", "etiqueta": "Tip", "texto": consejo, "pie": f"Va muy bien con {acompana}", "dibujo": "bulb",
          "voz": voz(f"Un tip: {consejo} ‖ Y va muy bien con {acompana}.")},
         {"tipo": "cierre", "titulo": "¿Ya la probaste?", "cta": ["🌶️ Dinos qué tanto picó", "🔔 Suscríbete"],
          "voz": "Si la haces, cuéntanos en los comentarios qué tanto te picó. Mañana, otra salsa.", "respiro": 1.2},

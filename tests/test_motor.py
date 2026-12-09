@@ -267,3 +267,23 @@ def test_aprobacion_automatica():
     dec = comun.aprobaciones("libro")
     assert dec.get("id-que-no-existe") == "aprobado"
     assert len(libro.disponibles()) == len(cat("libro")["libros"])
+
+
+def test_bocetos_existen_en_iconos_js():
+    import json as _j
+    import re as _re
+    import alchile
+    import delicias
+    import dibujos
+    js = open(os.path.join(RAIZ, "plantillas", "iconos.js"), encoding="utf-8").read()
+    disponibles = set(_j.loads(_re.search(r"window\.ICONOS = (\{.*\});", js, _re.S).group(1)))
+    assert set(dibujos.todos_los_nombres()) <= disponibles
+    guiones = [libro.guion("2026-12-10", b) for b in cat("libro")["libros"]]
+    guiones += [delicias.guion("2026-12-10", i) for i in delicias.combinaciones()[:40]]
+    guiones += [alchile.guion("2026-12-10", i) for i in alchile.combinaciones()[:40]]
+    for g in guiones:
+        for e in g["escenas"]:
+            usados = list(e.get("dibujos") or []) + ([e["dibujo"]] if e.get("dibujo") else [])
+            assert all(u in disponibles for u in usados), (g["id"], usados)
+            if e["tipo"] in ("lista", "pasos") and e.get("dibujos"):
+                assert len(e["dibujos"]) == len(e["items"]), g["id"]
