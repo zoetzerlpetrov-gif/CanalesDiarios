@@ -99,12 +99,21 @@ def siguiente(ids, usados):
     return next(i for i in ids if veces.get(i, 0) == minimo)
 
 
+class _AprobadoPorOmision(dict):
+    """Con "_automatica": true, todo lo que no tiene decisión cuenta como aprobado; lo rechazado sigue fuera."""
+
+    def get(self, k, default=None):
+        return super().get(k, "aprobado")
+
+
 def aprobaciones(clave):
     """Decisiones de la página de aprobación: {id: "aprobado" | "rechazado"} (catalogos/aprobaciones.json)."""
     try:
-        return leer_json("catalogos/aprobaciones.json").get(clave, {})
+        todo = leer_json("catalogos/aprobaciones.json")
     except FileNotFoundError:
         return {}
+    dec = todo.get(clave, {})
+    return _AprobadoPorOmision(dec) if todo.get("_automatica") else dec
 
 
 # ---------------------------------------------------------------- números en palabras (para la voz)
