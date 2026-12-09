@@ -39,6 +39,7 @@ Las pruebas `test_*_diez_años_sin_repetir` fallan si un cambio deja a un canal 
 
 1. Abre la página **Mesa de aprobación** (enlace en la conversación con Claude). Aprueba con **A**, rechaza con **R**, salta con **→**.
 2. Cuando quieras, pide a Claude «pasa mis aprobaciones». Claude lee tus decisiones y actualiza `catalogos/aprobaciones.json` con `herramientas/sincronizar_aprobaciones.py`.
+3. **Aprobación automática** (activa desde el 2026-12-09): con `"_automatica": true` en `catalogos/aprobaciones.json`, todo lo que no tenga decisión cuenta como aprobado. Lo que rechaces en la Mesa sigue sin salir nunca. Para volver a la revisión manual, cambia ese valor a `false`.
 
 Para regenerar los catálogos grandes:
 

@@ -260,3 +260,10 @@ def test_revision_diaria_lee_el_historial():
     assert set(filas) == {k for k, c in comun.config()["canales"].items() if c.get("activo")}
     assert filas["reloj"]["ok"] and filas["reloj"]["video"] == "DK0OilwJqWU"
     assert not revisar_dia.estado("1999-01-01")[0]["ok"]
+
+
+def test_aprobacion_automatica():
+    import comun
+    dec = comun.aprobaciones("libro")
+    assert dec.get("id-que-no-existe") == "aprobado"
+    assert len(libro.disponibles()) == len(cat("libro")["libros"])
