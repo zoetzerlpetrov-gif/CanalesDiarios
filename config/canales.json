@@ -72,7 +72,8 @@
      "gris": "#664e4b",
      "acento": "#97482f"
     }
-   ]
+   ],
+   "pinturas": true
   },
   "reloj": {
    "activo": true,
@@ -144,7 +145,8 @@
      "gris": "#d8b3c8",
      "acento": "#ff9ec7"
     }
-   ]
+   ],
+   "pinturas": true
   },
   "adivina": {
    "activo": true,

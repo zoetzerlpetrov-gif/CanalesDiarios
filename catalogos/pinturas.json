@@ -1,0 +1,2125 @@
+{
+ "_nota": "Generado con herramientas/descargar_pinturas.py. Pinturas de dominio público del Art Institute of Chicago (datos CC0). Imagen: https://www.artic.edu/iiif/2/<imagen>/full/843,/0/default.jpg",
+ "pinturas": [
+  {
+   "id": "aic-100191",
+   "titulo": "Stack of Wheat (Thaw, Sunset)",
+   "autor": "Claude Monet",
+   "fecha": "1890–91",
+   "imagen": "8bd40b36-43ea-8b02-d76a-b325962b86db",
+   "ancho": 5922,
+   "alto": 4122,
+   "origen": "https://www.artic.edu/artworks/100191"
+  },
+  {
+   "id": "aic-100489",
+   "titulo": "The Coast of Labrador",
+   "autor": "William Bradford",
+   "fecha": "1866",
+   "imagen": "4c5abec2-d94f-9afa-b689-de4dc93791f2",
+   "ancho": 3000,
+   "alto": 1891,
+   "origen": "https://www.artic.edu/artworks/100489"
+  },
+  {
+   "id": "aic-100829",
+   "titulo": "Magnolias on Light Blue Velvet Cloth",
+   "autor": "Martin Johnson Heade",
+   "fecha": "1885–95",
+   "imagen": "0729fbba-51e3-a2d7-6d4d-61c2be62af3f",
+   "ancho": 10004,
+   "alto": 6148,
+   "origen": "https://www.artic.edu/artworks/100829"
+  },
+  {
+   "id": "aic-105462",
+   "titulo": "The Little Pond, Appledore",
+   "autor": "Childe Hassam",
+   "fecha": "1890",
+   "imagen": "b4ee4891-5d7b-11ad-93df-2b64e34de991",
+   "ancho": 3000,
+   "alto": 2151,
+   "origen": "https://www.artic.edu/artworks/105462"
+  },
+  {
+   "id": "aic-107862",
+   "titulo": "Bailey's Beach, Newport, R.I.",
+   "autor": "Childe Hassam",
+   "fecha": "1901",
+   "imagen": "16facedd-c8c3-fbfc-a854-23c2d710a889",
+   "ancho": 2438,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/107862"
+  },
+  {
+   "id": "aic-109228",
+   "titulo": "Near Newport",
+   "autor": "John Frederick Kensett",
+   "fecha": "1869",
+   "imagen": "50f98ea2-ea74-d991-b2fc-ddbc616283bd",
+   "ancho": 3000,
+   "alto": 1394,
+   "origen": "https://www.artic.edu/artworks/109228"
+  },
+  {
+   "id": "aic-110982",
+   "titulo": "Still Life with Flowers",
+   "autor": "Odilon Redon",
+   "fecha": "1905",
+   "imagen": "bdb9f780-83be-dd12-191d-54a77c5444ab",
+   "ancho": 6104,
+   "alto": 8921,
+   "origen": "https://www.artic.edu/artworks/110982"
+  },
+  {
+   "id": "aic-111041",
+   "titulo": "Still Life with Eggs and a Leg of Mutton",
+   "autor": "French School",
+   "fecha": "1780–90",
+   "imagen": "37981a95-ee40-e075-07dc-bc7399ed487c",
+   "ancho": 2651,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/111041"
+  },
+  {
+   "id": "aic-111059",
+   "titulo": "Flowers and Fruit in a Porcelain Bowl",
+   "autor": "Juan de Zurbarán",
+   "fecha": "c. 1645",
+   "imagen": "9e4bfbcc-176f-3dac-4529-f67c9a98065c",
+   "ancho": 12404,
+   "alto": 9371,
+   "origen": "https://www.artic.edu/artworks/111059"
+  },
+  {
+   "id": "aic-111318",
+   "titulo": "Stack of Wheat",
+   "autor": "Claude Monet",
+   "fecha": "1890–91",
+   "imagen": "27c1d720-8ca5-79a4-5e51-530bf75c1591",
+   "ancho": 6700,
+   "alto": 4716,
+   "origen": "https://www.artic.edu/artworks/111318"
+  },
+  {
+   "id": "aic-111377",
+   "titulo": "For Sunday's Dinner",
+   "autor": "William Michael Harnett",
+   "fecha": "1888",
+   "imagen": "3cea045a-92d6-36cf-1508-2c99ea740218",
+   "ancho": 1269,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/111377"
+  },
+  {
+   "id": "aic-11142",
+   "titulo": "Vase of Flowers",
+   "autor": "Jean Baptiste Belin, I, (Belin de Fontenay)",
+   "fecha": "Date unknown",
+   "imagen": "12d3265d-c9fc-ca4c-ca25-59032b3227de",
+   "ancho": 3000,
+   "alto": 2085,
+   "origen": "https://www.artic.edu/artworks/11142"
+  },
+  {
+   "id": "aic-111436",
+   "titulo": "The Basket of Apples",
+   "autor": "Paul Cezanne",
+   "fecha": "c. 1893",
+   "imagen": "52ac8996-3460-cf71-cb42-5c4d0aa29b74",
+   "ancho": 12640,
+   "alto": 10094,
+   "origen": "https://www.artic.edu/artworks/111436"
+  },
+  {
+   "id": "aic-111617",
+   "titulo": "Cabin in the Cotton",
+   "autor": "Horace Pippin",
+   "fecha": "c. 1931–37",
+   "imagen": "18dd28cc-ae57-b852-cbc4-d184c6f0555d",
+   "ancho": 8964,
+   "alto": 5305,
+   "origen": "https://www.artic.edu/artworks/111617"
+  },
+  {
+   "id": "aic-111624",
+   "titulo": "Spain",
+   "autor": "Francisco Domingo y Marqués",
+   "fecha": "1878",
+   "imagen": "d56fa408-58b7-dc02-b495-075437218fce",
+   "ancho": 5895,
+   "alto": 4762,
+   "origen": "https://www.artic.edu/artworks/111624"
+  },
+  {
+   "id": "aic-111632",
+   "titulo": "Douarnenez in Sunshine",
+   "autor": "Maxime Maufra",
+   "fecha": "1897",
+   "imagen": "5d1261c0-11bd-eb2c-91c5-653aa98c2b5a",
+   "ancho": 2742,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/111632"
+  },
+  {
+   "id": "aic-111650",
+   "titulo": "On Guard",
+   "autor": "Antoine Auguste Ernest Hébert",
+   "fecha": "1860–70",
+   "imagen": "2aaa4699-7ddb-9151-f4de-1b3799c0e934",
+   "ancho": 1915,
+   "alto": 2660,
+   "origen": "https://www.artic.edu/artworks/111650"
+  },
+  {
+   "id": "aic-111652",
+   "titulo": "Haydée",
+   "autor": "Imitator of Jean Baptiste Camille Corot",
+   "fecha": "19th century",
+   "imagen": "5eb891c8-33c2-4eb1-7359-34d36bc1cce0",
+   "ancho": 1621,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/111652"
+  },
+  {
+   "id": "aic-111669",
+   "titulo": "Landscape with Sheep, Picardy",
+   "autor": "Harry Thompson",
+   "fecha": "Late 19th century",
+   "imagen": "6b80849d-e3ef-ee82-5432-12d5d62cdb55",
+   "ancho": 8848,
+   "alto": 5954,
+   "origen": "https://www.artic.edu/artworks/111669"
+  },
+  {
+   "id": "aic-11272",
+   "titulo": "Maize and Cockscombs",
+   "autor": "Autor desconocido",
+   "fecha": "mid 17th century",
+   "imagen": "1914a6cb-8ec7-064e-4c99-de41637f889c",
+   "ancho": 3000,
+   "alto": 1680,
+   "origen": "https://www.artic.edu/artworks/11272"
+  },
+  {
+   "id": "aic-120163",
+   "titulo": "Capture of the Tripoli by the Enterprise",
+   "autor": "Thomas Birch",
+   "fecha": "1806–12",
+   "imagen": "2b219d21-c128-ea2e-cb0b-69d2e9e98e5e",
+   "ancho": 3000,
+   "alto": 2204,
+   "origen": "https://www.artic.edu/artworks/120163"
+  },
+  {
+   "id": "aic-120296",
+   "titulo": "Wind-Swept Sands",
+   "autor": "William Merritt Chase",
+   "fecha": "1894",
+   "imagen": "ff5e49d3-448f-2aba-4461-6e36c1dc7dfa",
+   "ancho": 2630,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/120296"
+  },
+  {
+   "id": "aic-121377",
+   "titulo": "Boats at Rest",
+   "autor": "Arthur Wesley Dow",
+   "fecha": "c. 1895",
+   "imagen": "56a4af78-1d23-3e2a-6119-8aa47e0cf285",
+   "ancho": 9449,
+   "alto": 6841,
+   "origen": "https://www.artic.edu/artworks/121377"
+  },
+  {
+   "id": "aic-122130",
+   "titulo": "Les Andelys, Côte d'Aval",
+   "autor": "Paul Signac",
+   "fecha": "1886",
+   "imagen": "43fcfad0-8256-4923-9f9c-03ca90417907",
+   "ancho": 3000,
+   "alto": 1960,
+   "origen": "https://www.artic.edu/artworks/122130"
+  },
+  {
+   "id": "aic-127644",
+   "titulo": "Autumn Maples with Poem Slips",
+   "autor": "Tosa Mitsuoki",
+   "fecha": "c. 1675",
+   "imagen": "86e919b9-d366-b3ca-d26f-4c16880474a3",
+   "ancho": 10760,
+   "alto": 5337,
+   "origen": "https://www.artic.edu/artworks/127644"
+  },
+  {
+   "id": "aic-129639",
+   "titulo": "Blasted Tree",
+   "autor": "Jasper Francis Cropsey",
+   "fecha": "1850",
+   "imagen": "d33c55db-d036-0e1c-b8fe-4ba5b74efb03",
+   "ancho": 6017,
+   "alto": 7729,
+   "origen": "https://www.artic.edu/artworks/129639"
+  },
+  {
+   "id": "aic-139907",
+   "titulo": "The Estuary Farm",
+   "autor": "Jules Dupré",
+   "fecha": "1831–34",
+   "imagen": "c676a0e8-d084-f1be-eaef-3be77a754568",
+   "ancho": 3000,
+   "alto": 2225,
+   "origen": "https://www.artic.edu/artworks/139907"
+  },
+  {
+   "id": "aic-14556",
+   "titulo": "Auvers, Panoramic View",
+   "autor": "Paul Cezanne",
+   "fecha": "1873–75",
+   "imagen": "90bc0cec-0d4e-9af5-3912-52a082a428e5",
+   "ancho": 12293,
+   "alto": 9759,
+   "origen": "https://www.artic.edu/artworks/14556"
+  },
+  {
+   "id": "aic-14561",
+   "titulo": "The Vase of Tulips",
+   "autor": "Paul Cezanne",
+   "fecha": "c. 1890",
+   "imagen": "96f23681-9701-a668-5c3f-6ffa951f7ecc",
+   "ancho": 7284,
+   "alto": 10327,
+   "origen": "https://www.artic.edu/artworks/14561"
+  },
+  {
+   "id": "aic-145807",
+   "titulo": "Thistles",
+   "autor": "John Singer Sargent",
+   "fecha": "1883–89",
+   "imagen": "79b94ddd-e208-1993-01ab-98f75174fe88",
+   "ancho": 11940,
+   "alto": 9386,
+   "origen": "https://www.artic.edu/artworks/145807"
+  },
+  {
+   "id": "aic-14586",
+   "titulo": "The Poet's Garden",
+   "autor": "Vincent van Gogh",
+   "fecha": "1888",
+   "imagen": "fa5aaa98-8095-07d6-3b7d-3dfccc518191",
+   "ancho": 12641,
+   "alto": 9968,
+   "origen": "https://www.artic.edu/artworks/14586"
+  },
+  {
+   "id": "aic-14624",
+   "titulo": "Stacks of Wheat (End of Day, Autumn)",
+   "autor": "Claude Monet",
+   "fecha": "1890–91",
+   "imagen": "4c364c64-2108-4e19-5fc5-1ab26ba924a7",
+   "ancho": 6840,
+   "alto": 4455,
+   "origen": "https://www.artic.edu/artworks/14624"
+  },
+  {
+   "id": "aic-14634",
+   "titulo": "Vétheuil",
+   "autor": "Claude Monet",
+   "fecha": "1901",
+   "imagen": "d39b1026-7d8d-6e6a-738e-8a136b1a0033",
+   "ancho": 5539,
+   "alto": 5330,
+   "origen": "https://www.artic.edu/artworks/14634"
+  },
+  {
+   "id": "aic-146701",
+   "titulo": "Mountain Brook",
+   "autor": "Albert Bierstadt",
+   "fecha": "1863",
+   "imagen": "d55b0cfc-0716-d6cd-3b38-5742903ce046",
+   "ancho": 1832,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/146701"
+  },
+  {
+   "id": "aic-146953",
+   "titulo": "Two Cows and a Young Bull beside a Fence in a Meadow",
+   "autor": "Paulus Potter",
+   "fecha": "1647",
+   "imagen": "5de78980-17d7-8fb5-83de-7b2ae4e997f2",
+   "ancho": 3784,
+   "alto": 5028,
+   "origen": "https://www.artic.edu/artworks/146953"
+  },
+  {
+   "id": "aic-14968",
+   "titulo": "Mural Fragment Depicting a Maguey Bloodletting Ritual",
+   "autor": "Teotihuacan",
+   "fecha": "500–600 CE",
+   "imagen": "09d2b000-8e44-c735-5099-126d6453aaaa",
+   "ancho": 7899,
+   "alto": 5571,
+   "origen": "https://www.artic.edu/artworks/14968"
+  },
+  {
+   "id": "aic-151108",
+   "titulo": "The Mill Pond",
+   "autor": "George Inness",
+   "fecha": "1889",
+   "imagen": "f837e639-5a6c-3043-3c2c-a4d5ece3bf1d",
+   "ancho": 1726,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/151108"
+  },
+  {
+   "id": "aic-152747",
+   "titulo": "York Harbor, Coast of Maine",
+   "autor": "Martin Johnson Heade",
+   "fecha": "1877",
+   "imagen": "3192ae4d-ffca-fe91-af12-2ca681f43e13",
+   "ancho": 3000,
+   "alto": 1498,
+   "origen": "https://www.artic.edu/artworks/152747"
+  },
+  {
+   "id": "aic-153797",
+   "titulo": "Still Life: Wood Tankard and Metal Pitcher",
+   "autor": "Paul Gauguin",
+   "fecha": "1880",
+   "imagen": "9964135a-b3df-8af6-5af9-9e6eac7a041d",
+   "ancho": 2701,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/153797"
+  },
+  {
+   "id": "aic-153993",
+   "titulo": "Cliffs on the Sea Coast: Small Beach, Sunrise (Falaise au bord de la mer, vu Petite Plage, soleil levant)",
+   "autor": "Gustave Courbet",
+   "fecha": "1865",
+   "imagen": "29d3c6bc-7b53-d13f-a625-0490141c6f10",
+   "ancho": 3000,
+   "alto": 1780,
+   "origen": "https://www.artic.edu/artworks/153993"
+  },
+  {
+   "id": "aic-154496",
+   "titulo": "Rack Picture for Dr. Nones",
+   "autor": "William A. Mitchell",
+   "fecha": "1879",
+   "imagen": "22609746-bd4b-c9b6-8293-dfd393f00c20",
+   "ancho": 1808,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/154496"
+  },
+  {
+   "id": "aic-160029",
+   "titulo": "Fountain and Pergola in Italy",
+   "autor": "Ernest Christian Frederik Petzholdt",
+   "fecha": "1830–35",
+   "imagen": "3b090ebe-5635-1008-3529-3e61fc680e2a",
+   "ancho": 8682,
+   "alto": 6317,
+   "origen": "https://www.artic.edu/artworks/160029"
+  },
+  {
+   "id": "aic-16370",
+   "titulo": "Fishing Boats off an Estuary",
+   "autor": "Jan van Goyen",
+   "fecha": "1633",
+   "imagen": "fc76abe6-5252-a690-dd1c-6e2480c0ffbb",
+   "ancho": 3000,
+   "alto": 1827,
+   "origen": "https://www.artic.edu/artworks/16370"
+  },
+  {
+   "id": "aic-16487",
+   "titulo": "The Bay of Marseille, Seen from L'Estaque",
+   "autor": "Paul Cezanne",
+   "fecha": "c. 1885",
+   "imagen": "d4ca6321-8656-3d3f-a362-2ee297b2b813",
+   "ancho": 12821,
+   "alto": 10275,
+   "origen": "https://www.artic.edu/artworks/16487"
+  },
+  {
+   "id": "aic-16490",
+   "titulo": "The Brook of Les Puits-Noir",
+   "autor": "Gustave Courbet",
+   "fecha": "c. 1855",
+   "imagen": "6575c354-8a4f-60d3-ad6f-06fa8d7f9ded",
+   "ancho": 2250,
+   "alto": 1855,
+   "origen": "https://www.artic.edu/artworks/16490"
+  },
+  {
+   "id": "aic-16502",
+   "titulo": "Mill of Pont Maupuit",
+   "autor": "Jean Baptiste Armand Guillaumin",
+   "fecha": "c. 1900",
+   "imagen": "f4abdcdc-1d4f-4b8c-5f16-dacc42d509f5",
+   "ancho": 11171,
+   "alto": 8965,
+   "origen": "https://www.artic.edu/artworks/16502"
+  },
+  {
+   "id": "aic-16542",
+   "titulo": "The Customs House at Varengeville",
+   "autor": "Claude Monet",
+   "fecha": "1897",
+   "imagen": "2b30e687-4526-f487-cedc-448b3188fd19",
+   "ancho": 9517,
+   "alto": 6688,
+   "origen": "https://www.artic.edu/artworks/16542"
+  },
+  {
+   "id": "aic-16545",
+   "titulo": "Brooklyn Bridge",
+   "autor": "Henry Ward Ranger",
+   "fecha": "1899",
+   "imagen": "a4717de1-d95c-fd87-a9c7-688da84abcf9",
+   "ancho": 5577,
+   "alto": 4313,
+   "origen": "https://www.artic.edu/artworks/16545"
+  },
+  {
+   "id": "aic-16549",
+   "titulo": "Apples and Grapes",
+   "autor": "Claude Monet",
+   "fecha": "1880",
+   "imagen": "c12058f4-188f-c6ed-f0fe-52b32acfb296",
+   "ancho": 6133,
+   "alto": 4902,
+   "origen": "https://www.artic.edu/artworks/16549"
+  },
+  {
+   "id": "aic-16560",
+   "titulo": "Stack of Wheat (Snow Effect, Overcast Day)",
+   "autor": "Claude Monet",
+   "fecha": "1890–91",
+   "imagen": "db36f74f-47d9-ad08-cdf9-b4b436e6d18c",
+   "ancho": 9618,
+   "alto": 6751,
+   "origen": "https://www.artic.edu/artworks/16560"
+  },
+  {
+   "id": "aic-16564",
+   "titulo": "Branch of the Seine near Giverny (Mist)",
+   "autor": "Claude Monet",
+   "fecha": "1897",
+   "imagen": "838d8c33-a3b4-68ea-587b-87ceec2011af",
+   "ancho": 5253,
+   "alto": 5097,
+   "origen": "https://www.artic.edu/artworks/16564"
+  },
+  {
+   "id": "aic-16568",
+   "titulo": "Water Lilies",
+   "autor": "Claude Monet",
+   "fecha": "1906",
+   "imagen": "3c27b499-af56-f0d5-93b5-a7f2f1ad5813",
+   "ancho": 8808,
+   "alto": 8460,
+   "origen": "https://www.artic.edu/artworks/16568"
+  },
+  {
+   "id": "aic-16579",
+   "titulo": "Vétheuil",
+   "autor": "Claude Monet",
+   "fecha": "1901",
+   "imagen": "5a487230-6002-45a7-08c4-b2198a2a2c60",
+   "ancho": 5275,
+   "alto": 5095,
+   "origen": "https://www.artic.edu/artworks/16579"
+  },
+  {
+   "id": "aic-16617",
+   "titulo": "Chrysanthemums",
+   "autor": "Pierre-Auguste Renoir",
+   "fecha": "1881–82",
+   "imagen": "479aff61-784e-e833-fd82-50ba8c819514",
+   "ancho": 2703,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/16617"
+  },
+  {
+   "id": "aic-16629",
+   "titulo": "Fruits of the Midi",
+   "autor": "Pierre-Auguste Renoir",
+   "fecha": "1881",
+   "imagen": "3e005f8a-d37f-871b-15bb-89756f1ed2e9",
+   "ancho": 15754,
+   "alto": 12149,
+   "origen": "https://www.artic.edu/artworks/16629"
+  },
+  {
+   "id": "aic-16633",
+   "titulo": "The Seine at Port-Marly, Piles of Sand",
+   "autor": "Alfred Sisley",
+   "fecha": "1875",
+   "imagen": "c4425cb6-d8b5-6390-603d-7f802406d05d",
+   "ancho": 8733,
+   "alto": 6237,
+   "origen": "https://www.artic.edu/artworks/16633"
+  },
+  {
+   "id": "aic-16659",
+   "titulo": "Old Tower at Avignon",
+   "autor": "Samuel Colman",
+   "fecha": "c. 1875",
+   "imagen": "13c116df-e5a6-9e6c-0896-507529224415",
+   "ancho": 5074,
+   "alto": 4293,
+   "origen": "https://www.artic.edu/artworks/16659"
+  },
+  {
+   "id": "aic-180709",
+   "titulo": "The Lovers",
+   "autor": "William Powell Frith",
+   "fecha": "1855",
+   "imagen": "57e7455f-9c4f-7b6d-ffac-6d2269258265",
+   "ancho": 4792,
+   "alto": 5822,
+   "origen": "https://www.artic.edu/artworks/180709"
+  },
+  {
+   "id": "aic-180711",
+   "titulo": "The Gulf of Salerno",
+   "autor": "Joseph Wright of Derby",
+   "fecha": "1783–85",
+   "imagen": "67b46720-1589-0d13-3597-f03c7b618094",
+   "ancho": 3000,
+   "alto": 2106,
+   "origen": "https://www.artic.edu/artworks/180711"
+  },
+  {
+   "id": "aic-181702",
+   "titulo": "A View of Vianen with a Herdsman and Cattle by a River",
+   "autor": "Aelbert Cuyp",
+   "fecha": "c. 1643–c. 1645",
+   "imagen": "571dac0d-3f2e-3463-814a-e56951bbe722",
+   "ancho": 3000,
+   "alto": 2184,
+   "origen": "https://www.artic.edu/artworks/181702"
+  },
+  {
+   "id": "aic-181777",
+   "titulo": "The Irish Question",
+   "autor": "De Scott Evans",
+   "fecha": "1880s",
+   "imagen": "6754947f-4ccf-b3ff-41ee-45b738534769",
+   "ancho": 4180,
+   "alto": 5079,
+   "origen": "https://www.artic.edu/artworks/181777"
+  },
+  {
+   "id": "aic-183293",
+   "titulo": "Solitude",
+   "autor": "Joshua Shaw",
+   "fecha": "1818",
+   "imagen": "63e18e3e-35a6-699c-a824-d75228c2f1fa",
+   "ancho": 3000,
+   "alto": 2078,
+   "origen": "https://www.artic.edu/artworks/183293"
+  },
+  {
+   "id": "aic-185185",
+   "titulo": "Coming Squall (Nahant Beach with a Summer Shower)",
+   "autor": "Thomas Doughty",
+   "fecha": "1835",
+   "imagen": "28a7765b-fc38-1a56-87dd-cbcdb647fcdb",
+   "ancho": 3000,
+   "alto": 2183,
+   "origen": "https://www.artic.edu/artworks/185185"
+  },
+  {
+   "id": "aic-186425",
+   "titulo": "Afternoon Tea",
+   "autor": "Jean-François Rafaëlli",
+   "fecha": "c. 1880",
+   "imagen": "6e960a8e-4189-f7b7-4785-716474c36179",
+   "ancho": 1829,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/186425"
+  },
+  {
+   "id": "aic-19333",
+   "titulo": "Kitchen Still Life",
+   "autor": "Paolo Antonio Barbieri",
+   "fecha": "c. 1640",
+   "imagen": "29163982-8310-36bb-3530-2b5000ce7290",
+   "ancho": 2733,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/19333"
+  },
+  {
+   "id": "aic-193926",
+   "titulo": "View of Saleve, near Geneva",
+   "autor": "Théodore Rousseau",
+   "fecha": "1834",
+   "imagen": "b7e9650f-fe31-1206-ec54-8b2f019b8621",
+   "ancho": 3000,
+   "alto": 1837,
+   "origen": "https://www.artic.edu/artworks/193926"
+  },
+  {
+   "id": "aic-196282",
+   "titulo": "The Prairie on Fire",
+   "autor": "Alvan Fisher",
+   "fecha": "1827",
+   "imagen": "7951054b-f49a-6824-10ab-a3a301f39115",
+   "ancho": 3000,
+   "alto": 2162,
+   "origen": "https://www.artic.edu/artworks/196282"
+  },
+  {
+   "id": "aic-198905",
+   "titulo": "Still Life with Ostrich Egg Cup and the Whitfield Heirlooms",
+   "autor": "Pieter Gerritsz. van Roestraeten",
+   "fecha": "c. 1670",
+   "imagen": "a3bfd218-9b88-f59b-5ade-f39b45f3ec4f",
+   "ancho": 4991,
+   "alto": 4242,
+   "origen": "https://www.artic.edu/artworks/198905"
+  },
+  {
+   "id": "aic-20534",
+   "titulo": "Roses in a Bowl",
+   "autor": "Henri Fantin-Latour",
+   "fecha": "1881",
+   "imagen": "7abbfd97-fb03-2366-cfe5-b53738a3d93e",
+   "ancho": 2697,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/20534"
+  },
+  {
+   "id": "aic-20535",
+   "titulo": "Étretat: The Beach and the Falaise d'Amont",
+   "autor": "Claude Monet",
+   "fecha": "1885",
+   "imagen": "350b7e7f-e1d8-e58b-8890-0ef6b04afe18",
+   "ancho": 6474,
+   "alto": 6736,
+   "origen": "https://www.artic.edu/artworks/20535"
+  },
+  {
+   "id": "aic-20541",
+   "titulo": "A Stream in France",
+   "autor": "Stanislas Lépine",
+   "fecha": "c. 1880",
+   "imagen": "678c71f6-db85-e5b7-03e2-cfb7631b9314",
+   "ancho": 3000,
+   "alto": 2026,
+   "origen": "https://www.artic.edu/artworks/20541"
+  },
+  {
+   "id": "aic-20545",
+   "titulo": "Rocks at Port-Goulphar, Belle-Île",
+   "autor": "Claude Monet",
+   "fecha": "1886",
+   "imagen": "2765aee9-3d78-ec6c-5c66-a1d9dc8173f6",
+   "ancho": 6674,
+   "alto": 5342,
+   "origen": "https://www.artic.edu/artworks/20545"
+  },
+  {
+   "id": "aic-212300",
+   "titulo": "The Beach of Les Grands Sables at Le Pouldu",
+   "autor": "Paul Sérusier",
+   "fecha": "1890",
+   "imagen": "ef637785-df55-adaf-b907-e3e8f59f08d6",
+   "ancho": 5157,
+   "alto": 4412,
+   "origen": "https://www.artic.edu/artworks/212300"
+  },
+  {
+   "id": "aic-2156",
+   "titulo": "Lights of Other Days",
+   "autor": "John Frederick Peto",
+   "fecha": "1906",
+   "imagen": "438fbefa-e576-bd5f-983f-1c9626cd4a60",
+   "ancho": 3000,
+   "alto": 2019,
+   "origen": "https://www.artic.edu/artworks/2156"
+  },
+  {
+   "id": "aic-21682",
+   "titulo": "Still Life",
+   "autor": "Pieter Claesz",
+   "fecha": "c. 1625",
+   "imagen": "574695d5-6bf3-fe58-a1d5-e6cbb5e10c77",
+   "ancho": 12446,
+   "alto": 7625,
+   "origen": "https://www.artic.edu/artworks/21682"
+  },
+  {
+   "id": "aic-222003",
+   "titulo": "Les Oies",
+   "autor": "Theodor Esbern Philipsen",
+   "fecha": "1897",
+   "imagen": "3a3c9e9e-5d5d-caf5-017a-99fcc52367d0",
+   "ancho": 2939,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/222003"
+  },
+  {
+   "id": "aic-237551",
+   "titulo": "Painted Textile",
+   "autor": "Chancay",
+   "fecha": "c. 1000",
+   "imagen": "40fff8d3-bea3-8c69-1085-be400b97ac6f",
+   "ancho": 6718,
+   "alto": 4038,
+   "origen": "https://www.artic.edu/artworks/237551"
+  },
+  {
+   "id": "aic-244013",
+   "titulo": "Shipwreck near a Rocky Coast",
+   "autor": "Thomas Birch",
+   "fecha": "1833",
+   "imagen": "9379f724-e69d-8bf6-7900-e8f3ab0e767e",
+   "ancho": 6746,
+   "alto": 4422,
+   "origen": "https://www.artic.edu/artworks/244013"
+  },
+  {
+   "id": "aic-250450",
+   "titulo": "Staircase in the Park of Villa Chigi di Ariccia",
+   "autor": "Alexandre Calame",
+   "fecha": "1844–1845",
+   "imagen": "0b7a4670-30f1-1232-b53c-bddf1ebf3e8a",
+   "ancho": 4145,
+   "alto": 4937,
+   "origen": "https://www.artic.edu/artworks/250450"
+  },
+  {
+   "id": "aic-250451",
+   "titulo": "Landscape near Chiusi, Tuscany",
+   "autor": "Alexandre Desgoffe",
+   "fecha": "1841",
+   "imagen": "d3cf298a-1868-3274-1b50-a484ce1462c9",
+   "ancho": 6683,
+   "alto": 3563,
+   "origen": "https://www.artic.edu/artworks/250451"
+  },
+  {
+   "id": "aic-250452",
+   "titulo": "A Farmhouse in the Bavarian Alps",
+   "autor": "Johann Georg von Dillis",
+   "fecha": "c. 1825",
+   "imagen": "1e0419eb-fba3-de0b-585a-c324c825d7d2",
+   "ancho": 6005,
+   "alto": 4715,
+   "origen": "https://www.artic.edu/artworks/250452"
+  },
+  {
+   "id": "aic-250455",
+   "titulo": "Venice Seen from the Public Garden",
+   "autor": "Jean Jules Antoine Lecomte du Noüy",
+   "fecha": "1873",
+   "imagen": "dc92647e-40e2-8a20-45d1-7ccf569e39da",
+   "ancho": 7240,
+   "alto": 2948,
+   "origen": "https://www.artic.edu/artworks/250455"
+  },
+  {
+   "id": "aic-257286",
+   "titulo": "Breakfast Still Life",
+   "autor": "Willem Claesz. Heda",
+   "fecha": "1647",
+   "imagen": "c3adfaeb-c058-0246-0e0c-07891837d995",
+   "ancho": 9541,
+   "alto": 6144,
+   "origen": "https://www.artic.edu/artworks/257286"
+  },
+  {
+   "id": "aic-257287",
+   "titulo": "Alpheus and Arethusa",
+   "autor": "Moses van Uyttenbroeck",
+   "fecha": "1626",
+   "imagen": "c0a15a78-d295-f193-32b8-968b6d3c001d",
+   "ancho": 8026,
+   "alto": 5646,
+   "origen": "https://www.artic.edu/artworks/257287"
+  },
+  {
+   "id": "aic-25872",
+   "titulo": "The White Bridge",
+   "autor": "John Henry Twachtman",
+   "fecha": "after 1895",
+   "imagen": "b2b488b9-99f2-d091-ead4-538f20a94592",
+   "ancho": 2250,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/25872"
+  },
+  {
+   "id": "aic-263515",
+   "titulo": "Birth of Bacchus",
+   "autor": "Károly Markó, Sr.",
+   "fecha": "1826 (?)",
+   "imagen": "d12f64cf-c3dd-f149-0efa-efc2d64b812d",
+   "ancho": 8215,
+   "alto": 8869,
+   "origen": "https://www.artic.edu/artworks/263515"
+  },
+  {
+   "id": "aic-264716",
+   "titulo": "Bouquet of Flowers and Fruit with Blue Ribbon",
+   "autor": "Maria van Oosterwijck",
+   "fecha": "c. 1680",
+   "imagen": "140d06a1-7fe1-3672-4d0b-15511b6913e6",
+   "ancho": 5637,
+   "alto": 7204,
+   "origen": "https://www.artic.edu/artworks/264716"
+  },
+  {
+   "id": "aic-265263",
+   "titulo": "Still Life with Grapes and Flowers",
+   "autor": "Mélanie de Comoléra",
+   "fecha": "c. 1827",
+   "imagen": "3279f256-4430-5657-ab3e-15c985ae291f",
+   "ancho": 6641,
+   "alto": 8376,
+   "origen": "https://www.artic.edu/artworks/265263"
+  },
+  {
+   "id": "aic-269223",
+   "titulo": "Landscape Painting",
+   "autor": "William Keith",
+   "fecha": "1868-1900",
+   "imagen": "2a1e5636-e9c6-6b72-70ab-437f767f73db",
+   "ancho": 7149,
+   "alto": 5364,
+   "origen": "https://www.artic.edu/artworks/269223"
+  },
+  {
+   "id": "aic-269229",
+   "titulo": "Landscape",
+   "autor": "William Keith",
+   "fecha": "1868-1900",
+   "imagen": "d906f17c-de41-07b3-c1d6-f26139f711a0",
+   "ancho": 7492,
+   "alto": 4791,
+   "origen": "https://www.artic.edu/artworks/269229"
+  },
+  {
+   "id": "aic-269230",
+   "titulo": "Landscape",
+   "autor": "William Keith",
+   "fecha": "1868-1900",
+   "imagen": "c6cea784-0e0d-e690-f2dd-c25b5d061bef",
+   "ancho": 7492,
+   "alto": 4670,
+   "origen": "https://www.artic.edu/artworks/269230"
+  },
+  {
+   "id": "aic-27027",
+   "titulo": "The Rock of Hautepierre",
+   "autor": "Gustave Courbet",
+   "fecha": "c. 1869",
+   "imagen": "e0f47937-a1ee-76b4-6505-35a33119a634",
+   "ancho": 9117,
+   "alto": 7312,
+   "origen": "https://www.artic.edu/artworks/27027"
+  },
+  {
+   "id": "aic-27163",
+   "titulo": "Niagara Falls in Winter",
+   "autor": "Jasper Francis Cropsey",
+   "fecha": "1868",
+   "imagen": "42924282-d483-cd95-e676-52aee4bc4164",
+   "ancho": 3000,
+   "alto": 1806,
+   "origen": "https://www.artic.edu/artworks/27163"
+  },
+  {
+   "id": "aic-27170",
+   "titulo": "Still Life",
+   "autor": "Eugène Carrière",
+   "fecha": "c. 1875",
+   "imagen": "19967481-f358-3d6d-781e-9aa9187d6007",
+   "ancho": 2766,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/27170"
+  },
+  {
+   "id": "aic-27952",
+   "titulo": "Still Life: Melon, Fish Jar",
+   "autor": "Imitator of Vincent van Gogh",
+   "fecha": "c. 1888",
+   "imagen": "2cd8ec20-4fc8-5084-dc2c-a1c06a9cc699",
+   "ancho": 3934,
+   "alto": 4775,
+   "origen": "https://www.artic.edu/artworks/27952"
+  },
+  {
+   "id": "aic-28146",
+   "titulo": "Alpine Scene",
+   "autor": "Gustave Doré",
+   "fecha": "1865",
+   "imagen": "07bdc94a-7d44-fde8-c0e1-f19fefce359d",
+   "ancho": 1504,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/28146"
+  },
+  {
+   "id": "aic-28853",
+   "titulo": "River Boat",
+   "autor": "Charles François Daubigny",
+   "fecha": "c. 1860",
+   "imagen": "24f5a9ff-fe25-e1be-65f5-d65f2d509ad4",
+   "ancho": 3000,
+   "alto": 1364,
+   "origen": "https://www.artic.edu/artworks/28853"
+  },
+  {
+   "id": "aic-29401",
+   "titulo": "Wooded Landscape",
+   "autor": "Gustave Courbet",
+   "fecha": "1860–65",
+   "imagen": "97fe1136-e38d-70b2-336b-ba81cd6b044c",
+   "ancho": 8567,
+   "alto": 7115,
+   "origen": "https://www.artic.edu/artworks/29401"
+  },
+  {
+   "id": "aic-30701",
+   "titulo": "The Old Mill",
+   "autor": "George Inness",
+   "fecha": "1849",
+   "imagen": "9c2e39ad-fc3f-356e-cd98-db0038cfe8da",
+   "ancho": 3000,
+   "alto": 2057,
+   "origen": "https://www.artic.edu/artworks/30701"
+  },
+  {
+   "id": "aic-35262",
+   "titulo": "The Earl of Coventry's Horse",
+   "autor": "Benjamin Marshall",
+   "fecha": "1805",
+   "imagen": "3b097a0b-d945-9122-f50d-f567ff8684e5",
+   "ancho": 2648,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/35262"
+  },
+  {
+   "id": "aic-3546",
+   "titulo": "The Valley of Les Puits-Noir",
+   "autor": "Gustave Courbet",
+   "fecha": "1868",
+   "imagen": "2a2163db-9351-018a-0d65-47be9c84dce8",
+   "ancho": 2795,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/3546"
+  },
+  {
+   "id": "aic-39492",
+   "titulo": "Still Life",
+   "autor": "Hugo Charlemont",
+   "fecha": "1883",
+   "imagen": "862608e5-8953-b1a3-53fd-ec009662516f",
+   "ancho": 3463,
+   "alto": 2533,
+   "origen": "https://www.artic.edu/artworks/39492"
+  },
+  {
+   "id": "aic-39542",
+   "titulo": "Cattle at Rest on a Hillside in the Alps",
+   "autor": "Rosa Bonheur",
+   "fecha": "1885",
+   "imagen": "efdd5540-5579-8761-fd1d-af318f65a0a6",
+   "ancho": 2723,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/39542"
+  },
+  {
+   "id": "aic-39554",
+   "titulo": "An Alpine Scene",
+   "autor": "Gustave Courbet",
+   "fecha": "1874",
+   "imagen": "54b7fd5e-3467-f777-45e7-0719400ecfc0",
+   "ancho": 8237,
+   "alto": 6800,
+   "origen": "https://www.artic.edu/artworks/39554"
+  },
+  {
+   "id": "aic-39691",
+   "titulo": "Nantasket Beach",
+   "autor": "Emil Carlsen",
+   "fecha": "1876",
+   "imagen": "e420a236-8068-a82f-04b2-36fe3d2c7a3d",
+   "ancho": 3000,
+   "alto": 1704,
+   "origen": "https://www.artic.edu/artworks/39691"
+  },
+  {
+   "id": "aic-44017",
+   "titulo": "Landscape at Chailly",
+   "autor": "Frédéric Bazille",
+   "fecha": "1865",
+   "imagen": "c4648834-49dd-3589-6ac3-66d41fd574ef",
+   "ancho": 5252,
+   "alto": 4234,
+   "origen": "https://www.artic.edu/artworks/44017"
+  },
+  {
+   "id": "aic-44063",
+   "titulo": "The Bird Catcher",
+   "autor": "Thomas Couture",
+   "fecha": "c. 1857",
+   "imagen": "0fa92b0d-fc6d-529c-8afa-bba21f3e1fae",
+   "ancho": 9182,
+   "alto": 6115,
+   "origen": "https://www.artic.edu/artworks/44063"
+  },
+  {
+   "id": "aic-44831",
+   "titulo": "Boston Common",
+   "autor": "Artist unknown",
+   "fecha": "1850–63",
+   "imagen": "fad138a8-80f1-45a3-1dc7-b9ff991b4812",
+   "ancho": 2819,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/44831"
+  },
+  {
+   "id": "aic-45838",
+   "titulo": "Snow at Louveciennes",
+   "autor": "Camille Pissarro",
+   "fecha": "c. 1870",
+   "imagen": "d4e43d76-594b-ce65-c1a3-45c865624f70",
+   "ancho": 9984,
+   "alto": 6556,
+   "origen": "https://www.artic.edu/artworks/45838"
+  },
+  {
+   "id": "aic-46321",
+   "titulo": "On the Seine",
+   "autor": "Homer Dodge Martin",
+   "fecha": "c. 1895",
+   "imagen": "75d767b8-38ca-42af-ef70-f5960a7e86e7",
+   "ancho": 3000,
+   "alto": 1827,
+   "origen": "https://www.artic.edu/artworks/46321"
+  },
+  {
+   "id": "aic-4758",
+   "titulo": "Stoke-by-Nayland",
+   "autor": "John Constable",
+   "fecha": "1836",
+   "imagen": "400ce9e8-2f67-44e2-dd68-e6c98880d27f",
+   "ancho": 8690,
+   "alto": 6397,
+   "origen": "https://www.artic.edu/artworks/4758"
+  },
+  {
+   "id": "aic-47582",
+   "titulo": "Hampstead, Stormy Sky",
+   "autor": "Style of John Constable",
+   "fecha": "1814",
+   "imagen": "02bc3896-bc28-57bd-c829-cc4de184c7a8",
+   "ancho": 3000,
+   "alto": 2237,
+   "origen": "https://www.artic.edu/artworks/47582"
+  },
+  {
+   "id": "aic-4776",
+   "titulo": "The Keeper of the Flock",
+   "autor": "Jean François Millet",
+   "fecha": "1871–74",
+   "imagen": "0ace29f2-7bc1-714a-c364-12b57bcf8a93",
+   "ancho": 2860,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/4776"
+  },
+  {
+   "id": "aic-4783",
+   "titulo": "Poppy Field (Giverny)",
+   "autor": "Claude Monet",
+   "fecha": "1890–91",
+   "imagen": "db94c894-a24c-c2e0-9db9-0506567a0152",
+   "ancho": 6770,
+   "alto": 4397,
+   "origen": "https://www.artic.edu/artworks/4783"
+  },
+  {
+   "id": "aic-4800",
+   "titulo": "Descent of Cattle from the Pyrenees",
+   "autor": "Emile van Marcke de Lummen",
+   "fecha": "c. 1880",
+   "imagen": "983dbff5-1a22-1e36-5c8f-ba045ac712a8",
+   "ancho": 14647,
+   "alto": 10116,
+   "origen": "https://www.artic.edu/artworks/4800"
+  },
+  {
+   "id": "aic-4887",
+   "titulo": "Irises",
+   "autor": "Claude Monet",
+   "fecha": "1914–17",
+   "imagen": "1f925e43-ff81-5ad7-da75-b28ea651c09f",
+   "ancho": 5407,
+   "alto": 5398,
+   "origen": "https://www.artic.edu/artworks/4887"
+  },
+  {
+   "id": "aic-49651",
+   "titulo": "Landscape with Cottages",
+   "autor": "John Constable",
+   "fecha": "1809–10",
+   "imagen": "a414da01-a3bf-85e0-53a6-9dd1918bf4c2",
+   "ancho": 3000,
+   "alto": 1485,
+   "origen": "https://www.artic.edu/artworks/49651"
+  },
+  {
+   "id": "aic-49661",
+   "titulo": "Landscape",
+   "autor": "Théodore Rousseau",
+   "fecha": "c. 1835",
+   "imagen": "10c31086-2515-1348-2c37-ed41aaa7dc88",
+   "ancho": 2976,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/49661"
+  },
+  {
+   "id": "aic-51577",
+   "titulo": "The White Tablecloth",
+   "autor": "Jean Siméon Chardin",
+   "fecha": "c. 1731–32",
+   "imagen": "7085f5ee-b5da-bd9f-e8f9-b692be466ea0",
+   "ancho": 8668,
+   "alto": 6702,
+   "origen": "https://www.artic.edu/artworks/51577"
+  },
+  {
+   "id": "aic-53058",
+   "titulo": "Forêt de Compiègne",
+   "autor": "Berthe Morisot",
+   "fecha": "1885",
+   "imagen": "bfc9b17a-cc18-7bd3-4d78-e925bb1a8b27",
+   "ancho": 2708,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/53058"
+  },
+  {
+   "id": "aic-5349",
+   "titulo": "New England Headlands",
+   "autor": "Childe Hassam",
+   "fecha": "1899",
+   "imagen": "f72dbf42-8655-8788-d899-9e87a0466d28",
+   "ancho": 2256,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/5349"
+  },
+  {
+   "id": "aic-55692",
+   "titulo": "New England Country Seat",
+   "autor": "Artist unknown",
+   "fecha": "1800–20",
+   "imagen": "e10efc2c-b1a4-92c2-6180-813866c58c38",
+   "ancho": 3000,
+   "alto": 1886,
+   "origen": "https://www.artic.edu/artworks/55692"
+  },
+  {
+   "id": "aic-56905",
+   "titulo": "Nocturne: Blue and Gold—Southampton Water",
+   "autor": "James McNeill Whistler",
+   "fecha": "1872",
+   "imagen": "50034c7f-ce51-00f1-430e-a6f7efc233fc",
+   "ancho": 6442,
+   "alto": 4256,
+   "origen": "https://www.artic.edu/artworks/56905"
+  },
+  {
+   "id": "aic-57048",
+   "titulo": "The Old Temple",
+   "autor": "Hubert Robert",
+   "fecha": "1787/88",
+   "imagen": "00fdacbb-872a-1091-3272-39967374ec07",
+   "ancho": 1947,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/57048"
+  },
+  {
+   "id": "aic-57049",
+   "titulo": "The Obelisk",
+   "autor": "Hubert Robert",
+   "fecha": "1787",
+   "imagen": "3b8084b4-5fb4-700a-bc0a-16e6fa4698b8",
+   "ancho": 13750,
+   "alto": 15846,
+   "origen": "https://www.artic.edu/artworks/57049"
+  },
+  {
+   "id": "aic-57050",
+   "titulo": "The Landing Place",
+   "autor": "Hubert Robert",
+   "fecha": "1788",
+   "imagen": "83092988-7180-21d1-b8a3-cf39ddf39a68",
+   "ancho": 9000,
+   "alto": 10340,
+   "origen": "https://www.artic.edu/artworks/57050"
+  },
+  {
+   "id": "aic-57051",
+   "titulo": "The Fountains",
+   "autor": "Hubert Robert",
+   "fecha": "1787–88",
+   "imagen": "62fd0e14-d7fe-0d01-ab00-1eed84b4f294",
+   "ancho": 1957,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/57051"
+  },
+  {
+   "id": "aic-57163",
+   "titulo": "New England Scenery",
+   "autor": "Thomas Cole",
+   "fecha": "1839",
+   "imagen": "99e276fd-f076-f396-b5c1-b22c3ce62b45",
+   "ancho": 6514,
+   "alto": 8315,
+   "origen": "https://www.artic.edu/artworks/57163"
+  },
+  {
+   "id": "aic-59002",
+   "titulo": "Souvenir of the Environs of Lake Nemi",
+   "autor": "Jean Baptiste Camille Corot",
+   "fecha": "1865",
+   "imagen": "25cae01d-82c7-7060-0070-643727437126",
+   "ancho": 3000,
+   "alto": 2190,
+   "origen": "https://www.artic.edu/artworks/59002"
+  },
+  {
+   "id": "aic-59455",
+   "titulo": "Meetinghouse Hill, Roxbury, Massachusetts",
+   "autor": "John Ritto Penniman",
+   "fecha": "1799",
+   "imagen": "498e45a7-5721-25dd-e26c-09b3e5b8010b",
+   "ancho": 5673,
+   "alto": 4334,
+   "origen": "https://www.artic.edu/artworks/59455"
+  },
+  {
+   "id": "aic-59823",
+   "titulo": "La Touques near Deauville",
+   "autor": "Eugène Louis Boudin",
+   "fecha": "1883",
+   "imagen": "8a55bdea-0087-deb5-01b2-def2d7ba27a8",
+   "ancho": 3000,
+   "alto": 2207,
+   "origen": "https://www.artic.edu/artworks/59823"
+  },
+  {
+   "id": "aic-59927",
+   "titulo": "Boats on the Beach at Étretat",
+   "autor": "Claude Monet",
+   "fecha": "1885",
+   "imagen": "eaf98472-70cc-0005-c2c9-6109f549f24a",
+   "ancho": 6050,
+   "alto": 4824,
+   "origen": "https://www.artic.edu/artworks/59927"
+  },
+  {
+   "id": "aic-60239",
+   "titulo": "The Essex Canal",
+   "autor": "Albert Pinkham Ryder",
+   "fecha": "c. 1896",
+   "imagen": "1f1931d1-06f4-c005-a75d-1a0b12470d92",
+   "ancho": 2825,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/60239"
+  },
+  {
+   "id": "aic-60755",
+   "titulo": "Landscape with the Ruins of the Castle of Egmond",
+   "autor": "Jacob van Ruisdael",
+   "fecha": "1650–55",
+   "imagen": "12086520-2e48-cc75-df86-916bb801e61f",
+   "ancho": 13519,
+   "alto": 10353,
+   "origen": "https://www.artic.edu/artworks/60755"
+  },
+  {
+   "id": "aic-60809",
+   "titulo": "Landscape",
+   "autor": "Eugène Blery",
+   "fecha": "c. 1740",
+   "imagen": "a304d1a0-b3f4-5d9f-98b2-0323c0d3c89a",
+   "ancho": 6560,
+   "alto": 4616,
+   "origen": "https://www.artic.edu/artworks/60809"
+  },
+  {
+   "id": "aic-62393",
+   "titulo": "Snow Field, Morning, Roxbury",
+   "autor": "John La Farge",
+   "fecha": "1864",
+   "imagen": "8e5f3773-9396-0fde-8547-490cca07b68b",
+   "ancho": 6376,
+   "alto": 8034,
+   "origen": "https://www.artic.edu/artworks/62393"
+  },
+  {
+   "id": "aic-62450",
+   "titulo": "Still Life with a Basket of Fruit and a Bunch of Asparagus",
+   "autor": "Louise Moillon",
+   "fecha": "1630",
+   "imagen": "87d426ca-4537-1386-50bf-6c2d5a5d7d17",
+   "ancho": 8113,
+   "alto": 5947,
+   "origen": "https://www.artic.edu/artworks/62450"
+  },
+  {
+   "id": "aic-64001",
+   "titulo": "Apples",
+   "autor": "Henri Matisse",
+   "fecha": "1916",
+   "imagen": "b2bc0fc2-8d17-1fcd-8cae-8626421c11ef",
+   "ancho": 10886,
+   "alto": 14564,
+   "origen": "https://www.artic.edu/artworks/64001"
+  },
+  {
+   "id": "aic-64029",
+   "titulo": "Bouquet of Flowers in an Earthenware Vase",
+   "autor": "Jan Brueghel, the elder",
+   "fecha": "c. 1610",
+   "imagen": "599e0546-ed58-0224-a623-39a8e3b51ef8",
+   "ancho": 6136,
+   "alto": 9037,
+   "origen": "https://www.artic.edu/artworks/64029"
+  },
+  {
+   "id": "aic-64412",
+   "titulo": "Study of a Cow",
+   "autor": "Emile van Marcke de Lummen",
+   "fecha": "c. 1875–90",
+   "imagen": "c66cff23-22a1-e440-b390-ef4e68facd6a",
+   "ancho": 3000,
+   "alto": 2092,
+   "origen": "https://www.artic.edu/artworks/64412"
+  },
+  {
+   "id": "aic-64476",
+   "titulo": "The Winter Sun",
+   "autor": "George Gardner Symons",
+   "fecha": "about 1909",
+   "imagen": "d1cda60c-c21d-9fbc-8195-4e7c3d6e9650",
+   "ancho": 3000,
+   "alto": 1980,
+   "origen": "https://www.artic.edu/artworks/64476"
+  },
+  {
+   "id": "aic-64715",
+   "titulo": "After a Summer Shower",
+   "autor": "George Inness",
+   "fecha": "1894",
+   "imagen": "a9546ba5-6191-4e04-e209-d22a10e7d0d7",
+   "ancho": 2965,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/64715"
+  },
+  {
+   "id": "aic-64724",
+   "titulo": "The Home of the Heron",
+   "autor": "George Inness",
+   "fecha": "1893",
+   "imagen": "0f2d999d-0173-2935-a6d0-0175bb97b2a9",
+   "ancho": 9100,
+   "alto": 5957,
+   "origen": "https://www.artic.edu/artworks/64724"
+  },
+  {
+   "id": "aic-64729",
+   "titulo": "Early Morning, Tarpon Springs",
+   "autor": "George Inness",
+   "fecha": "1892",
+   "imagen": "ef96e79b-f481-8114-0804-4bd39c101983",
+   "ancho": 4658,
+   "alto": 6097,
+   "origen": "https://www.artic.edu/artworks/64729"
+  },
+  {
+   "id": "aic-64754",
+   "titulo": "Moonrise",
+   "autor": "George Inness",
+   "fecha": "1891",
+   "imagen": "4425984b-e241-6413-1404-cdac0fb06518",
+   "ancho": 1877,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/64754"
+  },
+  {
+   "id": "aic-64818",
+   "titulo": "Stacks of Wheat (End of Summer)",
+   "autor": "Claude Monet",
+   "fecha": "1890–91",
+   "imagen": "a38e2828-ec6f-ece1-a30f-70243449197b",
+   "ancho": 6884,
+   "alto": 4068,
+   "origen": "https://www.artic.edu/artworks/64818"
+  },
+  {
+   "id": "aic-64957",
+   "titulo": "Grapes, Lemons, Pears, and Apples",
+   "autor": "Vincent van Gogh",
+   "fecha": "1887",
+   "imagen": "f11bd233-6cc3-4221-59eb-f7363be4119e",
+   "ancho": 2717,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/64957"
+  },
+  {
+   "id": "aic-65170",
+   "titulo": "Afterglow",
+   "autor": "George Inness",
+   "fecha": "1893",
+   "imagen": "1cdde17f-3a93-7d76-4c3a-0dee432f86f8",
+   "ancho": 1871,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/65170"
+  },
+  {
+   "id": "aic-65811",
+   "titulo": "The Plate of Apples",
+   "autor": "Paul Cezanne",
+   "fecha": "c. 1877",
+   "imagen": "2e6d6a89-61bd-5098-59d3-b41d14bf7973",
+   "ancho": 7983,
+   "alto": 6651,
+   "origen": "https://www.artic.edu/artworks/65811"
+  },
+  {
+   "id": "aic-65848",
+   "titulo": "Italian Landscape",
+   "autor": "Heinrich Reinhold",
+   "fecha": "1821–24",
+   "imagen": "9199e18e-3591-766e-79cd-23e81211cd1a",
+   "ancho": 6573,
+   "alto": 8129,
+   "origen": "https://www.artic.edu/artworks/65848"
+  },
+  {
+   "id": "aic-65925",
+   "titulo": "The Last of New England—The Beginning of New Mexico",
+   "autor": "Marsden Hartley",
+   "fecha": "1918–19",
+   "imagen": "75fc3e47-9b94-5838-25ea-6c24620765d0",
+   "ancho": 9054,
+   "alto": 7270,
+   "origen": "https://www.artic.edu/artworks/65925"
+  },
+  {
+   "id": "aic-65930",
+   "titulo": "Still Life No. 15",
+   "autor": "Marsden Hartley",
+   "fecha": "c. 1917",
+   "imagen": "2a328b12-cb68-19e8-3843-b2160f007813",
+   "ancho": 6794,
+   "alto": 8172,
+   "origen": "https://www.artic.edu/artworks/65930"
+  },
+  {
+   "id": "aic-65937",
+   "titulo": "Landscape No. 3, Cash Entry Mines, New Mexico",
+   "autor": "Marsden Hartley",
+   "fecha": "1920",
+   "imagen": "9b6f838e-5424-d030-2d2f-c9380830d631",
+   "ancho": 9329,
+   "alto": 7250,
+   "origen": "https://www.artic.edu/artworks/65937"
+  },
+  {
+   "id": "aic-66042",
+   "titulo": "Trompe-l'Oeil Still Life with a Flower Garland and a Curtain",
+   "autor": "Adriaen van der Spelt",
+   "fecha": "1658",
+   "imagen": "4a04138f-43d8-cd9f-5ac4-478cd8828210",
+   "ancho": 6341,
+   "alto": 4571,
+   "origen": "https://www.artic.edu/artworks/66042"
+  },
+  {
+   "id": "aic-68041",
+   "titulo": "Bamboo-Covered Stream in Spring Rain",
+   "autor": "Xia Chang",
+   "fecha": "Ming dynasty (1368–1644), dated 1441",
+   "imagen": "0bdf821c-9259-c0a0-268c-9ba8e42a2a2b",
+   "ancho": 3000,
+   "alto": 1047,
+   "origen": "https://www.artic.edu/artworks/68041"
+  },
+  {
+   "id": "aic-68792",
+   "titulo": "A Marine",
+   "autor": "George Inness",
+   "fecha": "c. 1874–75",
+   "imagen": "3d2d0842-312e-8d48-708b-d6adde0777bf",
+   "ancho": 3000,
+   "alto": 1949,
+   "origen": "https://www.artic.edu/artworks/68792"
+  },
+  {
+   "id": "aic-69287",
+   "titulo": "The Traveler",
+   "autor": "Jacques Emile Blanche",
+   "fecha": "c. 1890",
+   "imagen": "85525848-ca61-bf03-c114-a4d86289314f",
+   "ancho": 1546,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/69287"
+  },
+  {
+   "id": "aic-69533",
+   "titulo": "Bird's Nest and Ferns",
+   "autor": "Fidelia Bridges",
+   "fecha": "1863",
+   "imagen": "ea1e120f-2a56-99a8-99d8-ea824d466d65",
+   "ancho": 5590,
+   "alto": 6709,
+   "origen": "https://www.artic.edu/artworks/69533"
+  },
+  {
+   "id": "aic-72180",
+   "titulo": "Still Life with Flowers",
+   "autor": "Henri Fantin-Latour",
+   "fecha": "1881",
+   "imagen": "94245750-c169-eb03-673e-cd03f718f885",
+   "ancho": 8353,
+   "alto": 6770,
+   "origen": "https://www.artic.edu/artworks/72180"
+  },
+  {
+   "id": "aic-72183",
+   "titulo": "Still Life with Fruit and Wine Jug",
+   "autor": "Adolphe Joseph Thomas Monticelli",
+   "fecha": "1874",
+   "imagen": "3c61e694-6a53-c3ad-8a1e-a2c5d3f25080",
+   "ancho": 5845,
+   "alto": 4696,
+   "origen": "https://www.artic.edu/artworks/72183"
+  },
+  {
+   "id": "aic-72398",
+   "titulo": "Cows in a Pond at Sunset",
+   "autor": "Sanford Robinson Gifford",
+   "fecha": "1860",
+   "imagen": "ea5875fc-48ab-037d-3eec-86ccf6e9be60",
+   "ancho": 3000,
+   "alto": 1584,
+   "origen": "https://www.artic.edu/artworks/72398"
+  },
+  {
+   "id": "aic-72801",
+   "titulo": "Icebound",
+   "autor": "John Henry Twachtman",
+   "fecha": "c. 1889",
+   "imagen": "3ae75415-0551-ae17-c478-3b8687a6f246",
+   "ancho": 4707,
+   "alto": 3938,
+   "origen": "https://www.artic.edu/artworks/72801"
+  },
+  {
+   "id": "aic-73054",
+   "titulo": "The Loire",
+   "autor": "Alfred Sisley",
+   "fecha": "1896",
+   "imagen": "bcc9c3a7-f5b0-41af-210a-bd17797d77d9",
+   "ancho": 2696,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/73054"
+  },
+  {
+   "id": "aic-74884",
+   "titulo": "Landscape",
+   "autor": "William Keith",
+   "fecha": "1868-1900",
+   "imagen": "4493119c-7fca-5647-60e3-e96b0e242edc",
+   "ancho": 7121,
+   "alto": 4387,
+   "origen": "https://www.artic.edu/artworks/74884"
+  },
+  {
+   "id": "aic-75507",
+   "titulo": "Still Life: Corner of a Table",
+   "autor": "Henri Fantin-Latour",
+   "fecha": "1873",
+   "imagen": "85d05bad-1205-6de5-e75c-ec9113a626ab",
+   "ancho": 2940,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/75507"
+  },
+  {
+   "id": "aic-75538",
+   "titulo": "Landscape after Huang Gongwang",
+   "autor": "Wang Yuanqi",
+   "fecha": "Qing Dynasty (1644–1911); dated 1701",
+   "imagen": "ef334713-4300-07e6-3bfa-522290594226",
+   "ancho": 4853,
+   "alto": 10879,
+   "origen": "https://www.artic.edu/artworks/75538"
+  },
+  {
+   "id": "aic-7634",
+   "titulo": "Landscape of the Four Seasons",
+   "autor": "Sesson Shukei",
+   "fecha": "About 1560",
+   "imagen": "58d58cdf-ed3d-c641-1910-504ae64b8ce8",
+   "ancho": 3000,
+   "alto": 987,
+   "origen": "https://www.artic.edu/artworks/7634"
+  },
+  {
+   "id": "aic-79507",
+   "titulo": "Pillars of the Country",
+   "autor": "Yao Shou",
+   "fecha": "Ming dynasty (1368–1644), 1494",
+   "imagen": "48450f9e-295e-604b-851e-ad66a30712a5",
+   "ancho": 12227,
+   "alto": 6017,
+   "origen": "https://www.artic.edu/artworks/79507"
+  },
+  {
+   "id": "aic-80567",
+   "titulo": "Landscape",
+   "autor": "Marcel Ordinaire",
+   "fecha": "1867",
+   "imagen": "59bd7c26-0294-662e-626c-fc1afb01f1c0",
+   "ancho": 6429,
+   "alto": 4186,
+   "origen": "https://www.artic.edu/artworks/80567"
+  },
+  {
+   "id": "aic-81500",
+   "titulo": "Theocritus",
+   "autor": "Jean Charles Cazin",
+   "fecha": "1885-90",
+   "imagen": "6c82c31d-c89d-6bf3-6517-7726897818ae",
+   "ancho": 1836,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/81500"
+  },
+  {
+   "id": "aic-81507",
+   "titulo": "House of Mère Bazot",
+   "autor": "Charles François Daubigny",
+   "fecha": "1874",
+   "imagen": "68e24e96-1f25-75cd-bb2c-232713f131a9",
+   "ancho": 3000,
+   "alto": 1506,
+   "origen": "https://www.artic.edu/artworks/81507"
+  },
+  {
+   "id": "aic-81510",
+   "titulo": "Souvenir of Italy",
+   "autor": "Jean Baptiste Camille Corot",
+   "fecha": "1855–60",
+   "imagen": "db1f6435-23d1-b7ac-9c44-ad70cefdb9c3",
+   "ancho": 1791,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/81510"
+  },
+  {
+   "id": "aic-81516",
+   "titulo": "In the Auvergne",
+   "autor": "Jean François Millet",
+   "fecha": "c. 1866–69",
+   "imagen": "7a313db7-2369-1c7b-b4f7-a1d29218f778",
+   "ancho": 2721,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/81516"
+  },
+  {
+   "id": "aic-81521",
+   "titulo": "The Woodchopper",
+   "autor": "Jean François Millet",
+   "fecha": "c. 1858–66",
+   "imagen": "e7928f74-f52e-e7d5-77ab-8b3d93b8b727",
+   "ancho": 1780,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/81521"
+  },
+  {
+   "id": "aic-81535",
+   "titulo": "Sea View, Calm Weather (Vue de mer, temps calme)",
+   "autor": "Édouard Manet",
+   "fecha": "1864",
+   "imagen": "8be90e71-83c3-3f98-a972-4acb9ce0e773",
+   "ancho": 21299,
+   "alto": 16770,
+   "origen": "https://www.artic.edu/artworks/81535"
+  },
+  {
+   "id": "aic-81537",
+   "titulo": "Bordighera",
+   "autor": "Claude Monet",
+   "fecha": "1884",
+   "imagen": "4d1b3ad0-14db-0d21-ad9f-17abb8bdfbb5",
+   "ancho": 6018,
+   "alto": 4842,
+   "origen": "https://www.artic.edu/artworks/81537"
+  },
+  {
+   "id": "aic-81545",
+   "titulo": "Stacks of Wheat (Sunset, Snow Effect)",
+   "autor": "Claude Monet",
+   "fecha": "1890–91",
+   "imagen": "be0d3e50-a600-6f33-ea8f-16a34d892442",
+   "ancho": 6031,
+   "alto": 3896,
+   "origen": "https://www.artic.edu/artworks/81545"
+  },
+  {
+   "id": "aic-81546",
+   "titulo": "The Petite Creuse River",
+   "autor": "Claude Monet",
+   "fecha": "1889",
+   "imagen": "ec1f6262-09c2-8f7e-baa9-9c0b267337ff",
+   "ancho": 6441,
+   "alto": 4532,
+   "origen": "https://www.artic.edu/artworks/81546"
+  },
+  {
+   "id": "aic-81557",
+   "titulo": "Seascape",
+   "autor": "Pierre-Auguste Renoir",
+   "fecha": "1879",
+   "imagen": "caf4fa39-e2e8-344a-542c-2d9a03ec9d4b",
+   "ancho": 2855,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/81557"
+  },
+  {
+   "id": "aic-81564",
+   "titulo": "Husking Bee, Island of Nantucket",
+   "autor": "Eastman Johnson",
+   "fecha": "1876",
+   "imagen": "8a647e1c-d778-db71-6ba4-6456b800d6b9",
+   "ancho": 16047,
+   "alto": 7906,
+   "origen": "https://www.artic.edu/artworks/81564"
+  },
+  {
+   "id": "aic-81574",
+   "titulo": "Grey and Silver: Old Battersea Reach",
+   "autor": "James McNeill Whistler",
+   "fecha": "1863",
+   "imagen": "f0b3ff64-d68e-3fd2-ffc9-5470eb9fea6e",
+   "ancho": 9833,
+   "alto": 7200,
+   "origen": "https://www.artic.edu/artworks/81574"
+  },
+  {
+   "id": "aic-84088",
+   "titulo": "Violet and Silver—The Deep Sea",
+   "autor": "James McNeill Whistler",
+   "fecha": "1893",
+   "imagen": "5f663d6c-0121-a8ca-e875-896d9857a3f3",
+   "ancho": 12914,
+   "alto": 8780,
+   "origen": "https://www.artic.edu/artworks/84088"
+  },
+  {
+   "id": "aic-84709",
+   "titulo": "Still Life with Game Fowl",
+   "autor": "Juan Sánchez Cotán",
+   "fecha": "c. 1600–3",
+   "imagen": "f2021182-1302-f76f-97f1-4e7850030e3b",
+   "ancho": 11148,
+   "alto": 8546,
+   "origen": "https://www.artic.edu/artworks/84709"
+  },
+  {
+   "id": "aic-8610",
+   "titulo": "Flowers in a Vase",
+   "autor": "Dutch",
+   "fecha": "c. 1750",
+   "imagen": "3ad78710-cc0e-4ece-6ab7-97d7542c3dc8",
+   "ancho": 1920,
+   "alto": 1978,
+   "origen": "https://www.artic.edu/artworks/8610"
+  },
+  {
+   "id": "aic-86297",
+   "titulo": "Two Boats in a Storm",
+   "autor": "Jules Dupré",
+   "fecha": "1870–75",
+   "imagen": "6e7e8593-f529-4b73-9f96-75ff24623fe9",
+   "ancho": 2970,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/86297"
+  },
+  {
+   "id": "aic-86298",
+   "titulo": "Study of a Cow",
+   "autor": "Emile van Marcke de Lummen",
+   "fecha": "c. 1875–90",
+   "imagen": "c2bf35ea-3878-ffd1-18c3-311f13db873a",
+   "ancho": 3000,
+   "alto": 2040,
+   "origen": "https://www.artic.edu/artworks/86298"
+  },
+  {
+   "id": "aic-863",
+   "titulo": "Pastoral Landscape with Ruins",
+   "autor": "Adriaen van de Velde",
+   "fecha": "1664",
+   "imagen": "a34d9d72-c4ec-0750-389e-a01215c9aab0",
+   "ancho": 2656,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/863"
+  },
+  {
+   "id": "aic-869",
+   "titulo": "The Watermill with the Great Red Roof",
+   "autor": "Meindert Hobbema",
+   "fecha": "c. 1665",
+   "imagen": "237c25a2-6051-a8e7-1610-a01938d4deab",
+   "ancho": 9443,
+   "alto": 6967,
+   "origen": "https://www.artic.edu/artworks/869"
+  },
+  {
+   "id": "aic-86994",
+   "titulo": "Birds in Landscape",
+   "autor": "Marmaduke Cradock",
+   "fecha": "Date unknown",
+   "imagen": "e1e58d46-02e9-092f-b9ef-56ad14668056",
+   "ancho": 2212,
+   "alto": 2351,
+   "origen": "https://www.artic.edu/artworks/86994"
+  },
+  {
+   "id": "aic-86998",
+   "titulo": "Sandvika, Norway",
+   "autor": "Claude Monet",
+   "fecha": "1895",
+   "imagen": "07d8dd31-d44b-85aa-ab09-ca51ee86f631",
+   "ancho": 8923,
+   "alto": 6981,
+   "origen": "https://www.artic.edu/artworks/86998"
+  },
+  {
+   "id": "aic-87045",
+   "titulo": "Still Life with Geranium",
+   "autor": "Henri Matisse",
+   "fecha": "1906",
+   "imagen": "d0049e0b-bd55-020e-aa8c-b137d06ae7df",
+   "ancho": 8855,
+   "alto": 11010,
+   "origen": "https://www.artic.edu/artworks/87045"
+  },
+  {
+   "id": "aic-87054",
+   "titulo": "The Covenant",
+   "autor": "Follower of John Martin",
+   "fecha": "c. 1843",
+   "imagen": "5b32e8a4-c214-bd41-1d29-9ba3bfb13f1f",
+   "ancho": 2895,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/87054"
+  },
+  {
+   "id": "aic-87088",
+   "titulo": "Water Lily Pond",
+   "autor": "Claude Monet",
+   "fecha": "1900",
+   "imagen": "8534685d-1102-e1e3-e194-94f6e925e8b0",
+   "ancho": 5448,
+   "alto": 4845,
+   "origen": "https://www.artic.edu/artworks/87088"
+  },
+  {
+   "id": "aic-874",
+   "titulo": "Landscape",
+   "autor": "Jean Charles Cazin",
+   "fecha": "c. 1895",
+   "imagen": "3a34f988-f779-2e96-1786-8945b6b9c87d",
+   "ancho": 2829,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/874"
+  },
+  {
+   "id": "aic-876",
+   "titulo": "October Day",
+   "autor": "Jean Charles Cazin",
+   "fecha": "1890–93",
+   "imagen": "3ef69544-a84c-dfa4-df6a-346b4b59c351",
+   "ancho": 2733,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/876"
+  },
+  {
+   "id": "aic-883",
+   "titulo": "Wounded Lioness",
+   "autor": "Pierre Andrieu",
+   "fecha": "c. 1850",
+   "imagen": "565dd29f-6c02-3f31-3db2-46902059f047",
+   "ancho": 3000,
+   "alto": 1791,
+   "origen": "https://www.artic.edu/artworks/883"
+  },
+  {
+   "id": "aic-884",
+   "titulo": "Tiger Resting",
+   "autor": "Pierre Andrieu",
+   "fecha": "c. 1845",
+   "imagen": "1bc44619-6b1d-5398-cf41-f4af38f6e17f",
+   "ancho": 8180,
+   "alto": 4140,
+   "origen": "https://www.artic.edu/artworks/884"
+  },
+  {
+   "id": "aic-889",
+   "titulo": "Barks Fleeing Before the Storm",
+   "autor": "Jules Dupré",
+   "fecha": "1870–75",
+   "imagen": "80df29cd-493f-23c0-3e51-4ddc38b3f34f",
+   "ancho": 3000,
+   "alto": 1941,
+   "origen": "https://www.artic.edu/artworks/889"
+  },
+  {
+   "id": "aic-891",
+   "titulo": "The Cottage by the Roadside, Stormy Sky",
+   "autor": "Jules Dupré",
+   "fecha": "c. 1860",
+   "imagen": "f4d85da1-5c80-3c7b-38cc-bf324d6ce670",
+   "ancho": 2923,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/891"
+  },
+  {
+   "id": "aic-893",
+   "titulo": "Landscape",
+   "autor": "Théodore Rousseau",
+   "fecha": "c. 1850",
+   "imagen": "3527f037-a9b2-9253-1a92-dcd281b54340",
+   "ancho": 2827,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/893"
+  },
+  {
+   "id": "aic-894",
+   "titulo": "Springtime",
+   "autor": "Théodore Rousseau",
+   "fecha": "c. 1860",
+   "imagen": "f5731565-80bd-6d4c-8790-d0c252d92bd4",
+   "ancho": 3000,
+   "alto": 2202,
+   "origen": "https://www.artic.edu/artworks/894"
+  },
+  {
+   "id": "aic-8971",
+   "titulo": "Coast of Maine",
+   "autor": "Winslow Homer",
+   "fecha": "1893",
+   "imagen": "de060306-b5a3-5139-cad9-57e9c274d7c3",
+   "ancho": 2823,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/8971"
+  },
+  {
+   "id": "aic-8980",
+   "titulo": "Landscape with Two Poplars",
+   "autor": "Vasily Kandinsky",
+   "fecha": "1912",
+   "imagen": "9694ca0c-c4c4-e48d-566f-4d248990cff4",
+   "ancho": 8496,
+   "alto": 6694,
+   "origen": "https://www.artic.edu/artworks/8980"
+  },
+  {
+   "id": "aic-90048",
+   "titulo": "Distant View of Niagara Falls",
+   "autor": "Thomas Cole",
+   "fecha": "1830",
+   "imagen": "18092196-50ae-3ff1-9205-1b3110e966c3",
+   "ancho": 10490,
+   "alto": 8127,
+   "origen": "https://www.artic.edu/artworks/90048"
+  },
+  {
+   "id": "aic-92975",
+   "titulo": "King Anushirwan and the Owls, from the Khamsa of Nizami",
+   "autor": "Islamic",
+   "fecha": "Safavid dynasty (1501–1722), c.1535",
+   "imagen": "8ef484f2-f83f-113f-ce5c-8d5e48cf5282",
+   "ancho": 3919,
+   "alto": 6652,
+   "origen": "https://www.artic.edu/artworks/92975"
+  },
+  {
+   "id": "aic-94126",
+   "titulo": "Still Life with Monkey, Fruits, and Flowers",
+   "autor": "Jean-Baptiste Oudry",
+   "fecha": "1724",
+   "imagen": "293ab61e-5536-c2d3-936a-4116f027260c",
+   "ancho": 6649,
+   "alto": 6452,
+   "origen": "https://www.artic.edu/artworks/94126"
+  },
+  {
+   "id": "aic-94127",
+   "titulo": "Crossing the Ford",
+   "autor": "George Inness",
+   "fecha": "1848",
+   "imagen": "74688577-011f-6b8f-bab7-ac459cb9c889",
+   "ancho": 7586,
+   "alto": 6729,
+   "origen": "https://www.artic.edu/artworks/94127"
+  },
+  {
+   "id": "aic-94239",
+   "titulo": "Landscape",
+   "autor": "Théodore Rousseau",
+   "fecha": "c. 1860",
+   "imagen": "43228273-29dd-c5d7-b75c-536109504fc0",
+   "ancho": 3000,
+   "alto": 2114,
+   "origen": "https://www.artic.edu/artworks/94239"
+  },
+  {
+   "id": "aic-94240",
+   "titulo": "Flowers: Poppies and Daisies",
+   "autor": "Odilon Redon",
+   "fecha": "c. 1867",
+   "imagen": "d424c734-f5c1-5f89-3bb8-d83e4e0287e3",
+   "ancho": 2832,
+   "alto": 2250,
+   "origen": "https://www.artic.edu/artworks/94240"
+  },
+  {
+   "id": "aic-94841",
+   "titulo": "The Song of the Lark",
+   "autor": "Jules Breton",
+   "fecha": "1884",
+   "imagen": "48b2de88-ba73-8e19-f448-d1cef4a1c847",
+   "ancho": 4724,
+   "alto": 6127,
+   "origen": "https://www.artic.edu/artworks/94841"
+  },
+  {
+   "id": "aic-97292",
+   "titulo": "Spring in France",
+   "autor": "Robert William Vonnoh",
+   "fecha": "1890",
+   "imagen": "0787ea3c-9c03-65a2-adeb-5f5343794324",
+   "ancho": 3000,
+   "alto": 2069,
+   "origen": "https://www.artic.edu/artworks/97292"
+  },
+  {
+   "id": "aic-97933",
+   "titulo": "Water Lily Pond",
+   "autor": "Claude Monet",
+   "fecha": "1917–19",
+   "imagen": "7a23ad22-2044-6d7d-6315-9b101dadc559",
+   "ancho": 6861,
+   "alto": 4426,
+   "origen": "https://www.artic.edu/artworks/97933"
+  }
+ ]
+}

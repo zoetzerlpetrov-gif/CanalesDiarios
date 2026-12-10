@@ -52,9 +52,18 @@
   .pie i { width: 18px; height: 18px; border-radius: 50%; background: color-mix(in srgb, var(--tinta) 25%, transparent); }
   .pie i.si { background: var(--acento); width: 54px; border-radius: 9px; }
   .fecha { position: absolute; left: 0; right: 0; bottom: 64px; text-align: center; font-size: 26px; color: var(--gris); letter-spacing: .12em; text-transform: uppercase; }
+  /* Pintura de fondo (dominio público): ocupa todo el cuadro y se acerca despacio durante todo el video. */
+  #pintura { position: absolute; inset: 0; overflow: hidden; display: none; background: var(--fondo); }
+  #pintura img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 45%; }
+  #pintura .velo { position: absolute; inset: 0; }
+  .con-pintura #pintura { display: block; }
+  .credito { position: absolute; left: 60px; right: 60px; bottom: 44px; text-align: center; font-size: 22px; line-height: 1.3;
+    color: var(--tinta); opacity: .8; font-family: "Inter", "Outfit", "DejaVu Sans", sans-serif; }
+  .con-pintura .lienzo { background: transparent; }
 </style>
 </head>
 <body>
+<div id="pintura"></div>
 <div class="lienzo" id="lienzo"></div>
 <script>
   const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -68,10 +77,28 @@
     document.head.appendChild(st);
   }
   function tamFrase(t) { const n = t.length; return n <= 50 ? 112 : n <= 90 ? 96 : n <= 140 ? 82 : n <= 200 ? 70 : 60; }
+  // Pintura: capa fija detrás del lienzo; el acercamiento usa el tiempo total del video (t0 + t), así no salta entre escenas.
+  let pin = null, t0 = 0, total = 1, tipoActual = "";
+  function ponerPintura(m, e) {
+    pin = m.pintura && m.pintura.src ? m.pintura : null;
+    t0 = e.t0 || 0; total = Math.max(1, m.total || 1); tipoActual = e.tipo;
+    document.body.classList.toggle("con-pintura", !!pin);
+    const caja = document.getElementById("pintura");
+    if (!pin) { caja.innerHTML = ""; return; }
+    if (caja.dataset.src !== pin.src) { caja.innerHTML = `<img src="${pin.src}"><div class="velo"></div>`; caja.dataset.src = pin.src; }
+    const portada = e.tipo === "portada";
+    caja.querySelector(".velo").style.background = portada ? "linear-gradient(180deg, color-mix(in srgb, var(--fondo) 30%, transparent) 0%, color-mix(in srgb, var(--fondo) 72%, transparent) 42%, color-mix(in srgb, var(--fondo) 88%, transparent) 100%)" : "color-mix(in srgb, var(--fondo) 84%, transparent)";
+  }
+  function moverPintura(t) {
+    const img = pin && document.querySelector("#pintura img");
+    if (!img) return;
+    const x = Math.min(1, (t0 + t) / total);
+    img.style.transform = `scale(${(1.06 + 0.16 * x).toFixed(4)}) translate(${(-1.5 + 3 * x).toFixed(3)}%, ${(1 - 2 * x).toFixed(3)}%)`;
+  }
   window.escena = (e, m, i, n) => {
     cargarFuentes(m.fuentes);
     for (const [k, v] of Object.entries(m.paleta || {})) if (/^#[0-9a-f]{6}$/i.test(String(v))) document.documentElement.style.setProperty(`--${k}`, v);
-    dur = e.dur || 5;
+    dur = e.dur || 5; ponerPintura(m, e);
     const v = Number(m.variante || 0) % 3;
     const f = new Date(m.fecha + "T12:00:00");
     let cuerpo = "";
@@ -88,15 +115,17 @@
       <div class="cta" data-a="3">${(e.cta || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div><div class="sub" data-a="4">${esc(m.handle)}</div>`;
     const cabeza = e.tipo === "portada" || e.tipo === "cierre" ? `<div class="cabeza" style="visibility:hidden"><img src="${m.logo}"></div>`
       : `<div class="cabeza"><img src="${m.logo}"><div><div class="nombre">${esc(m.canal)}</div><div class="handle">${esc(m.handle)}</div></div></div>`;
+    const cred = pin && e.tipo === "portada" ? `<div class="credito">Pintura: ${esc(pin.titulo)} · ${esc(pin.autor)}</div>` : "";
     const pie = `<div class="pie">${Array.from({ length: n }, (_, k) => `<i class="${k === i ? "si" : ""}"></i>`).join("")}</div>`;
     document.getElementById("lienzo").className = `lienzo v${v} t-${e.tipo}`;
-    document.getElementById("lienzo").innerHTML = `<div class="grano"></div><div class="marco"></div>${cabeza}<div class="centro">${cuerpo}</div>${pie}`;
+    document.getElementById("lienzo").innerHTML = `<div class="grano"></div><div class="marco"></div>${cabeza}<div class="centro">${cuerpo}</div>${pie}${cred}`;
     animados = [...document.querySelectorAll("[data-a]")];
     palabras = [...document.querySelectorAll(".frase span")];
     window.aTiempo(0);
   };
   const suave = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3));
   window.aTiempo = (t) => {
+    moverPintura(t);
     for (const el of animados) {
       const orden = Number(el.dataset.a);
       const ini = orden === 9 ? Math.min(dur * 0.72, 0.4 + palabras.length * 0.16) : 0.15 + (orden - 1) * 0.28;

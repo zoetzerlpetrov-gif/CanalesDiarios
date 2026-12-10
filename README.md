@@ -44,6 +44,15 @@ en la portada, junto a cada ingrediente, en cada paso y en las ideas del libro.
 - `motor/dibujos.py` elige el ícono con reglas fijas de palabras clave (por ejemplo «licúa» → licuadora, «chile» → chile). No se usa IA.
 - Para agregar íconos: añade la regla en `motor/dibujos.py` y vuelve a correr `herramientas/construir_iconos.py` con la carpeta `icons/outline` del paquete `@tabler/icons`.
 
+## Pinturas de fondo y dibujos de Adivina
+
+- **Fuente de la Sabiduría** y **La Hora del Alma** ponen de fondo una pintura de dominio público (paisajes, ríos, cielos, flores, bodegones; sin personas) que se acerca despacio durante todo el video. Debajo hay un velo del color de la paleta para que el texto se lea.
+  - Catálogo: `catalogos/pinturas.json`, armado con `herramientas/descargar_pinturas.py` desde la API abierta del Art Institute of Chicago (datos CC0, obras marcadas como dominio público).
+  - La imagen se descarga al generar el video (`motor/pinturas.py`). Si falla la descarga, el video sale con el fondo de siempre.
+  - El crédito («Imagen de fondo: título, autor, año…») se agrega solo a la descripción y aparece pequeño en la portada.
+  - Cada canal recorre todo el catálogo antes de repetir una pintura (hoy 212, unos 7 meses). Para ampliar, vuelve a correr el script con más temas.
+- **Adivina Adivinador** (cultura general) muestra un boceto según el tema de cada pregunta: película para Cine, matraz para Ciencia, moneda para Monedas… Sale del tema y nunca del texto de la pregunta, para no soplar la respuesta.
+
 ## Aprobar el contenido
 
 1. Abre la página **Mesa de aprobación** (enlace en la conversación con Claude). Aprueba con **A**, rechaza con **R**, salta con **→**.
