@@ -340,9 +340,22 @@ def armar_video(g, c, salida, paleta):
         print("aviso: sin voz sintética en alguna escena; el video sale sin locución en esas escenas", file=sys.stderr)
     datos = os.path.join(tmp, "escenas.json")
     logo = os.path.join(RAIZ, c["logo"])
+    pintura = None
+    if c.get("pinturas"):
+        import pinturas
+        pintura = pinturas.preparar(c.get("clave", c["nombre"]), g["fecha"], tmp)
+        if pintura:
+            g["descripcion"] = g["descripcion"].rstrip() + "\n\nImagen de fondo: " + pintura["credito"]
+        else:
+            print("aviso: no se pudo descargar la pintura del día; se usa el fondo de siempre", file=sys.stderr)
+    inicio = 0.0
+    for e in escenas:
+        e["t0"] = round(inicio, 2)
+        inicio += e["dur"]
     with open(datos, "w", encoding="utf-8") as f:
         json.dump({"meta": {"paleta": paleta, "fecha": g["fecha"], "canal": c["nombre"], "handle": c["handle"],
-                            "logo": "file://" + logo, "variante": g.get("variante", 0), "estilo": c.get("estilo", ""), "fuentes": "file://" + os.path.join(RAIZ, "fuentes")},
+                            "logo": "file://" + logo, "variante": g.get("variante", 0), "estilo": c.get("estilo", ""), "fuentes": "file://" + os.path.join(RAIZ, "fuentes"),
+                            "pintura": pintura, "total": round(inicio, 2)},
                    "escenas": escenas}, f, ensure_ascii=False)
     plantilla = os.path.join(RAIZ, "plantillas", c["plantilla"])
     subprocess.run(["node", os.path.join(AQUI, "grabar.mjs"), datos, tmp, plantilla], check=True, timeout=TOPE_GRABAR_S)

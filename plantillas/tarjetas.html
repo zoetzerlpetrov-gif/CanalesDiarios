@@ -84,6 +84,7 @@
   ul.lista li.con-dib svg.boceto { flex: none; width: 1.8em; height: 1.8em; }
   ol.pasos li.con-dib { grid-template-columns: 96px 1fr 120px; }
   ol.pasos li.con-dib svg.boceto { width: 120px; height: 120px; }
+  svg.boceto.tema { width: 200px; height: 200px; align-self: center; margin-bottom: -16px; }
   .tarjeta svg.boceto.arriba { width: 150px; height: 150px; align-self: center; }
   .pie { position: relative; display: flex; justify-content: center; gap: 16px; }
   .pie i { width: 18px; height: 18px; border-radius: 50%; background: color-mix(in srgb, var(--tinta) 25%, transparent); }
@@ -152,7 +153,7 @@
       if (e.tipo === "pregunta" && e.cuenta) reloj = { desde: e.cuenta };
       const largo = Math.max(...ops.map((x) => String(x).length), 0), fo = largo > 34 ? 40 : largo > 22 ? 46 : 52;
       const A = (k) => (e.tipo === "respuesta" ? "" : ` data-a="${k}"`);  // la respuesta repite la pantalla: aparece completa, sin animación
-      cuerpo = `<span class="pill"${A(1)}>${esc(e.etiqueta)}</span>
+      cuerpo = `${e.dibujo ? boceto(e.dibujo, e.tipo === "respuesta" ? -20 : 1, "tema") : ""}<span class="pill"${A(1)}>${esc(e.etiqueta)}</span>
         <div class="puntos"${A(1)}>${Array.from({ length: e.total || 4 }, (_, k) => `<i class="${k < e.numero ? "si" : ""}"></i>`).join("")}</div>
         <div class="pista"${A(2)} style="font-size:${tam(e.texto, [[40, 84], [70, 72], [110, 62], [999, 54]])}px">${esc(e.texto)}</div>
         <div class="opciones"${A(3)}>${ops.map((x, k) => `<div class="${e.tipo === "respuesta" ? (x === e.correcta ? "bien" : "mal") : ""}" style="font-size:${fo}px"><b>${"ABC"[k]}</b><span>${esc(x)}</span></div>`).join("")}</div>

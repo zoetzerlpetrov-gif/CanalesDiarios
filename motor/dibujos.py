@@ -137,5 +137,17 @@ def uno(texto, reglas, respaldo):
     return r[0] if r else respaldo
 
 
+# Adivina Adivinador: un dibujo por TEMA (el tema ya se ve en la etiqueta). Nunca se elige por el texto de la pregunta,
+# para no soplar la respuesta (en «¿Qué deporte practicó…?» un balón la diría).
+TEMAS = {"Cine": "movie", "Deportes": "trophy", "Lugares del mundo": "world-pin", "Personajes": "user-star", "Capitales": "building-monument",
+         "Literatura": "book-2", "Ciencia": "flask", "Monedas": "coin", "Arte": "palette", "México": "pyramid", "Geografía": "map-2",
+         "Matemáticas": "math-symbols", "Animales": "paw", "Historia": "hourglass", "Cuerpo humano": "heartbeat", "Curiosidades": "bulb",
+         "Comida": "bowl-spoon", "Inventos": "bulb", "Música": "music"}
+
+
+def de_tema(tema):
+    return TEMAS.get(tema, "bulb")
+
+
 def todos_los_nombres():
-    return sorted({i for _, i in COCINA + LIBRO + GENERO} | {"book", "bulb", "chef-hat", "pepper", "flame", "bowl-spoon", "leaf", "star"})
+    return sorted({i for _, i in COCINA + LIBRO + GENERO} | {"book", "bulb", "chef-hat", "pepper", "flame", "bowl-spoon", "leaf", "star"} | set(TEMAS.values()))

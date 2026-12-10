@@ -281,9 +281,50 @@ def test_bocetos_existen_en_iconos_js():
     guiones = [libro.guion("2026-12-10", b) for b in cat("libro")["libros"]]
     guiones += [delicias.guion("2026-12-10", i) for i in delicias.combinaciones()[:40]]
     guiones += [alchile.guion("2026-12-10", i) for i in alchile.combinaciones()[:40]]
+    import adivina
+    trivia = cat("trivia")["preguntas"]
+    temas = {}
+    for q in trivia:
+        temas.setdefault(q["tema"], q)
+    guiones.append(adivina.guion_cultura("2026-12-11", list(temas.values())))
     for g in guiones:
         for e in g["escenas"]:
             usados = list(e.get("dibujos") or []) + ([e["dibujo"]] if e.get("dibujo") else [])
             assert all(u in disponibles for u in usados), (g["id"], usados)
             if e["tipo"] in ("lista", "pasos") and e.get("dibujos"):
                 assert len(e["dibujos"]) == len(e["items"]), g["id"]
+
+
+def test_dibujo_de_adivina_sale_del_tema_no_de_la_pregunta():
+    import adivina
+    import dibujos
+    for q in cat("trivia")["preguntas"]:
+        assert q["tema"] in dibujos.TEMAS, q["tema"]
+    qs = cat("trivia")["preguntas"][:3]
+    g = adivina.guion_cultura("2026-12-11", qs)
+    for e in g["escenas"]:
+        if e["tipo"] in ("pregunta", "respuesta"):
+            assert e["dibujo"] == dibujos.de_tema(qs[e["numero"] - 1]["tema"])
+
+
+def test_pinturas_catalogo_y_eleccion():
+    import pinturas
+    lista = cat("pinturas")["pinturas"]
+    assert len(lista) >= 150
+    ids = [p["id"] for p in lista]
+    assert len(ids) == len(set(ids))
+    for p in lista:
+        assert p["titulo"] and p["autor"] and re.fullmatch(r"[0-9a-f-]{36}", p["imagen"]), p
+        assert "null" not in pinturas.credito(p).lower()
+    # Mismo día → misma pintura; días seguidos recorren todo el catálogo antes de repetir.
+    assert pinturas.elegir("reloj", "2026-12-10") == pinturas.elegir("reloj", "2026-12-10")
+    from datetime import date, timedelta
+    d0 = date(2027, 1, 1)
+    vistas = {pinturas.elegir("sabiduria", (d0 + timedelta(days=k)).isoformat())["id"] for k in range(len(lista))}
+    assert len(vistas) == len(lista)
+    assert pinturas.elegir("sabiduria", "2026-12-10", []) is None
+
+
+def test_pinturas_solo_en_sabiduria_y_reloj():
+    canales = comun.config()["canales"]
+    assert {k for k, c in canales.items() if c.get("pinturas")} == {"sabiduria", "reloj"}

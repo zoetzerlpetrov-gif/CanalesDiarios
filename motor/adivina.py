@@ -9,6 +9,7 @@ Las canciones no entran: en Wikidata el intérprete muchas veces es una versión
 import re
 
 from comun import aprobaciones, dia, leer_json, numeros_para_voz
+from dibujos import de_tema
 
 CATALOGO = "catalogos/adivina.json"
 TRIVIA = "catalogos/trivia.json"
@@ -68,10 +69,10 @@ def guion_cultura(fecha, qs):
         ops_voz = " ".join(f"{letras[i]}: {numeros_para_voz(o)}." for i, o in enumerate(dichas))
         bien = q["opciones"].index(q["correcta"])
         escenas.append({"tipo": "pregunta", "etiqueta": f"Pregunta {k} de {n} · {q['tema']}", "numero": k, "total": n,
-                        "texto": q["pregunta"], "opciones": q["opciones"], "cuenta": 5, "tras": 0.3,
+                        "texto": q["pregunta"], "opciones": q["opciones"], "cuenta": 5, "tras": 0.3, "dibujo": de_tema(q["tema"]),
                         "voz": f"Pregunta {numeros_para_voz(str(k))}. {numeros_para_voz(q.get('voz') or q['pregunta'])} ‖ {ops_voz}", "respiro": 5.3})
         escenas.append({"tipo": "respuesta", "etiqueta": "¡Respuesta!", "numero": k, "total": n, "texto": q["pregunta"],
-                        "opciones": q["opciones"], "correcta": q["correcta"],
+                        "opciones": q["opciones"], "correcta": q["correcta"], "dibujo": de_tema(q["tema"]),
                         "voz": f"¡Es la {letras[bien]}! {numeros_para_voz(dichas[bien])}.", "respiro": 0.7})
     escenas.append({"tipo": "cierre", "titulo": f"¿Cuántas acertaste de {n}?", "cta": ["💬 Dinos tu marcador", "🔔 Un reto diario"],
                     "voz": "¿Cuántas acertaste? Déjalo en los comentarios.", "respiro": 1.0})
