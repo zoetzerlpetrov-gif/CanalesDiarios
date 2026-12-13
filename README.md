@@ -53,6 +53,12 @@ en la portada, junto a cada ingrediente, en cada paso y en las ideas del libro.
   - Cada canal recorre todo el catálogo antes de repetir una pintura (hoy 212, unos 7 meses). Para ampliar, vuelve a correr el script con más temas.
 - **Adivina Adivinador** (cultura general) muestra un boceto según el tema de cada pregunta: película para Cine, matraz para Ciencia, moneda para Monedas… Sale del tema y nunca del texto de la pregunta, para no soplar la respuesta.
 
+## Ficha del ángel (La Hora del Alma)
+
+Después de la escena del ángel hay una pantalla «¿Quién es?» con su coro, lo que la tradición le atribuye y un dato curioso que se alterna (origen hebreo del nombre en Éxodo 14:19–21, versículo asociado o grados del zodiaco).
+- Datos en `catalogos/reloj.json` → `angeles_info`. Coro y versículo vienen de la tabla de Wikipedia «Shem HaMephorash» (fuentes Rudd 2007 y Skinner 2006). El atributo es de la angelología popular moderna y varía entre autores.
+- Por esta escena, La Hora del Alma puede durar hasta 70 s (`duracion_max_s` en `config/canales.json`).
+
 ## Aprobar el contenido
 
 1. Abre la página **Mesa de aprobación** (enlace en la conversación con Claude). Aprueba con **A**, rechaza con **R**, salta con **→**.

@@ -142,7 +142,7 @@ def test_reloj_diez_años_sin_repetir():
     vistos = set()
     for k in range(DIEZ_AÑOS):
         g = reloj.guion("2026-12-03", c["horas"][k % len(c["horas"])], k // len(c["horas"]), c)
-        clave = (g["titulo"], g["escenas"][3]["consejo"])
+        clave = (g["titulo"], next(e["consejo"] for e in g["escenas"] if e["tipo"] == "afirmacion"))
         assert clave not in vistos, f"se repite el día {k}"
         vistos.add(clave)
 
@@ -336,3 +336,18 @@ def test_duraciones_en_cuadros_exactos():
         d = comun.cuadros_exactos(s)
         assert abs(d * comun.FPS - round(d * comun.FPS)) < 1e-6
         assert abs(d - s) <= 0.5 / comun.FPS + 1e-9 or s < 1 / comun.FPS
+
+
+def test_perfil_de_los_72_angeles():
+    c = cat("reloj")
+    info = c["angeles_info"]
+    assert len(info) == 72
+    for n in range(1, 73):
+        p = reloj.perfil_angel(n, c["angeles"][n - 1], c)
+        assert p["coro"] and p["atributo"] and p["dato"], n
+        assert "null" not in p["voz"].lower() and "none" not in p["voz"].lower(), n
+        assert not re.search(r"\d", p["voz"]), p["voz"]  # la voz dice los números en palabras
+    assert reloj.perfil_angel(1, "Vehuiah", c)["coro"] == "Serafines"
+    assert reloj.perfil_angel(72, "Mumiah", c)["coro"] == "Ángeles"
+    g = reloj.guion("2026-12-14", "22:22")
+    assert [e["tipo"] for e in g["escenas"]] == ["portada", "numerologia", "angel", "perfil", "afirmacion", "cierre"]
