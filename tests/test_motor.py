@@ -328,3 +328,11 @@ def test_pinturas_catalogo_y_eleccion():
 def test_pinturas_solo_en_sabiduria_y_reloj():
     canales = comun.config()["canales"]
     assert {k for k, c in canales.items() if c.get("pinturas")} == {"sabiduria", "reloj"}
+
+
+def test_duraciones_en_cuadros_exactos():
+    # El video se graba en cuadros (25 por segundo); si una escena dura 5.78 s y la otra 13.97 s, el audio y el video deben medir igual.
+    for s in (0.01, 2.75, 5.78, 13.97, 12.9, 11.651, 4.659):
+        d = comun.cuadros_exactos(s)
+        assert abs(d * comun.FPS - round(d * comun.FPS)) < 1e-6
+        assert abs(d - s) <= 0.5 / comun.FPS + 1e-9 or s < 1 / comun.FPS

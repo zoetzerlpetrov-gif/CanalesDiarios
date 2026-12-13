@@ -128,8 +128,8 @@
     moverPintura(t);
     for (const el of animados) {
       const orden = Number(el.dataset.a);
-      const ini = orden === 9 ? Math.min(dur * 0.72, 0.4 + palabras.length * 0.16) : 0.15 + (orden - 1) * 0.28;
-      const k = suave((t - ini) / 0.5);
+      const ini = orden === 9 ? Math.min(dur * 0.72, 0.4 + palabras.length * 0.16) : Math.max(0, orden - 1) * 0.12;
+      const k = suave((t - ini) / 0.3);
       el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * 50}px)`;
     }
     // La frase aparece palabra por palabra durante el primer 70 % de la escena (más o menos al ritmo de la voz).
