@@ -60,7 +60,10 @@ def tipo_de(hhmm):
         return "espejo"
     if hhmm == "12:34":
         return "escalera"
-    return "triple"
+    cifras = h + m
+    if max(cifras.count(c) for c in cifras) >= 3:
+        return "triple"
+    return "especial"  # cualquier otra hora pedida a mano (p. ej. 03:24)
 
 
 TIPOS = {
@@ -68,6 +71,7 @@ TIPOS = {
     "espejo": "Se llama hora espejo porque los minutos son la hora al revés",
     "escalera": "Se le dice hora escalera porque los números van en orden: uno, dos, tres, cuatro",
     "triple": "Se le dice hora triple porque un mismo número aparece tres veces o más",
+    "especial": "No es una hora repetida ni espejo, pero si te aparece seguido, la numerología también le busca un sentido",
 }
 
 TITULOS_ENFOQUE = [
