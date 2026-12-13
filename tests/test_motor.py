@@ -351,3 +351,11 @@ def test_perfil_de_los_72_angeles():
     assert reloj.perfil_angel(72, "Mumiah", c)["coro"] == "Ángeles"
     g = reloj.guion("2026-12-14", "22:22")
     assert [e["tipo"] for e in g["escenas"]] == ["portada", "numerologia", "angel", "perfil", "afirmacion", "cierre"]
+
+
+def test_tipo_de_hora_libre():
+    c = cat("reloj")
+    assert {reloj.tipo_de(h) for h in c["horas"]} <= {"repetida", "espejo", "escalera", "triple"}
+    assert reloj.tipo_de("03:24") == "especial"
+    g = reloj.guion("2026-12-14", "03:24")
+    assert "hora triple" not in g["titulo"] and "triple" not in g["escenas"][1]["voz"]
