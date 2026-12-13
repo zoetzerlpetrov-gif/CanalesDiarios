@@ -436,5 +436,368 @@
     "agradece una lección que llegó con un error."
    ]
   }
- ]
+ ],
+ "angeles_info": [
+  {
+   "coro": "Serafines",
+   "cita": "Salmo 3:3",
+   "atributo": "la voluntad y los nuevos comienzos"
+  },
+  {
+   "coro": "Serafines",
+   "cita": "Salmo 22:19",
+   "atributo": "el amor y la fidelidad en pareja"
+  },
+  {
+   "coro": "Serafines",
+   "cita": "Salmo 91:2",
+   "atributo": "la protección ante la adversidad"
+  },
+  {
+   "coro": "Serafines",
+   "cita": "Salmo 6:4",
+   "atributo": "los viajes y el fin de las tormentas interiores"
+  },
+  {
+   "coro": "Serafines",
+   "cita": "Salmo 34:4",
+   "atributo": "la paz y el aprendizaje"
+  },
+  {
+   "coro": "Serafines",
+   "cita": "Salmo 9:11",
+   "atributo": "la luz y el arte"
+  },
+  {
+   "coro": "Serafines",
+   "cita": "Salmo 103:8",
+   "atributo": "la paciencia y los secretos de la naturaleza"
+  },
+  {
+   "coro": "Serafines",
+   "cita": "Salmo 95:6",
+   "atributo": "la gratitud y las buenas cosechas"
+  },
+  {
+   "coro": "Querubines",
+   "cita": "Salmo 25:6",
+   "atributo": "la misericordia y el perdón"
+  },
+  {
+   "coro": "Querubines",
+   "cita": "Salmo 33:22",
+   "atributo": "la gracia y la regeneración"
+  },
+  {
+   "coro": "Querubines",
+   "cita": "Salmo 18:46",
+   "atributo": "la victoria y el reconocimiento"
+  },
+  {
+   "coro": "Querubines",
+   "cita": "Salmo 10:1",
+   "atributo": "el refugio y los sueños"
+  },
+  {
+   "coro": "Querubines",
+   "cita": "Salmo 98:4",
+   "atributo": "la amistad y la reconciliación"
+  },
+  {
+   "coro": "Querubines",
+   "cita": "Salmo 9:9",
+   "atributo": "la justicia y la verdad"
+  },
+  {
+   "coro": "Querubines",
+   "cita": "Salmo 94:22",
+   "atributo": "la purificación de los sentimientos"
+  },
+  {
+   "coro": "Querubines",
+   "cita": "Salmo 88:1",
+   "atributo": "la lealtad"
+  },
+  {
+   "coro": "Tronos",
+   "cita": "Salmo 8:9",
+   "atributo": "las revelaciones y los sueños"
+  },
+  {
+   "coro": "Tronos",
+   "cita": "Salmo 35:24",
+   "atributo": "la verdad en los juicios"
+  },
+  {
+   "coro": "Tronos",
+   "cita": "Salmo 40:1",
+   "atributo": "la memoria y la inteligencia"
+  },
+  {
+   "coro": "Tronos",
+   "cita": "Salmo 120:1",
+   "atributo": "la vocación espiritual"
+  },
+  {
+   "coro": "Tronos",
+   "cita": "Salmo 31:14",
+   "atributo": "el estudio y las ciencias"
+  },
+  {
+   "coro": "Tronos",
+   "cita": "Salmo 121:5",
+   "atributo": "el renombre y la buena fortuna"
+  },
+  {
+   "coro": "Tronos",
+   "cita": "Salmo 121:8",
+   "atributo": "el conocimiento de las plantas"
+  },
+  {
+   "coro": "Tronos",
+   "cita": "Salmo 33:18",
+   "atributo": "la protección y el refugio"
+  },
+  {
+   "coro": "Dominaciones",
+   "cita": "Salmo 9:1",
+   "atributo": "la sabiduría y el misterio"
+  },
+  {
+   "coro": "Dominaciones",
+   "cita": "Salmo 119:145",
+   "atributo": "la diplomacia y los acuerdos"
+  },
+  {
+   "coro": "Dominaciones",
+   "cita": "Salmo 140:1",
+   "atributo": "la libertad y la difusión del conocimiento"
+  },
+  {
+   "coro": "Dominaciones",
+   "cita": "Salmo 71:12",
+   "atributo": "la prudencia"
+  },
+  {
+   "coro": "Dominaciones",
+   "cita": "Salmo 54:4",
+   "atributo": "la liberación y la meditación"
+  },
+  {
+   "coro": "Dominaciones",
+   "cita": "Salmo 71:5",
+   "atributo": "la paciencia y la fertilidad"
+  },
+  {
+   "coro": "Dominaciones",
+   "cita": "Salmo 71:16",
+   "atributo": "las ideas brillantes y el talento"
+  },
+  {
+   "coro": "Dominaciones",
+   "cita": "Salmo 33:4",
+   "atributo": "la clemencia y la buena memoria"
+  },
+  {
+   "coro": "Potestades",
+   "cita": "Salmo 94:11",
+   "atributo": "la lealtad y la confianza"
+  },
+  {
+   "coro": "Potestades",
+   "cita": "Salmo 131:3",
+   "atributo": "la calma y la obediencia interior"
+  },
+  {
+   "coro": "Potestades",
+   "cita": "Salmo 116:1",
+   "atributo": "la reconciliación familiar"
+  },
+  {
+   "coro": "Potestades",
+   "cita": "Salmo 26:8",
+   "atributo": "el trabajo y la vocación"
+  },
+  {
+   "coro": "Potestades",
+   "cita": "Salmo 80:3",
+   "atributo": "la ruptura de los círculos viciosos"
+  },
+  {
+   "coro": "Potestades",
+   "cita": "Salmo 91:9",
+   "atributo": "la búsqueda de la verdad"
+  },
+  {
+   "coro": "Potestades",
+   "cita": "Salmo 30:10",
+   "atributo": "la relación entre padres e hijos"
+  },
+  {
+   "coro": "Potestades",
+   "cita": "Salmo 88:14",
+   "atributo": "el consuelo y la liberación"
+  },
+  {
+   "coro": "Virtudes",
+   "cita": "Salmo 120:2",
+   "atributo": "la misión personal y la fe"
+  },
+  {
+   "coro": "Virtudes",
+   "cita": "Salmo 121:7",
+   "atributo": "el orden y la autoridad"
+  },
+  {
+   "coro": "Virtudes",
+   "cita": "Salmo 88:13",
+   "atributo": "la prosperidad"
+  },
+  {
+   "coro": "Virtudes",
+   "cita": "Salmo 119:108",
+   "atributo": "el éxito en las empresas"
+  },
+  {
+   "coro": "Virtudes",
+   "cita": "Salmo 94:18",
+   "atributo": "la vitalidad y la voluntad"
+  },
+  {
+   "coro": "Virtudes",
+   "cita": "Salmo 145:9",
+   "atributo": "la percepción y las revelaciones"
+  },
+  {
+   "coro": "Virtudes",
+   "cita": "Salmo 92:5",
+   "atributo": "la contemplación"
+  },
+  {
+   "coro": "Virtudes",
+   "cita": "Salmo 98:2",
+   "atributo": "la armonía en la pareja"
+  },
+  {
+   "coro": "Principados",
+   "cita": "Salmo 145:3",
+   "atributo": "la grandeza de espíritu"
+  },
+  {
+   "coro": "Principados",
+   "cita": "Salmo 145:8",
+   "atributo": "la elocuencia"
+  },
+  {
+   "coro": "Principados",
+   "cita": "Salmo 104:31",
+   "atributo": "el conocimiento oculto"
+  },
+  {
+   "coro": "Principados",
+   "cita": "Salmo 7:17",
+   "atributo": "la reparación de los errores"
+  },
+  {
+   "coro": "Principados",
+   "cita": "Salmo 119:75",
+   "atributo": "la comunicación espiritual y el estudio"
+  },
+  {
+   "coro": "Principados",
+   "cita": "Salmo 103:19",
+   "atributo": "la renovación"
+  },
+  {
+   "coro": "Principados",
+   "cita": "Salmo 102:12",
+   "atributo": "la lucidez y la moral"
+  },
+  {
+   "coro": "Principados",
+   "cita": "Salmo 145:14",
+   "atributo": "la modestia y la buena fortuna"
+  },
+  {
+   "coro": "Arcángeles",
+   "cita": "Salmo 115:11",
+   "atributo": "el discernimiento"
+  },
+  {
+   "coro": "Arcángeles",
+   "cita": "Salmo 6:3",
+   "atributo": "la fuerza mental"
+  },
+  {
+   "coro": "Arcángeles",
+   "cita": "Salmo 113:3",
+   "atributo": "la riqueza intelectual"
+  },
+  {
+   "coro": "Arcángeles",
+   "cita": "Salmo 145:17",
+   "atributo": "la reparación"
+  },
+  {
+   "coro": "Arcángeles",
+   "cita": "Salmo 113:2",
+   "atributo": "la amistad y la afinidad"
+  },
+  {
+   "coro": "Arcángeles",
+   "cita": "Salmo 119:159",
+   "atributo": "el deseo de saber y el retiro"
+  },
+  {
+   "coro": "Arcángeles",
+   "cita": "Salmo 100:2",
+   "atributo": "la percepción de la unidad"
+  },
+  {
+   "coro": "Arcángeles",
+   "cita": "Salmo 33:18",
+   "atributo": "la inspiración y la escritura"
+  },
+  {
+   "coro": "Ángeles",
+   "cita": "Salmo 90:13",
+   "atributo": "la sabiduría y el mar"
+  },
+  {
+   "coro": "Ángeles",
+   "cita": "Salmo 38:21",
+   "atributo": "la calma y el conocimiento del bien y el mal"
+  },
+  {
+   "coro": "Ángeles",
+   "cita": "Salmo 37:4",
+   "atributo": "la transformación"
+  },
+  {
+   "coro": "Ángeles",
+   "cita": "Salmo 106:1",
+   "atributo": "la naturaleza y la agricultura"
+  },
+  {
+   "coro": "Ángeles",
+   "cita": "Salmo 16:5",
+   "atributo": "la búsqueda de lo perdido"
+  },
+  {
+   "coro": "Ángeles",
+   "cita": "Génesis 1:1",
+   "atributo": "la regeneración"
+  },
+  {
+   "coro": "Ángeles",
+   "cita": "Salmo 109:30",
+   "atributo": "la protección"
+  },
+  {
+   "coro": "Ángeles",
+   "cita": "Salmo 116:7",
+   "atributo": "el cierre de ciclos y el renacimiento"
+  }
+ ],
+ "_nota_angeles_info": "Coro y versículo: tabla «Reuchlin's angels of the Shem HaMephorash» de Wikipedia (fuentes: Rudd 2007, Skinner 2006), numeración de salmos de la Biblia inglesa. Atributo: angelología popular moderna; varía entre autores y se presenta como tradición. Signo y grados: tradición astrológica que reparte los 360° del zodiaco en 72 tramos de 5° desde 0° de Aries."
 }

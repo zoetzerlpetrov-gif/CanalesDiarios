@@ -146,7 +146,8 @@
      "acento": "#ff9ec7"
     }
    ],
-   "pinturas": true
+   "pinturas": true,
+   "duracion_max_s": 70
   },
   "adivina": {
    "activo": true,

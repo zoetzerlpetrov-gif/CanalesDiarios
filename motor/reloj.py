@@ -4,7 +4,7 @@ Todo se calcula con reglas fijas y el catálogo revisado (catalogos/reloj.json);
 """
 import hashlib
 
-from comun import aprobaciones, dia, en_palabras, hora_en_palabras, leer_json
+from comun import aprobaciones, dia, en_palabras, hora_en_palabras, leer_json, numeros_para_voz
 
 CATALOGO = "catalogos/reloj.json"
 MAESTROS = {11, 22, 33}
@@ -18,6 +18,29 @@ def angel_de(hhmm, angeles):
     fin = ini + 19
     franja = f"{ini // 60:02d}:{ini % 60:02d} a {fin // 60:02d}:{fin % 60:02d}"
     return n, angeles[n - 1], franja
+
+
+SIGNOS = ["Aries", "Tauro", "Géminis", "Cáncer", "Leo", "Virgo", "Libra", "Escorpio", "Sagitario", "Capricornio", "Acuario", "Piscis"]
+
+
+def perfil_angel(n, angel, cat, vuelta=0):
+    """Ficha del ángel nº n: coro, atributo y un dato curioso que cambia según la vuelta (para no repetir el mismo dato)."""
+    info = (cat.get("angeles_info") or [None] * 72)[n - 1]
+    if not info:
+        return None
+    signo, desde = SIGNOS[(n - 1) // 6], ((n - 1) % 6) * 5
+    cita_voz = info["cita"].replace("Salmo", "el salmo").replace(":", ", versículo ")
+    datos = [
+        ("Su nombre se forma con tres letras hebreas tomadas de Éxodo 14, versículos 19 a 21.",
+         "Su nombre se forma con tres letras hebreas tomadas del libro del Éxodo, capítulo catorce."),
+        (f"La tradición le asocia el versículo {info['cita']}.", f"La tradición le asocia {numeros_para_voz(cita_voz)}."),
+        (f"En la astrología tradicional rige entre {desde}° y {desde + 5}° de {signo}.",
+         f"En la astrología tradicional rige entre los {numeros_para_voz(str(desde))} y los {numeros_para_voz(str(desde + 5))} grados de {signo}."),
+    ]
+    dato, dato_voz = datos[(n + vuelta) % len(datos)]
+    return {"tipo": "perfil", "angel": angel, "numero": n, "coro": info["coro"], "atributo": info["atributo"], "dato": dato,
+            "voz": f"¿Quién es {angel}? ‖ Pertenece al coro de los {info['coro']}, y la tradición lo asocia con {info['atributo']}. ‖ "
+                   f"Dato curioso: {dato_voz}"}
 
 
 def reduccion(hhmm):
@@ -108,6 +131,7 @@ def guion(fecha, hhmm, vuelta=0, cat=None):
     if len(pasos) > 2:
         cuenta_voz += f", y luego {en_palabras(pasos[2])}"
     maestro = final in MAESTROS
+    perfil = perfil_angel(n, angel, cat, vuelta)
     escenas = [
         {"tipo": "portada", "hora": hhmm, "titulo": GANCHOS[g].format(h=hhmm), "sub": "Lo que dice la tradición de esta hora" if not enf["acciones"] else f"Lo que dice la tradición · {enf['nombre']}",
          "voz": f"{GANCHOS_VOZ[g].format(hv=hv)} ‖ Esto es lo que dice la tradición."},
@@ -118,6 +142,7 @@ def guion(fecha, hhmm, vuelta=0, cat=None):
         {"tipo": "angel", "hora": hhmm, "numero": n, "angel": angel, "franja": franja,
          "voz": f"En la tradición de los setenta y dos ángeles, cada uno acompaña veinte minutos del día. ‖ "
                 f"Esta franja corresponde al ángel número {en_palabras(n)}: ‖ {angel}."},
+        *([perfil] if perfil else []),
         {"tipo": "afirmacion", "texto": afirmacion, "consejo": consejo, "etiqueta_consejo": etiqueta_consejo,
          "voz": f"Tu afirmación para hoy: ‖ {afirmacion} ‖ {consejo_voz}"},
         {"tipo": "cierre", "titulo": "¿Qué hora te aparece a ti?", "cta": ["💬 Comenta tu hora", "🔔 Suscríbete"],
@@ -128,7 +153,9 @@ def guion(fecha, hhmm, vuelta=0, cat=None):
     else:
         titulo = f"{hhmm} hora {tipo_de(hhmm)}: significado y ángel {angel} 🕰️ #Shorts"
     descripcion = (f"¿Te aparece seguido la hora {hhmm}? En la numerología popular, {cuenta} y el {final} se asocia con {num['tema']} "
-                   f"({num['detalle']}).\n\nEn la tradición de los 72 ángeles, la franja de {franja} corresponde al ángel número {n}, {angel}.\n\n"
+                   f"({num['detalle']}).\n\nEn la tradición de los 72 ángeles, la franja de {franja} corresponde al ángel número {n}, {angel}."
+                   + (f" Pertenece al coro de los {perfil['coro']} y la tradición lo asocia con {perfil['atributo']}. {perfil['dato']}" if perfil else "")
+                   + "\n\n"
                    f"✨ Afirmación: {afirmacion}\n💡 {etiqueta_consejo}: {consejo}\n\n"
                    f"{cat['aviso']} La escritura de los nombres de los ángeles varía entre autores.\nVoz sintética.\n\n"
                    "#HorasEspejo #Numerología #Ángeles #Espiritualidad #Shorts")

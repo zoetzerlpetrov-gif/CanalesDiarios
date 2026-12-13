@@ -62,6 +62,10 @@
   .credito { position: absolute; left: 60px; right: 60px; bottom: 44px; text-align: center; font-size: 22px; line-height: 1.3;
     color: var(--tinta); opacity: .8; font-family: "Inter", "Outfit", "DejaVu Sans", sans-serif; }
   .con-pintura .lienzo { background: transparent; }
+  .quien-es { font-weight: 700; font-size: 120px; line-height: 1; text-shadow: 0 0 40px color-mix(in srgb, var(--acento) 70%, transparent); }
+  .coro { font-size: 44px; color: var(--gris); font-weight: 500; }
+  .dato { font-size: 42px; line-height: 1.3; max-width: 880px; text-wrap: pretty; }
+  .dato b { display: block; color: var(--acento); font-size: 30px; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 10px; }
 </style>
 </head>
 <body>
@@ -135,6 +139,10 @@
     else if (e.tipo === "angel") cuerpo = `<span class="etq" data-a="1">Tradición de los 72 ángeles</span>
       <div class="rueda" data-a="2">${anillo(820, e.numero, 6)}<div class="medio"><div class="n">Ángel nº ${esc(e.numero)}</div><div class="nombre">${esc(e.angel)}</div></div></div>
       <div class="franja" data-a="3">${esc(e.franja)}</div>`;
+    else if (e.tipo === "perfil") cuerpo = `<span class="etq" data-a="1">¿Quién es?</span><div class="quien-es" data-a="2">${esc(e.angel)}</div>
+      <div class="coro" data-a="3">Coro de los ${esc(e.coro)} · nº ${esc(e.numero)}</div>
+      <div class="tarjeta" data-a="4"><b>Se le asocia con:</b> ${esc(e.atributo)}</div>
+      <div class="dato" data-a="5"><b>Dato curioso</b>${esc(e.dato)}</div>`;
     else if (e.tipo === "afirmacion") cuerpo = `<span class="etq" data-a="1">Afirmación de hoy</span><div class="afirma" data-a="2">${esc(e.texto)}</div>
       <div class="tarjeta" data-a="3"><b>${esc(e.etiqueta_consejo || "Consejo")}:</b> ${esc(e.consejo)}</div>`;
     else cuerpo = `<img class="logo-grande" data-a="1" src="${m.logo}"><div class="gancho" data-a="2">${esc(e.titulo)}</div>
