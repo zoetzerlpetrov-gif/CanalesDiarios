@@ -308,6 +308,14 @@ def revisar_vacios(g):
         raise SystemExit("::error::El guion trae datos vacíos; no se arma el video:\n" + "\n".join(malos))
 
 
+FPS = 25
+
+
+def cuadros_exactos(segundos, fps=FPS):
+    """Redondea una duración al cuadro más cercano (múltiplo de 1/fps), mínimo un cuadro."""
+    return round(max(1, round(segundos * fps)) / fps, 4)
+
+
 def armar_video(g, c, salida, paleta):
     """Voz por escena, video por escena (plantilla + grabar.mjs), efectos y música. Deja SALIDA/short.mp4 y miniatura.png."""
     tmp = os.path.join(salida, "tmp")
@@ -336,6 +344,10 @@ def armar_video(g, c, salida, paleta):
         k = tope / total
         for e in escenas:
             e["dur"] = round(e["dur"] * k, 2)
+    # Cada escena dura un número exacto de cuadros: así el video (cuadros) y el audio (segundos) miden lo mismo
+    # y el desfase no se acumula de escena en escena (antes podía sumar hasta 20 ms por escena).
+    for e in escenas:
+        e["dur"] = cuadros_exactos(e["dur"])
     if not all(hay):
         print("aviso: sin voz sintética en alguna escena; el video sale sin locución en esas escenas", file=sys.stderr)
     datos = os.path.join(tmp, "escenas.json")
@@ -398,7 +410,7 @@ def armar_video(g, c, salida, paleta):
     destino = os.path.join(salida, "short.mp4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", video_total, "-i", voz_total, "-i", fondo, "-filter_complex",
                     f"[2:a]volume=1.5,afade=t=out:st={max(total - 2, 0):.1f}:d=2[m];[1:a][m]amix=inputs=2:normalize=0[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", destino],
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.3f}", "-movflags", "+faststart", destino],
                    check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
     mini = os.path.join(tmp, "miniatura.png")
     if os.path.exists(mini):
