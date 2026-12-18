@@ -59,6 +59,13 @@ Después de la escena del ángel hay una pantalla «¿Quién es?» con su coro, 
 - Datos en `catalogos/reloj.json` → `angeles_info`. Coro y versículo vienen de la tabla de Wikipedia «Shem HaMephorash» (fuentes Rudd 2007 y Skinner 2006). El atributo es de la angelología popular moderna y varía entre autores.
 - Por esta escena, La Hora del Alma puede durar hasta 70 s (`duracion_max_s` en `config/canales.json`).
 
+## Verificación de sincronía (antes de subir)
+
+`comun.verificar_sincronia` revisa cada video ya armado y, si algo falla, el flujo se detiene **sin subirlo** (queda en `SALIDA/verificacion.txt` y en el registro de Actions):
+- imagen, voz y video final miden lo mismo que la suma de escenas (±0.06 s);
+- ninguna voz queda recortada por el final de su escena;
+- en escenas con cuenta regresiva (Adivina) no se oye voz mientras corre el conteo; el conteo empieza 0.4 s después de la voz y el 0 se queda 0.8 s antes de la respuesta.
+
 ## Aprobar el contenido
 
 1. Abre la página **Mesa de aprobación** (enlace en la conversación con Claude). Aprueba con **A**, rechaza con **R**, salta con **→**.

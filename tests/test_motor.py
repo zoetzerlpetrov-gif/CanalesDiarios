@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import shutil
 import sys
 
 import pytest
@@ -359,3 +360,35 @@ def test_tipo_de_hora_libre():
     assert reloj.tipo_de("03:24") == "especial"
     g = reloj.guion("2026-12-14", "03:24")
     assert "hora triple" not in g["titulo"] and "triple" not in g["escenas"][1]["voz"]
+
+
+def test_conteo_nunca_encima_de_la_voz():
+    e = {"tipo": "pista", "cuenta": 5, "dur": 9.0}
+    comun.ajustar_conteo(e, voz_s=6.0)
+    # la voz termina en 6.35 s; el conteo (5 s) empieza después del margen y el 0 se queda visible
+    assert e["tras"] >= comun.CERO_VISIBLE
+    assert e["dur"] - e["cuenta"] - e["tras"] >= 6.0 + comun.ADELANTO_VOZ + comun.MARGEN_CONTEO - 1e-9
+    sin = {"tipo": "texto", "dur": 4.0}
+    comun.ajustar_conteo(sin, voz_s=3.0)
+    assert sin == {"tipo": "texto", "dur": 4.0}
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="sin ffmpeg")
+def test_verificacion_detecta_voz_durante_el_conteo(tmp_path):
+    import subprocess as sp
+    # 6 s de audio: voz (tono) de 0 a 5 s; el conteo de la escena empieza en 1 s → debe fallar.
+    a = str(tmp_path / "a.wav")
+    sp.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "sine=f=440:d=5", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono:d=1",
+            "-filter_complex", "[0][1]concat=n=2:v=0:a=1", a], check=True)
+    e = [{"tipo": "pista", "cuenta": 4, "tras": 0.8, "dur": 6.0}]
+    problemas = comun.verificar_sincronia(e, [str(tmp_path / "no.wav")], a, a, a)
+    assert any("conteo" in p for p in problemas)
+    e2 = [{"tipo": "pista", "cuenta": 0.5, "tras": 0.4, "dur": 6.0}]
+    assert comun.verificar_sincronia(e2, [str(tmp_path / "no.wav")], a, a, a) == []
+
+
+def test_cuenta_de_texto_no_es_conteo():
+    e = {"tipo": "numerologia", "cuenta": "0 + 3 + 2 + 4 = 9", "dur": 10.0}
+    comun.ajustar_conteo(e, voz_s=8.0)
+    assert e == {"tipo": "numerologia", "cuenta": "0 + 3 + 2 + 4 = 9", "dur": 10.0}
+    assert comun.segundos_de_conteo({"cuenta": 5}) == 5 and comun.segundos_de_conteo({"cuenta": 0}) == 0
