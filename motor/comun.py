@@ -316,6 +316,63 @@ def cuadros_exactos(segundos, fps=FPS):
     return round(max(1, round(segundos * fps)) / fps, 4)
 
 
+MARGEN_CONTEO = 0.4   # s de silencio entre el fin de la voz y el primer número del conteo
+CERO_VISIBLE = 0.8    # s que el conteo se queda en 0 antes de pasar a la respuesta
+
+
+def segundos_de_conteo(e):
+    """Segundos de cuenta regresiva de la escena (0 si no tiene). En La Hora del Alma «cuenta» es el texto de la suma."""
+    c = e.get("cuenta")
+    return c if isinstance(c, (int, float)) and not isinstance(c, bool) and c > 0 else 0
+
+
+def ajustar_conteo(e, voz_s):
+    """Escenas con cuenta regresiva: la voz termina antes de que empiece el conteo y el 0 se ve un momento."""
+    if not segundos_de_conteo(e):
+        return
+    e["tras"] = max(float(e.get("tras") or 0), CERO_VISIBLE)
+    minimo = voz_s + ADELANTO_VOZ + MARGEN_CONTEO + e["cuenta"] + e["tras"]
+    e["dur"] = round(max(e["dur"], minimo), 2)
+
+
+def volumen_max_db(wav, desde, hasta):
+    """Pico de volumen (dB) de un tramo de audio; -91 si es silencio puro."""
+    if hasta - desde <= 0.05:
+        return -91.0
+    r = subprocess.run(["ffmpeg", "-v", "info", "-ss", f"{desde:.3f}", "-t", f"{hasta - desde:.3f}", "-i", wav,
+                        "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True, timeout=TOPE_FFMPEG_S)
+    m = re.search(r"max_volume: (-?[\d.]+|-inf) dB", r.stderr)
+    return -91.0 if not m or m.group(1) == "-inf" else float(m.group(1))
+
+
+def verificar_sincronia(escenas, voces, video, audio, final):
+    """Revisa el resultado ya armado (no el plan). Devuelve una lista de problemas; vacía = todo en orden.
+
+    - imagen y sonido del video final miden lo mismo que la suma de escenas (±0.06 s);
+    - ninguna voz quedó recortada por el final de su escena;
+    - en las escenas con cuenta regresiva no se oye ninguna voz mientras corre el conteo (medido en la pista de voz)."""
+    problemas = []
+    total = sum(e["dur"] for e in escenas)
+    for nombre, ruta in (("imagen", video), ("voz", audio), ("video final", final)):
+        d = duracion(ruta)
+        if abs(d - total) > 0.06:
+            problemas.append(f"{nombre} mide {d:.2f} s y las escenas suman {total:.2f} s")
+    inicio = 0.0
+    for i, (e, wav) in enumerate(zip(escenas, voces)):
+        fin = inicio + e["dur"]
+        if os.path.exists(wav):
+            v = duracion(wav)
+            if v + ADELANTO_VOZ > e["dur"] + 0.02:
+                problemas.append(f"escena {i + 1} ({e['tipo']}): la voz dura {v:.2f} s y no cabe en {e['dur']:.2f} s")
+        if segundos_de_conteo(e):
+            cd_ini = fin - e["cuenta"] - float(e.get("tras") or 0)
+            pico = volumen_max_db(audio, cd_ini + 0.05, fin - 0.05)
+            if pico > -38:
+                problemas.append(f"escena {i + 1} ({e['tipo']}): se oye voz durante el conteo ({pico:.0f} dB entre {cd_ini:.2f} y {fin:.2f} s)")
+        inicio = fin
+    return problemas
+
+
 def armar_video(g, c, salida, paleta):
     """Voz por escena, video por escena (plantilla + grabar.mjs), efectos y música. Deja SALIDA/short.mp4 y miniatura.png."""
     tmp = os.path.join(salida, "tmp")
@@ -341,9 +398,14 @@ def armar_video(g, c, salida, paleta):
                 e["dur"] = round(duracion(wav) + ADELANTO_VOZ + e.get("respiro", 0.6), 2)
             total = sum(e["dur"] for e in escenas)
     if total > tope:
+        # Último recurso: recortar solo el respiro, nunca la voz ni el conteo (antes se recortaba todo parejo y la voz
+        # podía quedar encima del conteo de 5 segundos).
         k = tope / total
-        for e in escenas:
-            e["dur"] = round(e["dur"] * k, 2)
+        for e, wav in zip(escenas, wavs):
+            minimo = (duracion(wav) + ADELANTO_VOZ + 0.3) if os.path.exists(wav) else 0
+            e["dur"] = round(max(e["dur"] * k, minimo), 2)
+    for e, wav in zip(escenas, wavs):
+        ajustar_conteo(e, duracion(wav) if os.path.exists(wav) else 0)
     # Cada escena dura un número exacto de cuadros: así el video (cuadros) y el audio (segundos) miden lo mismo
     # y el desfase no se acumula de escena en escena (antes podía sumar hasta 20 ms por escena).
     for e in escenas:
@@ -412,6 +474,12 @@ def armar_video(g, c, salida, paleta):
                     f"[2:a]volume=1.5,afade=t=out:st={max(total - 2, 0):.1f}:d=2[m];[1:a][m]amix=inputs=2:normalize=0[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.3f}", "-movflags", "+faststart", destino],
                    check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
+    problemas = verificar_sincronia(escenas, wavs, video_total, voz_total, destino)
+    with open(os.path.join(salida, "verificacion.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(problemas) if problemas else "sincronía OK\n")
+    if problemas:
+        raise SystemExit("Verificación de sincronía falló; no se sube el video:\n- " + "\n- ".join(problemas))
+    print(f"Verificación de sincronía: OK ({len(escenas)} escenas, {sum(e['dur'] for e in escenas):.2f} s)")
     mini = os.path.join(tmp, "miniatura.png")
     if os.path.exists(mini):
         shutil.copy(mini, os.path.join(salida, "miniatura.png"))
