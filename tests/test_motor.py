@@ -392,3 +392,18 @@ def test_cuenta_de_texto_no_es_conteo():
     comun.ajustar_conteo(e, voz_s=8.0)
     assert e == {"tipo": "numerologia", "cuenta": "0 + 3 + 2 + 4 = 9", "dur": 10.0}
     assert comun.segundos_de_conteo({"cuenta": 5}) == 5 and comun.segundos_de_conteo({"cuenta": 0}) == 0
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="sin ffmpeg")
+def test_unir_audio_no_adelanta_si_un_trozo_sale_corto(tmp_path):
+    import subprocess as sp
+    # Escena 1 debería durar 2 s pero su trozo mide 1 s; la escena 2 (tono) debe empezar en el segundo 2, no en el 1.
+    a, b = str(tmp_path / "a.wav"), str(tmp_path / "b.wav")
+    sp.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono:d=1", a], check=True)
+    sp.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "sine=f=440:d=1.5:sample_rate=44100", b], check=True)
+    escenas = [{"dur": 2.0}, {"dur": 1.5}]
+    destino = str(tmp_path / "voz.wav")
+    comun.unir_audio([a, b], escenas, destino)
+    assert abs(comun.duracion(destino) - 3.5) < 0.01
+    assert comun.volumen_max_db(destino, 0.1, 1.9) < -60      # silencio donde iba la escena 1
+    assert comun.volumen_max_db(destino, 2.1, 3.4) > -20      # el tono está en su lugar
