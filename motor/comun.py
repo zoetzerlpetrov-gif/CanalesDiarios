@@ -2,6 +2,7 @@
 
 Adaptado del motor de Brújula Diaria (repositorio Geopolitica, tools/shorts y tools/noticiero_video).
 """
+import glob
 import json
 import re
 import os
@@ -357,6 +358,10 @@ def verificar_sincronia(escenas, voces, video, audio, final):
         d = duracion(ruta)
         if abs(d - total) > 0.06:
             problemas.append(f"{nombre} mide {d:.2f} s y las escenas suman {total:.2f} s")
+            if nombre == "voz":
+                partes = sorted(glob.glob(os.path.join(os.path.dirname(audio), "*.audio.wav")))
+                problemas.append("  trozos: " + ", ".join(f"{os.path.basename(p)[:2]}={duracion(p):.2f}/{e['dur']:.2f}"
+                                                        for p, e in zip(partes, escenas)))
     inicio = 0.0
     for i, (e, wav) in enumerate(zip(escenas, voces)):
         fin = inicio + e["dur"]
@@ -371,6 +376,26 @@ def verificar_sincronia(escenas, voces, video, audio, final):
                 problemas.append(f"escena {i + 1} ({e['tipo']}): se oye voz durante el conteo ({pico:.0f} dB entre {cd_ini:.2f} y {fin:.2f} s)")
         inicio = fin
     return problemas
+
+
+def unir_audio(pistas, escenas, destino, sr=44100):
+    """Pista de voz completa: cada escena se coloca en su segundo exacto (t0), no pegada detrás de la anterior.
+
+    Si un trozo saliera más corto de lo previsto, queda un silencio en su lugar, pero lo que sigue no se adelanta.
+    (En los servidores de GitHub la unión con «concat» perdía hasta 1.2 s y la voz se adelantaba a la imagen.)"""
+    total = sum(e["dur"] for e in escenas)
+    entradas, partes, inicio = [], [], 0.0
+    for i, (p, e) in enumerate(zip(pistas, escenas)):
+        entradas += ["-i", p]
+        retraso = round(inicio * sr)
+        partes.append(f"[{i}:a]aresample={sr},aformat=sample_fmts=fltp:channel_layouts=mono,atrim=end_sample={round(e['dur'] * sr)},"
+                      f"adelay=delays={retraso}S:all=1[a{i}]")
+        inicio += e["dur"]
+    n = len(pistas)
+    grafo = ";".join(partes) + ";" + "".join(f"[a{i}]" for i in range(n)) + \
+        f"amix=inputs={n}:normalize=0:duration=longest,apad=whole_len={round(total * sr)},atrim=end_sample={round(total * sr)}[v]"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *entradas, "-filter_complex", grafo, "-map", "[v]", "-ar", str(sr), "-ac", "1",
+                    "-c:a", "pcm_s16le", destino], check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
 
 
 def armar_video(g, c, salida, paleta):
@@ -463,8 +488,7 @@ def armar_video(g, c, salida, paleta):
     with open(lista_v, "w") as f:
         f.writelines(f"file '{os.path.abspath(os.path.join(tmp, f'{i + 1:02d}.video.mp4'))}'\n" for i in range(len(escenas)))
     voz_total, video_total, fondo = (os.path.join(tmp, x) for x in ("voz.wav", "video.mp4", "musica.wav"))
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lista_a, "-c", "copy", voz_total],
-                   check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
+    unir_audio(pistas, escenas, voz_total)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lista_v, "-c", "copy", video_total],
                    check=True, timeout=TOPE_FFMPEG_S, stdin=subprocess.DEVNULL)
     total = sum(e["dur"] for e in escenas)
