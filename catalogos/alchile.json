@@ -606,12 +606,97 @@
    "todos": "Limpia los chiles {chiles} con un trapo, quítales el tallo y, si quieres menos picor, las semillas. Tuéstalos en comal unos segundos por lado, sin dejar que se quemen, porque amargan."
   }
  },
- "consejos": [
-  "Si se te pasa de picante, agrega más {base} o un poco de aguacate.",
-  "Guárdala en un frasco de vidrio en el refrigerador y consúmela en unos 3 a 4 días.",
-  "Prueba la sal al final: los chiles y la {base} cambian mucho de sabor al cocinarse.",
-  "Usa guantes al limpiar chiles picantes y no te toques los ojos.",
-  "Si la quieres más espesa, licúa con menos agua; si la quieres más ligera, agrega de cucharada en cucharada.",
-  "Un molcajete deja una textura que la licuadora no logra; vale la pena probar."
- ]
+ "tips": {
+  "_nota": "Cada tip está ligado a un componente de la salsa (método, base, tipo de chile, picor); solo salen los que corresponden.",
+  "general": [
+   "Prueba la sal al final: los chiles cambian mucho de sabor al cocinarse."
+  ],
+  "picante": [
+   "Usa guantes al limpiar estos chiles y no te toques los ojos.",
+   "Si se te pasa de picante, agrega más {base}; si los quieres menos picantes, quita venas y semillas."
+  ],
+  "suave": [
+   "Este chile pica poco: si la quieres más picosa, agrega medio chile de árbol o un serrano."
+  ],
+  "fresco": [
+   "Escoge chiles frescos firmes y de piel brillante; si están arrugados, ya perdieron sabor."
+  ],
+  "seco": [
+   "Tuesta los chiles secos solo unos segundos por lado: si se queman, la salsa amarga.",
+   "Escoge chiles secos flexibles, que no se rompan al doblarlos; así están frescos."
+  ],
+  "metodos": {
+   "cruda": [
+    "Como no lleva cocción, usa ingredientes muy frescos y lávalos bien.",
+    "Las salsas crudas saben mejor el mismo día; después pierden frescura."
+   ],
+   "asada": [
+    "Tatema los ingredientes en comal hasta que tengan manchas negras; eso le da el sabor ahumado.",
+    "Pela la piel más quemada del jitomate o tomate si no quieres que amargue."
+   ],
+   "hervida": [
+    "Usa un poco del agua donde hirvieron los ingredientes para licuar; ahí queda el sabor.",
+    "No los hiervas de más: en cuanto cambien de color, retíralos."
+   ],
+   "frita": [
+    "Cuida que el ajo no se queme; si se dora de más, la salsa amarga.",
+    "Fríela a fuego bajo y moviendo seguido para que no se pegue."
+   ],
+   "picada": [
+    "Pica todo del mismo tamaño para que en cada bocado haya de todo.",
+    "Agrega la sal y el limón justo antes de servir para que no suelte tanta agua."
+   ]
+  },
+  "bases": {
+   "roja": [
+    "Usa jitomates bien rojos y maduros; dan más sabor y color."
+   ],
+   "verde": [
+    "Quita la cáscara a los tomates verdes y enjuágalos: tienen una capa pegajosa."
+   ],
+   "cacahuate": [
+    "Usa cacahuates sin sal y dóralos poco a poco; si se queman, amargan."
+   ],
+   "aceite": [
+    "Deja enfriar el aceite antes de agregar los chiles muy delgados para que no se quemen.",
+    "Mueve bien el frasco antes de servir: los trocitos se van al fondo."
+   ],
+   "aguacate": [
+    "Pon el hueso del aguacate en la salsa y tápala al ras para que tarde más en oscurecerse."
+   ],
+   "mango": [
+    "Usa mango maduro pero firme para que no se haga puré al picarlo."
+   ],
+   "pina": [
+    "Asa la piña hasta que se caramelice un poco; le da un dulce tostado."
+   ],
+   "ajonjoli": [
+    "Tuesta el ajonjolí en sartén seca moviendo sin parar; se quema en segundos."
+   ],
+   "xoconostle": [
+    "Pela el xoconostle y quítale las semillas del centro antes de licuar."
+   ],
+   "tamarindo": [
+    "Prueba antes de agregar más piloncillo: la pulpa de tamarindo varía mucho de dulzor."
+   ],
+   "jamaica": [
+    "Hierve la flor de jamaica solo unos minutos; si se pasa, la salsa amarga."
+   ],
+   "pepita": [
+    "Tuesta las pepitas hasta que se inflen y truenen, sin dejar que se oscurezcan."
+   ],
+   "cebolla": [
+    "Deja reposar la cebolla en el limón al menos 20 minutos para que se suavice y tome color."
+   ],
+   "pico": [
+    "Escurre el jitomate picado antes de mezclar para que el pico de gallo no quede aguado."
+   ],
+   "naranja": [
+    "Si no consigues naranja agria, mezcla jugo de naranja dulce con limón."
+   ]
+  },
+  "conservar": [
+   "Guárdala en un frasco de vidrio en el refrigerador y consúmela en unos 3 a 4 días."
+  ]
+ }
 }

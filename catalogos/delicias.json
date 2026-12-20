@@ -310,12 +310,213 @@
    ]
   ]
  },
- "consejos": [
-  "Si usas tortillas de maíz recién hechas, no necesitas aceite para calentarlas.",
-  "Prepara la proteína y la verdura desde la noche anterior y arma el plato en 5 minutos.",
-  "Agrega aguacate al final para sumar grasas buenas y saciedad.",
-  "Si cocinas para niños, sirve la salsa aparte.",
-  "Guarda lo que sobre en recipientes de vidrio; dura unos 3 días en refrigeración.",
-  "Cambia la verdura según la temporada: suele ser más barata y más sabrosa."
- ]
+ "tips": {
+  "_nota": "Cada tip está ligado a un componente de la receta; solo salen los que corresponden al platillo del día.",
+  "plato": [
+   "Prepara la proteína y la verdura desde la noche anterior y arma el plato en 5 minutos.",
+   "Guarda lo que sobre en recipientes de vidrio; la proteína y la verdura duran unos 3 días en refrigeración."
+  ],
+  "agua": [
+   "Prepárala el mismo día: con las horas la fruta licuada pierde color y sabor.",
+   "Usa la fruta bien madura; así no hace falta azúcar.",
+   "Si la llevas a la oficina, ponla en una botella de vidrio y agrega el hielo hasta el momento de tomarla."
+  ],
+  "formatos": {
+   "tacos": [
+    "Calienta las tortillas en comal seco; recién hechas no necesitan aceite.",
+    "Pon doble tortilla si el relleno lleva mucho jugo, así no se rompen."
+   ],
+   "tostadas": [
+    "Hornea las tortillas en lugar de freírlas: quedan igual de crujientes con mucha menos grasa.",
+    "Arma las tostadas justo antes de comer para que no se aguaden."
+   ],
+   "tazon": [
+    "Cocina el arroz integral en tanda grande y guárdalo hasta 4 días; con eso armas el tazón en minutos.",
+    "Acomoda cada ingrediente por secciones: se ve mejor y cada quien mezcla a su gusto."
+   ],
+   "quesadillas": [
+    "Deja el comal a fuego medio: si está muy caliente, la tortilla se quema antes de que el queso se derrita.",
+    "No llenes de más la tortilla; con poco relleno cierra mejor y no se sale el queso."
+   ],
+   "ensalada": [
+    "Seca bien las hojas después de lavarlas; así el aderezo se pega y la ensalada no queda aguada.",
+    "Pon el aderezo justo antes de servir para que la lechuga siga crujiente."
+   ],
+   "burritos": [
+    "Calienta bien la tortilla grande antes de rellenarla; fría se rompe al enrollar.",
+    "Enróllalos con la orilla hacia abajo al dorarlos en el comal para que no se abran."
+   ],
+   "enfrijoladas": [
+    "Si los frijoles licuados quedan muy espesos, agrega un poco de su caldo para que cubran bien la tortilla.",
+    "Pasa la tortilla caliente por los frijoles; fría se rompe."
+   ],
+   "sopa": [
+    "Agrega la proteína al final si ya está cocida, para que no se deshaga en el caldo.",
+    "Si te sobra, el caldo se conserva bien congelado en porciones."
+   ],
+   "lechuga": [
+    "Usa las hojas de en medio de la lechuga orejona: son más firmes y aguantan mejor el relleno.",
+    "Seca muy bien las hojas; si quedan mojadas, el relleno se resbala."
+   ],
+   "sopes": [
+    "Pellizca la orilla del sope en cuanto lo voltees en el comal, mientras sigue caliente, para formar el borde.",
+    "Si compras los sopes crudos, cuécelos bien por ambos lados antes de poner los frijoles."
+   ]
+  },
+  "proteinas": {
+   "pollo": [
+    "Guarda el caldo donde coció el pollo: sirve para sopa o para cocer arroz.",
+    "Deshebra el pollo cuando todavía está tibio; frío cuesta más trabajo."
+   ],
+   "frijol": [
+    "Machaca solo una parte de los frijoles: quedan cremosos sin necesidad de manteca.",
+    "Los frijoles de la olla se pueden congelar en porciones con su caldo."
+   ],
+   "huevo": [
+    "Cocina el huevo a fuego bajo y retíralo un poco antes de que se vea listo; se termina de cocer con su propio calor."
+   ],
+   "pescado": [
+    "No muevas el filete en el sartén hasta que se despegue solo; así no se rompe.",
+    "El pescado está listo cuando la carne se ve blanca y se separa en lajas con un tenedor."
+   ],
+   "champinon": [
+    "No laves los champiñones bajo el chorro: límpialos con un trapo húmedo para que no se aguaden.",
+    "Saltéalos en sartén bien caliente y sin amontonarlos para que se doren en lugar de hervirse."
+   ],
+   "res": [
+    "Deja reposar el bistec un par de minutos antes de cortarlo para que no suelte su jugo.",
+    "Corta la carne en contra de la veta: las tiras quedan más suaves."
+   ],
+   "lenteja": [
+    "Las lentejas no necesitan remojo; enjuágalas y cuécelas unos 25 minutos.",
+    "Un chorrito de limón al final realza el sabor de las lentejas."
+   ],
+   "garbanzo": [
+    "Seca muy bien los garbanzos con un trapo antes de dorarlos; así quedan crujientes.",
+    "Si usas garbanzos de lata, enjuágalos para quitarles el exceso de sal."
+   ],
+   "panela": [
+    "Seca las rebanadas de panela con papel antes de asarlas para que se doren y no suelten agua.",
+    "Asa la panela en comal bien caliente y no la muevas hasta que se despegue."
+   ],
+   "atun": [
+    "Escoge atún en agua y escúrrelo bien para que el relleno no quede aguado."
+   ],
+   "camaron": [
+    "Los camarones se cocinan en un par de minutos: en cuanto se pongan rosados, retíralos.",
+    "Si están congelados, descongélalos en el refrigerador o en agua fría, no en agua caliente."
+   ],
+   "tofu": [
+    "Escurre el tofu y presiónalo entre papel unos minutos para que se dore mejor.",
+    "La cúrcuma le da al tofu el color amarillo del huevo revuelto."
+   ]
+  },
+  "verduras": {
+   "calabacita": [
+    "Saca la calabacita del fuego cuando todavía esté firme; si se pasa, se hace agua."
+   ],
+   "nopal": [
+    "Asar los nopales en comal les quita la baba sin necesidad de hervirlos.",
+    "Compra los nopales ya limpios o quítales las espinas con cuchillo, de la base a la punta."
+   ],
+   "rajas": [
+    "Pela los poblanos con las manos o un trapo; no los enjuagues para que no pierdan su sabor asado.",
+    "Si las rajas te pican, quítales bien las venas y las semillas."
+   ],
+   "espinaca": [
+    "La espinaca se reduce mucho al cocinarse: dos tazas crudas quedan en media taza."
+   ],
+   "elote": [
+    "Dorar los granos en sartén seca les saca un sabor tostado sin agregar grasa."
+   ],
+   "col": [
+    "Mientras más reposa la col con limón y sal, más suave se pone."
+   ],
+   "pimiento": [
+    "Cocina los pimientos a fuego alto y poco tiempo para que queden un poco crujientes."
+   ],
+   "chayote": [
+    "Pela el chayote bajo el chorro de agua o con guantes; suelta un líquido que deja las manos pegajosas."
+   ],
+   "zanahoria": [
+    "Ralla la zanahoria en el último momento para que no se oxide ni pierda jugo."
+   ],
+   "ejote": [
+    "Pasar los ejotes a agua fría después de cocerlos los deja verdes y crujientes."
+   ],
+   "brocoli": [
+    "Aprovecha también el tallo del brócoli: pélalo y córtalo en cubos, se cocina igual."
+   ],
+   "jicama": [
+    "Corta la jícama justo antes de servir y ponle limón para que no se reseque."
+   ]
+  },
+  "frutas": {
+   "jamaica": [
+    "Guarda las flores de jamaica ya hervidas: con ellas puedes hacer una segunda tanda más suave."
+   ],
+   "pepino": [
+    "Deja la cáscara del pepino si está lisa y limpia; le da color verde al agua."
+   ],
+   "sandía": [
+    "La sandía casi no necesita agua; licúala primero sola y luego ajusta."
+   ],
+   "melón": [
+    "Licúa también las semillas del melón con un poco de agua y cuela: le dan un sabor más intenso."
+   ],
+   "piña": [
+    "Usa también el corazón de la piña al licuar; tiene sabor y no se desperdicia."
+   ],
+   "guayaba": [
+    "Cuela el agua de guayaba para quitar las semillas duras."
+   ],
+   "mango": [
+    "El mango Ataúlfo bien maduro da un agua más espesa y dulce."
+   ],
+   "fresa": [
+    "Lava las fresas antes de quitarles el tallo para que no les entre agua."
+   ],
+   "mandarina": [
+    "Exprime las mandarinas al momento; el jugo se amarga si reposa mucho."
+   ],
+   "toronja": [
+    "Si la toronja te sabe muy amarga, mézclala con un poco de naranja."
+   ],
+   "papaya": [
+    "Quita todas las semillas de la papaya antes de licuar para que el agua no amargue."
+   ],
+   "tamarindo": [
+    "Remoja la pulpa de tamarindo en agua tibia; así se separa fácil de las semillas."
+   ],
+   "limón con chía": [
+    "Deja reposar la chía 10 minutos en el agua para que se hidrate antes de servir."
+   ],
+   "naranja con zanahoria": [
+    "Licúa la zanahoria primero con poca agua y cuela; luego agrega el jugo de naranja."
+   ]
+  },
+  "extras": {
+   "hierbabuena": [
+    "Agrega la hierbabuena al final y licúa solo unos segundos para que no amargue."
+   ],
+   "jengibre": [
+    "Pela el jengibre raspándolo con una cuchara; empieza con poco porque pica."
+   ],
+   "limón": [
+    "Agrega el limón al final; licuado con la cáscara el agua se amarga."
+   ],
+   "chía": [
+    "Deja reposar la chía 10 minutos para que se hidrate."
+   ],
+   "albahaca": [
+    "Usa solo las hojas de albahaca y licúa poco tiempo para que no se oscurezca."
+   ],
+   "canela": [
+    "Hierve la raja de canela en un poco del agua y déjala enfriar antes de licuar."
+   ],
+   "pepino": [
+    "El pepino le da frescura; licúalo con todo y cáscara si está limpia."
+   ]
+  }
+ }
 }

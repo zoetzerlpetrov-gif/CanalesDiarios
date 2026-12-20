@@ -67,12 +67,24 @@ def _agua(id_, cat):
     return nombre, "Agua fresca sin azúcar añadida", ingredientes, pasos, "1.5 litros"
 
 
+def tips_de(id_, cat):
+    """Tips que corresponden a esta receta: los de su formato, proteína y verdura (o de su fruta y extra si es agua)."""
+    t = cat["tips"]
+    if id_.startswith("agua|"):
+        _, i, j = id_.split("|")
+        return (t["frutas"].get(cat["aguas"]["frutas"][int(i)][0], []) + t["extras"].get(cat["aguas"]["extras"][int(j)][0], [])
+                + t["agua"])
+    f_id, p_id, v_id = id_.split("|")
+    return t["formatos"].get(f_id, []) + t["proteinas"].get(p_id, []) + t["verduras"].get(v_id, []) + t["plato"]
+
+
 def guion(fecha, id_, cat=None):
     cat = cat or leer_json(CATALOGO)
     d = dia(fecha)
     es_agua = id_.startswith("agua|")
     nombre, etiqueta, ingredientes, pasos, rinde = (_agua if es_agua else _plato)(id_, cat)
-    consejo = cat["consejos"][(d.toordinal() + _h(id_)) % len(cat["consejos"])]
+    posibles = tips_de(id_, cat)
+    consejo = posibles[(d.toordinal() + _h(id_)) % len(posibles)]
     voz = numeros_para_voz
     ing_vista = [i.replace("1.5 litros", "1½ litros") for i in ingredientes]
     ing_voz = [i.replace("1.5 litros", "litro y medio") for i in ingredientes]
