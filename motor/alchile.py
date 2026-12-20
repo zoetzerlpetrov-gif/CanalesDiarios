@@ -82,12 +82,29 @@ def receta(id_, cat=None):
     return nombre, picor, ingredientes, pasos, base, chiles
 
 
+def tips_de(id_, cat, picor, base, chiles):
+    """Tips que corresponden a esta salsa: método, base, tipo de chile y picor."""
+    t = cat["tips"]
+    met_id = id_.split("|")[2]
+    posibles = t["metodos"].get(met_id, []) + t["bases"].get(base["id"], [])
+    for forma in dict.fromkeys(c["forma"] for c in chiles):
+        posibles += t.get(forma, [])
+    if picor >= 3:
+        posibles += [x for x in t["picante"] if "{base}" not in x or base["id"] not in ("aceite",)]
+    elif picor <= 1:
+        posibles += t["suave"]
+    if met_id not in ("cruda", "picada") and base["id"] != "aceite":   # crudas: mejor el mismo día; la de aceite dura semanas
+        posibles += t["conservar"]
+    return [x.format(base=base["nombre"]) for x in posibles + t["general"]]
+
+
 def guion(fecha, id_, cat=None):
     cat = cat or leer_json(CATALOGO)
     d = dia(fecha)
     nombre, picor, ingredientes, pasos, base, chiles = receta(id_, cat)
     k = _h(id_)
-    consejo = cat["consejos"][(d.toordinal() + k) % len(cat["consejos"])].format(base=base["nombre"])
+    posibles = tips_de(id_, cat, picor, base, chiles)
+    consejo = posibles[(d.toordinal() + k) % len(posibles)]
     acompana = base["acompana"][k % len(base["acompana"])]
     sabor = chiles[0]["sabor"] if len(chiles) == 1 else f"el {chiles[0]['nombre']} da un sabor {chiles[0]['sabor']} y el {chiles[1]['nombre']}, {chiles[1]['sabor']}"
     mitad = (len(pasos) + 1) // 2

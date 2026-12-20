@@ -407,3 +407,35 @@ def test_unir_audio_no_adelanta_si_un_trozo_sale_corto(tmp_path):
     assert abs(comun.duracion(destino) - 3.5) < 0.01
     assert comun.volumen_max_db(destino, 0.1, 1.9) < -60      # silencio donde iba la escena 1
     assert comun.volumen_max_db(destino, 2.1, 3.4) > -20      # el tono está en su lugar
+
+
+def test_tip_de_delicias_corresponde_a_la_receta():
+    import delicias
+    cat = cat_ = __import__("comun").leer_json(delicias.CATALOGO)
+    t = cat["tips"]
+    for id_ in delicias.combinaciones(cat):
+        g = delicias.guion("2026-12-21", id_, cat)
+        tip = next(e["texto"] for e in g["escenas"] if e.get("etiqueta") == "Tip")
+        assert tip in delicias.tips_de(id_, cat), id_
+        if id_.startswith("agua|"):
+            assert not re.search(r"tortilla|salsa|aguacate|proteína|comal", tip, re.I), (id_, tip)
+        else:
+            f, p, v = id_.split("|")
+            assert tip in t["formatos"][f] + t["proteinas"][p] + t["verduras"][v] + t["plato"], (id_, tip)
+
+
+def test_tip_de_alchile_corresponde_a_la_salsa():
+    import alchile
+    cat = comun.leer_json(alchile.CATALOGO)
+    vistos = set()
+    for id_ in alchile.combinaciones(cat):
+        g = alchile.guion("2026-12-21", id_, cat)
+        tip = next(e["texto"] for e in g["escenas"] if e.get("etiqueta") == "Tip")
+        _, picor, _, _, base, chiles = alchile.receta(id_, cat)
+        assert tip in alchile.tips_de(id_, cat, picor, base, chiles), id_
+        assert "{" not in tip and "null" not in tip.lower()
+        assert not (base["id"] == "aceite" and "agrega más aceite" in tip), id_
+        if id_.split("|")[2] in ("cruda", "picada") or base["id"] == "aceite":
+            assert "3 a 4 días" not in tip, (id_, tip)
+        vistos.add(tip)
+    assert len(vistos) >= 30   # variedad real, no siempre los mismos 6

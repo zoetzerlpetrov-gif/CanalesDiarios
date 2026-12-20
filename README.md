@@ -66,6 +66,12 @@ Después de la escena del ángel hay una pantalla «¿Quién es?» con su coro, 
 - ninguna voz queda recortada por el final de su escena;
 - en escenas con cuenta regresiva (Adivina) no se oye voz mientras corre el conteo; el conteo empieza 0.4 s después de la voz y el 0 se queda 0.8 s antes de la respuesta.
 
+## Tips de recetas y salsas
+
+El tip de Delicias y Al Chile siempre corresponde a la receta del día. Cada tip está ligado a un componente en el catálogo (`tips`):
+- Delicias: formato (tacos, sopa…), proteína, verdura, o fruta y extra si es agua fresca.
+- Al Chile: método (cruda, asada…), base (jitomate, aguacate…), chile fresco o seco y nivel de picor. Las salsas crudas, picadas y la de aceite no reciben el tip de «3 a 4 días en el refrigerador».
+
 ## Aprobar el contenido
 
 1. Abre la página **Mesa de aprobación** (enlace en la conversación con Claude). Aprueba con **A**, rechaza con **R**, salta con **→**.
