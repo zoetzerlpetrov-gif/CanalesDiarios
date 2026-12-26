@@ -609,7 +609,7 @@
  "tips": {
   "_nota": "Cada tip está ligado a un componente de la salsa (método, base, tipo de chile, picor); solo salen los que corresponden.",
   "general": [
-   "Prueba la sal al final: los chiles cambian mucho de sabor al cocinarse."
+   "Prueba la sal al final, cuando ya estén mezclados todos los ingredientes."
   ],
   "picante": [
    "Usa guantes al limpiar estos chiles y no te toques los ojos.",
@@ -668,7 +668,7 @@
     "Usa mango maduro pero firme para que no se haga puré al picarlo."
    ],
    "pina": [
-    "Asa la piña hasta que se caramelice un poco; le da un dulce tostado."
+    "Usa piña bien madura: su dulzor equilibra el picante del chile."
    ],
    "ajonjoli": [
     "Tuesta el ajonjolí en sartén seca moviendo sin parar; se quema en segundos."
@@ -697,6 +697,15 @@
   },
   "conservar": [
    "Guárdala en un frasco de vidrio en el refrigerador y consúmela en unos 3 a 4 días."
-  ]
+  ],
+  "cocida": [
+   "Prueba la sal al final: los chiles cambian mucho de sabor al cocinarse."
+  ],
+  "metodo_base": {
+   "_nota": "Tips que solo aplican a una base con un método dado (clave base|método).",
+   "pina|asada": [
+    "Asa la piña hasta que se caramelice un poco; le da un dulce tostado."
+   ]
+  }
  }
 }
