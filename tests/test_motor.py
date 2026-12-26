@@ -435,6 +435,9 @@ def test_tip_de_alchile_corresponde_a_la_salsa():
         assert tip in alchile.tips_de(id_, cat, picor, base, chiles), id_
         assert "{" not in tip and "null" not in tip.lower()
         assert not (base["id"] == "aceite" and "agrega más aceite" in tip), id_
+        if id_.split("|")[2] in ("cruda", "picada"):
+            for x in alchile.tips_de(id_, cat, picor, base, chiles):
+                assert not re.search(r"cocin|hierv|fr[ií]e|tatem|\b[Aa]sa\b|\b[Dd]ora\b", x, re.I), (id_, x)
         if id_.split("|")[2] in ("cruda", "picada") or base["id"] == "aceite":
             assert "3 a 4 días" not in tip, (id_, tip)
         vistos.add(tip)

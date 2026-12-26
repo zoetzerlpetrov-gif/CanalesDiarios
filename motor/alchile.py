@@ -86,13 +86,16 @@ def tips_de(id_, cat, picor, base, chiles):
     """Tips que corresponden a esta salsa: método, base, tipo de chile y picor."""
     t = cat["tips"]
     met_id = id_.split("|")[2]
-    posibles = t["metodos"].get(met_id, []) + t["bases"].get(base["id"], [])
+    posibles = (t["metodos"].get(met_id, []) + t["bases"].get(base["id"], [])
+                + t.get("metodo_base", {}).get(f"{base['id']}|{met_id}", []))
     for forma in dict.fromkeys(c["forma"] for c in chiles):
         posibles += t.get(forma, [])
     if picor >= 3:
         posibles += [x for x in t["picante"] if "{base}" not in x or base["id"] not in ("aceite",)]
     elif picor <= 1:
         posibles += t["suave"]
+    if met_id not in ("cruda", "picada"):                              # solo salsas que pasan por el fuego
+        posibles += t["cocida"]
     if met_id not in ("cruda", "picada") and base["id"] != "aceite":   # crudas: mejor el mismo día; la de aceite dura semanas
         posibles += t["conservar"]
     return [x.format(base=base["nombre"]) for x in posibles + t["general"]]
