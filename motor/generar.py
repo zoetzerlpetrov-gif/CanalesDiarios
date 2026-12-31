@@ -65,7 +65,8 @@ def armar_guion(clave, fecha, forzado=None):
             raise SystemExit(f"No existen las preguntas {faltan}")
         g = adivina.guion_cultura(fecha, [por_id[i] for i in forzado[2:].split("+")])
     elif clave == "adivina" and not forzado and adivina.tipo_del_dia(fecha) == "cultura":
-        g = adivina.guion_cultura(fecha, adivina.elegir_preguntas(usados))
+        recientes = adivina.titulos_recientes(fecha, comun.leer_historial(clave))
+        g = adivina.guion_cultura(fecha, adivina.elegir_preguntas(usados, evitar=recientes))
     elif clave == "adivina":
         if forzado:
             e = next((x for t in ("pelicula",) for x in adivina.disponibles(t) if x["id"] == forzado), None)
@@ -73,6 +74,9 @@ def armar_guion(clave, fecha, forzado=None):
                 raise SystemExit(f"No existe «{forzado}» en el catálogo de Adivina")
         else:
             lista = adivina.disponibles(adivina.tipo_del_dia(fecha))
+            # Ninguna película que haya salido en los últimos 30 días (en el juego de película o en la trivia).
+            recientes = adivina.titulos_recientes(fecha, comun.leer_historial(clave))
+            lista = [x for x in lista if adivina._norm(x["titulo"]) not in recientes] or lista
             ids = [x["id"] for x in lista]
             e = next(x for x in lista if x["id"] == comun.siguiente(ids, [u for u in usados if u in ids]))
         g = adivina.guion(fecha, e)

@@ -462,3 +462,25 @@ def test_reloj_alterna_horas_especiales_y_normales():
     assert len(set(usados)) == 60                                         # sin repetir
     g = reloj.guion("2027-01-02", normales[0])
     assert "repetida" not in g["titulo"] and "espejo" not in g["titulo"]
+
+
+def test_adivina_no_repite_peliculas_de_los_ultimos_30_dias():
+    import adivina
+    trivia = cat("trivia")
+    q = next(x for x in trivia["preguntas"] if x["pregunta"] == "¿Quién dirigió la película «Casablanca»?")
+    hist = [{"fecha": "2026-12-11", "id": f"q|{q['id']}"}, {"fecha": "2026-10-01", "id": "p-Q134773"}]
+    recientes = adivina.titulos_recientes("2026-12-12", hist)
+    assert "casablanca" in recientes            # salió en la trivia ayer
+    assert "forrest gump" not in recientes      # hace más de 30 días: ya puede volver
+    pelis = [e for e in adivina.disponibles("pelicula") if adivina._norm(e["titulo"]) not in recientes]
+    assert all(e["titulo"] != "Casablanca" for e in pelis)
+    # y al revés: la trivia no pregunta por una película que acaba de salir en el juego
+    casa = next(e for e in adivina.disponibles("pelicula") if e["titulo"] == "Casablanca")
+    rec2 = adivina.titulos_recientes("2026-12-13", [{"fecha": "2026-12-12", "id": casa["id"]}])
+    elegidas = adivina.elegir_preguntas([], evitar=rec2, n=60)
+    assert not any("casablanca" in adivina.titulos_de_pregunta(x) for x in elegidas)
+
+
+def test_pregunta_del_bat_sin_ambiguedad():
+    q = next(x for x in cat("trivia")["preguntas"] if x["id"] == "t-825c978d3")
+    assert "Críquet" not in q["opciones"] and q["correcta"] in q["opciones"]

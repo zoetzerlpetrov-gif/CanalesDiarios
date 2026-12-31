@@ -7,6 +7,7 @@ Datos de Wikidata (CC0) y preguntas escritas a mano. Nunca se muestra el póster
 Las canciones no entran: en Wikidata el intérprete muchas veces es una versión o un invitado, y la pista saldría mal.
 """
 import re
+import unicodedata
 
 from comun import aprobaciones, dia, leer_json, numeros_para_voz
 from dibujos import de_tema
@@ -14,6 +15,44 @@ from dibujos import de_tema
 CATALOGO = "catalogos/adivina.json"
 TRIVIA = "catalogos/trivia.json"
 POR_VIDEO = 3
+
+
+DIAS_SIN_REPETIR_TITULO = 30
+
+
+def _norm(s):
+    s = unicodedata.normalize("NFD", s.lower())
+    return re.sub(r"\s+", " ", "".join(c for c in s if unicodedata.category(c) != "Mn")).strip()
+
+
+def titulos_de_pregunta(q):
+    """Títulos entre comillas latinas en el texto de una pregunta: «Casablanca» → {"casablanca"}."""
+    return {_norm(t) for t in re.findall(r"«([^»]+)»", q["pregunta"])}
+
+
+def titulos_recientes(fecha, historial, dias=DIAS_SIN_REPETIR_TITULO, trivia=None, cat=None):
+    """Películas que ya salieron (en el juego de película o mencionadas en la trivia) en los últimos `dias` días."""
+    d = dia(fecha)
+    trivia = trivia or leer_json(TRIVIA)
+    cat = cat or leer_json(CATALOGO)
+    por_q = {q["id"]: q for q in trivia["preguntas"]}
+    por_e = {e["id"]: e for e in cat["entradas"]}
+    vistos = set()
+    for r in historial:
+        try:
+            antes = (d - dia(r["fecha"])).days
+        except (KeyError, ValueError):
+            continue
+        if not 0 <= antes <= dias:
+            continue
+        i = r.get("id", "")
+        if i.startswith("q|"):
+            for qid in i[2:].split("+"):
+                if qid in por_q:
+                    vistos |= titulos_de_pregunta(por_q[qid])
+        elif i in por_e:
+            vistos.add(_norm(por_e[i]["titulo"]))
+    return vistos
 
 
 def tipo_del_dia(fecha):
@@ -32,7 +71,7 @@ def nombres_propios(q):
     return set(re.findall(r"\b[A-ZÁÉÍÓÚÑ][\wáéíóúñ]{3,}", q["pregunta"])) - {"Cuál", "Quién", "Cuántos", "Cuántas", "Cuánto", "Cómo", "Dónde"}
 
 
-def elegir_preguntas(usados, cat=None, n=POR_VIDEO):
+def elegir_preguntas(usados, cat=None, n=POR_VIDEO, evitar=frozenset()):
     """Las n preguntas con menos salidas, en el orden del catálogo, sin repetir tema dentro del mismo video."""
     veces = {}
     for u in usados:
@@ -46,7 +85,8 @@ def elegir_preguntas(usados, cat=None, n=POR_VIDEO):
             if len(elegidas) == n:
                 return elegidas
             propios = nombres_propios(q)
-            if veces.get(q["id"], 0) == ronda and q["tema"] not in temas and q not in elegidas and not propios & nombres:
+            if (veces.get(q["id"], 0) == ronda and q["tema"] not in temas and q not in elegidas and not propios & nombres
+                    and not titulos_de_pregunta(q) & evitar):
                 elegidas.append(q)
                 temas.add(q["tema"])
                 nombres |= propios
