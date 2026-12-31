@@ -31,7 +31,7 @@ def armar_guion(clave, fecha, forzado=None):
     usados = [r["id"] for r in comun.leer_historial(clave) if r.get("video") or r.get("id")]
     if clave == "reloj":
         cat = comun.leer_json(reloj.CATALOGO)
-        hora = forzado or comun.siguiente(cat["horas"], [u for u in usados if u in cat["horas"]])
+        hora = forzado or reloj.elegir_hora(fecha, usados, cat, comun.siguiente)
         vuelta = usados.count(hora)
         g = reloj.guion(fecha, hora, vuelta, cat)
     elif clave == "sabiduria":

@@ -442,3 +442,23 @@ def test_tip_de_alchile_corresponde_a_la_salsa():
             assert "3 a 4 días" not in tip, (id_, tip)
         vistos.add(tip)
     assert len(vistos) >= 30   # variedad real, no siempre los mismos 6
+
+
+def test_reloj_alterna_horas_especiales_y_normales():
+    from datetime import date, timedelta
+    c = cat("reloj")
+    normales = reloj.horas_normales(c)
+    assert len(normales) > 1300 and not set(normales) & set(c["horas"])
+    assert all(reloj.tipo_de(h) == "especial" for h in normales)
+    usados, tipos = [], []
+    d0 = date(2027, 1, 1)
+    for k in range(60):
+        f = (d0 + timedelta(days=k)).isoformat()
+        h = reloj.elegir_hora(f, usados, c, comun.siguiente)
+        tipos.append(h in c["horas"])
+        usados.append(h)
+    assert tipos.count(True) == 30 and tipos.count(False) == 30          # mitad y mitad
+    assert all(tipos[i] != tipos[i + 1] for i in range(59))              # alternadas
+    assert len(set(usados)) == 60                                         # sin repetir
+    g = reloj.guion("2027-01-02", normales[0])
+    assert "repetida" not in g["titulo"] and "espejo" not in g["titulo"]
