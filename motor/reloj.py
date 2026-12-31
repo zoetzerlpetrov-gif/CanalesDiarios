@@ -43,6 +43,25 @@ def perfil_angel(n, angel, cat, vuelta=0):
                    f"Dato curioso: {dato_voz}"}
 
 
+def horas_normales(cat):
+    """Todas las horas del día que no son repetidas, espejo, triples ni escalera (p. ej. 03:24, 16:07), en un orden
+    fijo pero mezclado para que días seguidos no den horas parecidas."""
+    especiales = set(cat["horas"])
+    todas = [f"{h:02d}:{m:02d}" for h in range(24) for m in range(60)]
+    normales = [x for x in todas if x not in especiales and tipo_de(x) == "especial"]
+    return sorted(normales, key=lambda x: hashlib.sha1(f"normal:{x}".encode()).hexdigest())
+
+
+def toca_normal(fecha):
+    """Un día hora especial (repetida, espejo…), el siguiente una hora normal."""
+    return dia(fecha).toordinal() % 2 == 1
+
+
+def elegir_hora(fecha, usados, cat, siguiente):
+    lista = horas_normales(cat) if toca_normal(fecha) else cat["horas"]
+    return siguiente(lista, [u for u in usados if u in set(lista)])
+
+
 def reduccion(hhmm):
     """Suma de dígitos hasta un número de un dígito o maestro (11, 22, 33). Devuelve los pasos: [12, 3] para «15:15»."""
     digitos = [int(c) for c in hhmm if c.isdigit()]
