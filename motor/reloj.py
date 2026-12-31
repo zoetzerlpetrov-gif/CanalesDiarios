@@ -43,23 +43,22 @@ def perfil_angel(n, angel, cat, vuelta=0):
                    f"Dato curioso: {dato_voz}"}
 
 
-def horas_normales(cat):
-    """Todas las horas del día que no son repetidas, espejo, triples ni escalera (p. ej. 03:24, 16:07), en un orden
-    fijo pero mezclado para que días seguidos no den horas parecidas."""
-    especiales = set(cat["horas"])
+def todas_las_horas():
+    """Las 1,440 horas del día en formato de 24 horas (00:00 a 23:59), en un orden fijo pero mezclado para que
+    días seguidos no den horas parecidas."""
     todas = [f"{h:02d}:{m:02d}" for h in range(24) for m in range(60)]
-    normales = [x for x in todas if x not in especiales and tipo_de(x) == "especial"]
-    return sorted(normales, key=lambda x: hashlib.sha1(f"normal:{x}".encode()).hexdigest())
+    return sorted(todas, key=lambda x: hashlib.sha1(f"hora:{x}".encode()).hexdigest())
 
 
-def toca_normal(fecha):
-    """Un día hora especial (repetida, espejo…), el siguiente una hora normal."""
-    return dia(fecha).toordinal() % 2 == 1
+def horas_normales(cat):
+    """Las horas que no son repetidas, espejo, triples ni escalera (p. ej. 03:24, 16:07)."""
+    especiales = set(cat["horas"])
+    return [x for x in todas_las_horas() if x not in especiales and tipo_de(x) == "especial"]
 
 
 def elegir_hora(fecha, usados, cat, siguiente):
-    lista = horas_normales(cat) if toca_normal(fecha) else cat["horas"]
-    return siguiente(lista, [u for u in usados if u in set(lista)])
+    """Cualquiera de las 1,440 horas del día; ninguna se repite hasta que salieron todas (unos 4 años)."""
+    return siguiente(todas_las_horas(), usados)
 
 
 def reduccion(hhmm):
